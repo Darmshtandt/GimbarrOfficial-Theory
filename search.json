@@ -1,0 +1,1932 @@
+[
+	{
+		"slug": "bl1",
+		"title": "Основные термины",
+		"short": "1. Основные термины",
+		"headings": []
+	},
+	{
+		"slug": "bl2",
+		"title": "Описание и перечисление хватов",
+		"short": "2. Хваты",
+		"headings": []
+	},
+	{
+		"slug": "bl3",
+		"title": "Описание и перечисление положений",
+		"short": "3. Положения",
+		"headings": [
+			{
+				"text": "Estey и подобные упоры:",
+				"id": "estey-i-podobnye-upory"
+			},
+			{
+				"text": "Упавшие Estey и подобные упоры:",
+				"id": "upavshie-estey-i-podobnye-upory"
+			},
+			{
+				"text": "Силовые статические упоры:",
+				"id": "silovye-staticheskie-upory"
+			},
+			{
+				"text": "Anclado (флаг) и подобные:",
+				"id": "anclado-flag-i-podobnye"
+			},
+			{
+				"text": "Упавшие Anclado (флаги):",
+				"id": "upavshie-anclado-flagi"
+			},
+			{
+				"text": "Zuela и подобные упоры:",
+				"id": "zuela-i-podobnye-upory"
+			},
+			{
+				"text": "Вис и его варианты:",
+				"id": "vis-i-ego-varianty"
+			},
+			{
+				"text": "Низкие упавшие Anclado (флаги):",
+				"id": "nizkie-upavshie-anclado-flagi"
+			},
+			{
+				"text": "Эскуадровые и подобные:",
+				"id": "eskuadrovye-i-podobnye"
+			},
+			{
+				"text": "Силовые статические висы:",
+				"id": "silovye-staticheskie-visy"
+			},
+			{
+				"text": "Medio и подобные:",
+				"id": "medio-i-podobnye"
+			},
+			{
+				"text": "Нивеладные и подобные:",
+				"id": "niveladnye-i-podobnye"
+			},
+			{
+				"text": "Прочие висы:",
+				"id": "prochie-visy"
+			}
+		]
+	},
+	{
+		"slug": "bl4",
+		"title": "Разделение элементов на категории",
+		"short": "4. Категории элементов",
+		"headings": []
+	},
+	{
+		"slug": "bl5",
+		"title": "Описание и перечисление дополнительных фаз",
+		"short": "5. Дополнительные фазы",
+		"headings": [
+			{
+				"text": "I Быстрые доп.фазы.",
+				"id": "i-bystrye-dop-fazy"
+			},
+			{
+				"text": "1.Маховые/висовые доп.фазы:",
+				"id": "1-makhovye-visovye-dop-fazy"
+			},
+			{
+				"text": "2. Маховые доп.фазы из упора в упор / из упора в вис:",
+				"id": "2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis"
+			},
+			{
+				"text": "3. Полейные и иные:",
+				"id": "3-poleynye-i-inye"
+			},
+			{
+				"text": "4. Нивеладные доп.фазы (при выполнении Vetka/Globo):",
+				"id": "4-niveladnye-dop-fazy-pri-vypolnenii-vetka-globo"
+			},
+			{
+				"text": "5. Барра а барра доп.фазы:",
+				"id": "5-barra-a-barra-dop-fazy"
+			},
+			{
+				"text": "I Медленные доп.фазы.",
+				"id": "i-medlennye-dop-fazy"
+			}
+		]
+	},
+	{
+		"slug": "bl6",
+		"title": "Описание и перечисление модификаторов",
+		"short": "6. Модификаторы",
+		"headings": [
+			{
+				"text": "● I группа. Изменения ручных положений посредством отпускания/взаимодействия звеньев без учета хвата:",
+				"id": "i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve"
+			},
+			{
+				"text": "● II группа. Изменение высоты/ширины/ориентации/нахождения захвата/контакта относительно грифа или всего тела:",
+				"id": "ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot"
+			},
+			{
+				"text": "● III группа. Комбинирование свойств положений между собой:",
+				"id": "iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy"
+			},
+			{
+				"text": "● IV группа. Взаимодействие ноги/ног с рукой или шеей, лото - исключение):(подгруппа ножные узлы видео: vk.cc/cojE41):",
+				"id": "iv-gruppa-vzaimodeystvie-nogi-nog-s-rukoy-ili-sheey-loto-isklyuchenie-podgruppa"
+			},
+			{
+				"text": "● I группа. Изменение или сохранение стороны конечного положения или движения относительно стартового положения:",
+				"id": "i-gruppa-izmenenie-ili-sokhranenie-storony-konechnogo-polozhenia-ili-dvizhenia-o"
+			},
+			{
+				"text": "● II группа. Изменение или сохранение хвата/захвата в прыжке при быстром движении, которое может быть дополнено/или движение с проходом через промежуточные положения, также изменения руки/рук и их состояния:",
+				"id": "ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe"
+			},
+			{
+				"text": "● III группа. Добавление вращения по горизонтальной/вертикальной оси, а также изменение характера темпа движения:",
+				"id": "iii-gruppa-dobavlenie-vraschenia-po-gorizontalnoy-vertikalnoy-osi-a-takzhe-izmen"
+			},
+			{
+				"text": "● IV группа. Изменение состояния всего тела:",
+				"id": "iv-gruppa-izmenenie-sostoyania-vsego-tela"
+			},
+			{
+				"text": "● V группа. Изменение характера движения:",
+				"id": "v-gruppa-izmenenie-kharaktera-dvizhenia"
+			},
+			{
+				"text": "● VI группа. Барра а барра моды движений:",
+				"id": "vi-gruppa-barra-a-barra-mody-dvizheny"
+			},
+			{
+				"text": "● VII группа. Ножные моды движения:",
+				"id": "vii-gruppa-nozhnye-mody-dvizhenia"
+			}
+		]
+	},
+	{
+		"slug": "formuly-slozhnogo-iz-neslozhnoe-neslozhnoe",
+		"title": "Формулы сложного из легкое + легкое",
+		"short": "Формулы сложного",
+		"headings": []
+	},
+	{
+		"slug": "obschie-slozhnye-veschi",
+		"title": "Общие сложные вещи + легкие положения, доп. фазы",
+		"short": "Общие сложные вещи",
+		"headings": [
+			{
+				"text": "Сложные подгруппы (означает что все элементы подгруппы сложные)",
+				"id": "slozhnye-podgruppy-oznachaet-chto-vse-elementy-podgruppy-slozhnye"
+			},
+			{
+				"text": "Сложные в отдельности:",
+				"id": "slozhnye-v-otdelnosti"
+			},
+			{
+				"text": "Сложные хваты для доп. фаз (начальное положение):",
+				"id": "slozhnye-khvaty-dlya-dop-faz-nachalnoe-polozhenie"
+			},
+			{
+				"text": "1. Маховые/висовые доп.фазы:",
+				"id": "1-makhovye-visovye-dop-fazy"
+			},
+			{
+				"text": "2. Маховые доп.фазы из упора в упор / из упора в вис:",
+				"id": "2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis"
+			},
+			{
+				"text": "3. Полейные и иные:",
+				"id": "3-poleynye-i-inye"
+			},
+			{
+				"text": "4. Нивеладные доп.фазы (при выполнении Vetka/Globo):",
+				"id": "4-niveladnye-dop-fazy-pri-vypolnenii-vetka-globo"
+			},
+			{
+				"text": "Сложные вещи по подгруппам доп. фаз",
+				"id": "slozhnye-veschi-po-podgruppam-dop-faz"
+			},
+			{
+				"text": "Легкие положения:",
+				"id": "legkie-polozhenia"
+			},
+			{
+				"text": "Легкие доп. фазы:",
+				"id": "legkie-dop-fazy"
+			}
+		]
+	},
+	{
+		"slug": "uno-supremoalemana-suprema-slozhnye-veschi",
+		"title": "Uno Supremo/Alemana Suprema сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Uno Supremo/Alemana Suprema",
+				"id": "gruppa-uno-supremo-alemana-suprema"
+			},
+			{
+				"text": "ГРУППА Uno Supremo/Alemana Suprema легкие вещи:",
+				"id": "gruppa-uno-supremo-alemana-suprema-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p26",
+		"title": "Uno Supremo/Alemana Suprema",
+		"short": "Uno Supremo/Alemana Suprema",
+		"headings": [
+			{
+				"text": "Подгруппа Ancladas",
+				"id": "podgruppa-ancladas"
+			},
+			{
+				"text": "Подгруппа Tarzanas",
+				"id": "podgruppa-tarzanas"
+			}
+		]
+	},
+	{
+		"slug": "extreme-fuerza-anclado-slozhnye-veschi",
+		"title": "Extreme Fuerza Anclado сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Extreme Fuerza Anclado сложные вещи:",
+				"id": "gruppa-extreme-fuerza-anclado-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Extreme Fuerza Anclado легкие вещи:",
+				"id": "gruppa-extreme-fuerza-anclado-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p22",
+		"title": "Extreme Fuerza Anclado",
+		"short": "Extreme Fuerza Anclado",
+		"headings": [
+			{
+				"text": "Подгруппа Cristella",
+				"id": "podgruppa-cristella"
+			},
+			{
+				"text": "Подгруппа Anticristella",
+				"id": "podgruppa-anticristella"
+			},
+			{
+				"text": "Подгруппа Cristella de Uni Alas",
+				"id": "podgruppa-cristella-de-uni-alas"
+			},
+			{
+				"text": "Подгруппа Alastella",
+				"id": "podgruppa-alastella"
+			}
+		]
+	},
+	{
+		"slug": "ganescuadra-yoyos-slozhnye-veschi",
+		"title": "Gan/Escuadra Yoyos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Gan/Escuadra Yoyos сложные вещи:",
+				"id": "gruppa-gan-escuadra-yoyos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Gan/Escuadra Yoyos легкие вещи:",
+				"id": "gruppa-gan-escuadra-yoyos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p39",
+		"title": "Gan/Escuadra Yoyos",
+		"short": "Gan/Escuadra Yoyos",
+		"headings": [
+			{
+				"text": "Подгруппа Yoyo Gan",
+				"id": "podgruppa-yoyo-gan"
+			},
+			{
+				"text": "Подгруппа Crisally",
+				"id": "podgruppa-crisally"
+			},
+			{
+				"text": "Подгруппа Enigma",
+				"id": "podgruppa-enigma"
+			},
+			{
+				"text": "Подгруппа Suba",
+				"id": "podgruppa-suba"
+			}
+		]
+	},
+	{
+		"slug": "inframundo-yotros-slozhnye-veschi",
+		"title": "Inframundo-Y/Otros сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Inframundo-Y/Otros сложные вещи:",
+				"id": "gruppa-inframundo-y-otros-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Inframundo-Y/Otros легкие вещи:",
+				"id": "gruppa-inframundo-y-otros-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p40",
+		"title": "Inframundo-Y/otros",
+		"short": "Inframundo-Y/otros",
+		"headings": [
+			{
+				"text": "Подгруппа Inframundo-Y",
+				"id": "podgruppa-inframundo-y"
+			},
+			{
+				"text": "Подгруппа Leshin",
+				"id": "podgruppa-leshin"
+			},
+			{
+				"text": "Подгруппа Vasilisco",
+				"id": "podgruppa-vasilisco"
+			},
+			{
+				"text": "Подгруппа Gorgona",
+				"id": "podgruppa-gorgona"
+			},
+			{
+				"text": "Подгруппа Lirio",
+				"id": "podgruppa-lirio"
+			},
+			{
+				"text": "Подгруппа Jedi",
+				"id": "podgruppa-jedi"
+			},
+			{
+				"text": "Подгруппа Steal",
+				"id": "podgruppa-steal"
+			},
+			{
+				"text": "Подгруппа Inframundo Silencia",
+				"id": "podgruppa-inframundo-silencia"
+			},
+			{
+				"text": "Подгруппа Inframundo Vertical",
+				"id": "podgruppa-inframundo-vertical"
+			},
+			{
+				"text": "Подгруппа Inframundo Cicada",
+				"id": "podgruppa-inframundo-cicada"
+			}
+		]
+	},
+	{
+		"slug": "inframundo-tensor",
+		"title": "Inframundo Tensor сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Inframundo Tensor сложные вещи:",
+				"id": "gruppa-inframundo-tensor-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Inframundo Tensor легкие вещи:",
+				"id": "gruppa-inframundo-tensor-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p35",
+		"title": "Inframundo Tensor",
+		"short": "Inframundo Tensor",
+		"headings": [
+			{
+				"text": "Подгруппа Inframundo Tensor",
+				"id": "podgruppa-inframundo-tensor"
+			},
+			{
+				"text": "Подгруппа Boomerang",
+				"id": "podgruppa-boomerang"
+			},
+			{
+				"text": "Подгруппа Cristo Yoyo",
+				"id": "podgruppa-cristo-yoyo"
+			}
+		]
+	},
+	{
+		"slug": "perezososaltador-slozhnye-veschi",
+		"title": "Perezoso/Saltador сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Perezoso/Saltador",
+				"id": "gruppa-perezoso-saltador"
+			},
+			{
+				"text": "ГРУППА Perezoso/Saltador легкие вещи:",
+				"id": "gruppa-perezoso-saltador-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p29",
+		"title": "Perezoso/Saltador",
+		"short": "Perezoso/Saltador",
+		"headings": [
+			{
+				"text": "подгруппа Perezoso",
+				"id": "podgruppa-perezoso"
+			},
+			{
+				"text": "подгруппа Saltador",
+				"id": "podgruppa-saltador"
+			}
+		]
+	},
+	{
+		"slug": "semimortalquinta-slozhnye-veschi",
+		"title": "Semimortal/Quinta сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Semimortal/Quinta:",
+				"id": "gruppa-semimortal-quinta"
+			},
+			{
+				"text": "ГРУППА Semimortal/Quinta легкие вещи:",
+				"id": "gruppa-semimortal-quinta-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p2",
+		"title": "Semimortal/Quinta",
+		"short": "Semimortal/Quinta",
+		"headings": [
+			{
+				"text": "Подгруппа Semimortal",
+				"id": "podgruppa-semimortal"
+			},
+			{
+				"text": "Подгруппа Muerto Semimortal",
+				"id": "podgruppa-muerto-semimortal"
+			},
+			{
+				"text": "Подгруппа Quinta",
+				"id": "podgruppa-quinta"
+			},
+			{
+				"text": "Подгруппа Muerto Quinta",
+				"id": "podgruppa-muerto-quinta"
+			},
+			{
+				"text": "Подгруппа Endo/Stalder",
+				"id": "podgruppa-endo-stalder"
+			},
+			{
+				"text": "Подгруппа Muerto Endo/Stalder",
+				"id": "podgruppa-muerto-endo-stalder"
+			},
+			{
+				"text": "Подгруппа Adler",
+				"id": "podgruppa-adler"
+			}
+		]
+	},
+	{
+		"slug": "escuadra-anclada-slozhnye-veschi",
+		"title": "Escuadra Anclada сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Escuadra Anclada сложные вещи:",
+				"id": "gruppa-escuadra-anclada-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Escuadra Anclada легкие вещи:",
+				"id": "gruppa-escuadra-anclada-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p14",
+		"title": "Escuadra Anclada",
+		"short": "Escuadra Anclada",
+		"headings": [
+			{
+				"text": "Подгруппа Escuadra Anclada",
+				"id": "podgruppa-escuadra-anclada"
+			},
+			{
+				"text": "Подгруппа Jeshua",
+				"id": "podgruppa-jeshua"
+			}
+		]
+	},
+	{
+		"slug": "trumpaero-yoyos-slozhnye-veschi",
+		"title": "Trump/Aero Yoyos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Trump/Aero Yoyos сложные вещи:",
+				"id": "gruppa-trump-aero-yoyos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Trump/Aero Yoyos легкие вещи:",
+				"id": "gruppa-trump-aero-yoyos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p43",
+		"title": "Trump/Aero Yoyos",
+		"short": "Trump/Aero Yoyos",
+		"headings": [
+			{
+				"text": "Подгруппа Trump",
+				"id": "podgruppa-trump"
+			},
+			{
+				"text": "Подгруппа Aero Inframundo",
+				"id": "podgruppa-aero-inframundo"
+			}
+		]
+	},
+	{
+		"slug": "ultraboneyoyo-h-slozhnye-veschi",
+		"title": "Ultrabone/Yoyo H сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Ultrabone/Yoyo H",
+				"id": "gruppa-ultrabone-yoyo-h"
+			},
+			{
+				"text": "ГРУППА Ultrabone/Yoyo H легкие вещи:",
+				"id": "gruppa-ultrabone-yoyo-h-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p36",
+		"title": "Ultrabone/Yoyo H",
+		"short": "Ultrabone/Yoyo H",
+		"headings": [
+			{
+				"text": "Подгруппа Ultrabone",
+				"id": "podgruppa-ultrabone"
+			},
+			{
+				"text": "Подгруппа Dorrbone",
+				"id": "podgruppa-dorrbone"
+			},
+			{
+				"text": "Подгруппа Inframundo H",
+				"id": "podgruppa-inframundo-h"
+			}
+		]
+	},
+	{
+		"slug": "candado-kraxila-slozhnye-veschi",
+		"title": "Candado Kraxila сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Candado Kraxila сложные вещи:",
+				"id": "gruppa-candado-kraxila-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Candado Kraxila легкие вещи:",
+				"id": "gruppa-candado-kraxila-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p20",
+		"title": "Candado Kraxila",
+		"short": "Candado Kraxila",
+		"headings": [
+			{
+				"text": "Подгруппа Candado Kraxila",
+				"id": "podgruppa-candado-kraxila"
+			},
+			{
+				"text": "Подгруппа Candado Kraxila Doble",
+				"id": "podgruppa-candado-kraxila-doble"
+			}
+		]
+	},
+	{
+		"slug": "krakenillusion-slozhnye-veschi",
+		"title": "Kraken/Illusion сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Kraken/Illusion сложные вещи:",
+				"id": "gruppa-kraken-illusion-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Kraken/Illusion легкие вещи:",
+				"id": "gruppa-kraken-illusion-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p24",
+		"title": "Kraken/Illusion",
+		"short": "Kraken/Illusion",
+		"headings": [
+			{
+				"text": "Подгруппа Kraken",
+				"id": "podgruppa-kraken"
+			},
+			{
+				"text": "Подгруппа Illusion",
+				"id": "podgruppa-illusion"
+			}
+		]
+	},
+	{
+		"slug": "riorompe-brazo-slozhnye-veschi",
+		"title": "Rio/Rompe Brazo сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Rio/Rompe Brazo",
+				"id": "gruppa-rio-rompe-brazo"
+			},
+			{
+				"text": "ГРУППА Rio/Rompe Brazo легкие вещи:",
+				"id": "gruppa-rio-rompe-brazo-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p30",
+		"title": "Rio/Rompe Brazo",
+		"short": "Rio/Rompe Brazo",
+		"headings": [
+			{
+				"text": "Подгруппа Rio",
+				"id": "podgruppa-rio"
+			},
+			{
+				"text": "Подгруппа Rompe Brazo",
+				"id": "podgruppa-rompe-brazo"
+			}
+		]
+	},
+	{
+		"slug": "esferafesfera-slozhnye-veschi",
+		"title": "Esfera/Fesfera сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Esfera/Fesfera",
+				"id": "gruppa-esfera-fesfera"
+			},
+			{
+				"text": "ГРУППА Esfera/Fesfera легкие вещи:",
+				"id": "gruppa-esfera-fesfera-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p31",
+		"title": "Esfera/Fesfera",
+		"short": "Esfera/Fesfera",
+		"headings": [
+			{
+				"text": "Подгруппа Esfera/Fesfera (одноножные)",
+				"id": "podgruppa-esfera-fesfera-odnonozhnye"
+			},
+			{
+				"text": "Подгруппа Esfera/Fesfera (двуножные)",
+				"id": "podgruppa-esfera-fesfera-dvunozhnye"
+			},
+			{
+				"text": "Подгруппа Esfera/Fesfera (безножные)",
+				"id": "podgruppa-esfera-fesfera-beznozhnye"
+			}
+		]
+	},
+	{
+		"slug": "kidkid-aleman-slozhnye-veschi",
+		"title": "Kid/Kid Aleman сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Kid/Kid Aleman",
+				"id": "gruppa-kid-kid-aleman"
+			},
+			{
+				"text": "ГРУППА Kid/Kid Aleman легкие вещи:",
+				"id": "gruppa-kid-kid-aleman-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p27",
+		"title": "Kid/Kid Aleman",
+		"short": "Kid/Kid Aleman",
+		"headings": [
+			{
+				"text": "Подгруппа Kid",
+				"id": "podgruppa-kid"
+			},
+			{
+				"text": "Подгруппа Kid Tarzan",
+				"id": "podgruppa-kid-tarzan"
+			}
+		]
+	},
+	{
+		"slug": "olimpoartico-slozhnye-veschi",
+		"title": "Olimpo/Artico сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Olimpo/Artico сложные вещи:",
+				"id": "gruppa-olimpo-artico-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Olimpo/Artico легкие вещи:",
+				"id": "gruppa-olimpo-artico-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p16",
+		"title": "Olimpo/Artico",
+		"short": "Olimpo/Artico",
+		"headings": [
+			{
+				"text": "Подгруппа Artico",
+				"id": "podgruppa-artico"
+			},
+			{
+				"text": "Подгруппа Ex-Artico",
+				"id": "podgruppa-ex-artico"
+			}
+		]
+	},
+	{
+		"slug": "solesstucker-slozhnye-veschi",
+		"title": "Soles/Stucker сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Soles/Stucker сложные вещи:",
+				"id": "gruppa-soles-stucker-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Soles/Stucker легкие вещи:",
+				"id": "gruppa-soles-stucker-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p1",
+		"title": "Soles/Stucker",
+		"short": "Soles/Stucker",
+		"headings": [
+			{
+				"text": "Подгруппа Soles",
+				"id": "podgruppa-soles"
+			},
+			{
+				"text": "Подгруппа Soles Muertos",
+				"id": "podgruppa-soles-muertos"
+			},
+			{
+				"text": "Подгруппа Stucker",
+				"id": "podgruppa-stucker"
+			},
+			{
+				"text": "Подгруппа Florsoles",
+				"id": "podgruppa-florsoles"
+			},
+			{
+				"text": "Подгруппа Avismos",
+				"id": "podgruppa-avismos"
+			}
+		]
+	},
+	{
+		"slug": "kid-a-fuerza-slozhnye-veschi",
+		"title": "Kid a Fuerza сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Kid a Fuerza сложные вещи:",
+				"id": "gruppa-kid-a-fuerza-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Kid a Fuerza легкие вещи:",
+				"id": "gruppa-kid-a-fuerza-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p15",
+		"title": "Kid a Fuerza",
+		"short": "Kid a Fuerza",
+		"headings": [
+			{
+				"text": "Подгруппа Kid a Fuerza",
+				"id": "podgruppa-kid-a-fuerza"
+			},
+			{
+				"text": "Подгруппа Hefesto",
+				"id": "podgruppa-hefesto"
+			},
+			{
+				"text": "Подгруппа Hefesto Tabla",
+				"id": "podgruppa-hefesto-tabla"
+			},
+			{
+				"text": "Подгруппа Entrada de Angel",
+				"id": "podgruppa-entrada-de-angel"
+			},
+			{
+				"text": "Подгруппа Raptor",
+				"id": "podgruppa-raptor"
+			},
+			{
+				"text": "Подгруппа Doble Raptor",
+				"id": "podgruppa-doble-raptor"
+			},
+			{
+				"text": "Подгруппа Huangel",
+				"id": "podgruppa-huangel"
+			}
+		]
+	},
+	{
+		"slug": "yoyo-candado-slozhnye-veschi",
+		"title": "Yoyo Candado сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Yoyo Candado сложные вещи:",
+				"id": "gruppa-yoyo-candado-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Yoyo Candado легкие вещи:",
+				"id": "gruppa-yoyo-candado-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p42",
+		"title": "Yoyo Candado",
+		"short": "Yoyo Candado",
+		"headings": [
+			{
+				"text": "Подгруппа Yoyo Candado (однофазные)",
+				"id": "podgruppa-yoyo-candado-odnofaznye"
+			},
+			{
+				"text": "Подгруппа Lifestealer (двуфазные)",
+				"id": "podgruppa-lifestealer-dvufaznye"
+			}
+		]
+	},
+	{
+		"slug": "yoyo-impulso-slozhnye-veschi",
+		"title": "Yoyo Impulso сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Yoyo Impulso сложные вещи:",
+				"id": "gruppa-yoyo-impulso-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Yoyo Impulso легкие вещи:",
+				"id": "gruppa-yoyo-impulso-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p41",
+		"title": "Yoyo Impulso",
+		"short": "Yoyo Impulso",
+		"headings": [
+			{
+				"text": "Подгруппа Alfa",
+				"id": "podgruppa-alfa"
+			},
+			{
+				"text": "Подгруппа Yoyo Tarzan",
+				"id": "podgruppa-yoyo-tarzan"
+			}
+		]
+	},
+	{
+		"slug": "cobra-yoyos-slozhnye-veschi",
+		"title": "Cobra Yoyos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Cobra Yoyos сложные вещи:",
+				"id": "gruppa-cobra-yoyos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Cobra Yoyos легкие вещи:",
+				"id": "gruppa-cobra-yoyos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p44",
+		"title": "Cobra Yoyos",
+		"short": "Cobra Yoyos",
+		"headings": [
+			{
+				"text": "Подгруппа Cobra en Yoyo",
+				"id": "podgruppa-cobra-en-yoyo"
+			},
+			{
+				"text": "Подгруппа Soleil",
+				"id": "podgruppa-soleil"
+			},
+			{
+				"text": "Подгруппа Yoyo Dominic",
+				"id": "podgruppa-yoyo-dominic"
+			},
+			{
+				"text": "Yoyo a Fuerza",
+				"id": "yoyo-a-fuerza"
+			}
+		]
+	},
+	{
+		"slug": "hiper-yoyos-slozhnye-veschi",
+		"title": "Hiper Yoyos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Hiper Yoyos сложные вещи:",
+				"id": "gruppa-hiper-yoyos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Hiper Yoyos легкие вещи:",
+				"id": "gruppa-hiper-yoyos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p45",
+		"title": "Hiper Yoyos",
+		"short": "Hiper Yoyos",
+		"headings": [
+			{
+				"text": "Подгруппа Yoyo Estatico",
+				"id": "podgruppa-yoyo-estatico"
+			},
+			{
+				"text": "Подгруппа Freak",
+				"id": "podgruppa-freak"
+			},
+			{
+				"text": "Подгруппа Hiper Yoyos",
+				"id": "podgruppa-hiper-yoyos"
+			},
+			{
+				"text": "Подгруппа Freez Yoyos",
+				"id": "podgruppa-freez-yoyos"
+			}
+		]
+	},
+	{
+		"slug": "kid-supremo-slozhnye-veschi",
+		"title": "Kid Supremo сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Kid Supremo",
+				"id": "gruppa-kid-supremo"
+			},
+			{
+				"text": "ГРУППА Kid Supremo легкие вещи:",
+				"id": "gruppa-kid-supremo-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p28",
+		"title": "Kid Supremo",
+		"short": "Kid Supremo",
+		"headings": [
+			{
+				"text": "Подгруппа Kid Supremo",
+				"id": "podgruppa-kid-supremo"
+			},
+			{
+				"text": "Подгруппа Kid Tarzan Supremo",
+				"id": "podgruppa-kid-tarzan-supremo"
+			}
+		]
+	},
+	{
+		"slug": "mini-vuelos-slozhnye-veschi",
+		"title": "Mini-Vuelos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Mini-Vuelos",
+				"id": "gruppa-mini-vuelos"
+			},
+			{
+				"text": "ГРУППА Mini-Vuelos легкие вещи:",
+				"id": "gruppa-mini-vuelos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p46",
+		"title": "Mini-Vuelos",
+		"short": "Mini-Vuelos",
+		"headings": [
+			{
+				"text": "Подгруппа 360",
+				"id": "podgruppa-360"
+			},
+			{
+				"text": "Подгруппа Vuelo del Arco",
+				"id": "podgruppa-vuelo-del-arco"
+			},
+			{
+				"text": "Подгруппа Vuelo del Caida",
+				"id": "podgruppa-vuelo-del-caida"
+			}
+		]
+	},
+	{
+		"slug": "pogomagnun-slozhnye-veschi",
+		"title": "Pogo/Magnun сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Pogo/Magnun сложные вещи:",
+				"id": "gruppa-pogo-magnun-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Pogo/Magnun легкие вещи:",
+				"id": "gruppa-pogo-magnun-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p37",
+		"title": "Pogo/Magnun",
+		"short": "Pogo/Magnun",
+		"headings": [
+			{
+				"text": "Подгруппа Pogo",
+				"id": "podgruppa-pogo"
+			},
+			{
+				"text": "Подгруппа Magnun",
+				"id": "podgruppa-magnun"
+			}
+		]
+	},
+	{
+		"slug": "unoalemana-slozhnye-veschi",
+		"title": "Uno/Alemana сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Uno/Alemana",
+				"id": "gruppa-uno-alemana"
+			},
+			{
+				"text": "ГРУППА Uno/Alemana легкие вещи:",
+				"id": "gruppa-uno-alemana-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p25",
+		"title": "Uno/Alemana",
+		"short": "Uno/Alemana",
+		"headings": [
+			{
+				"text": "Подгруппа Ancladas",
+				"id": "podgruppa-ancladas"
+			},
+			{
+				"text": "Подгруппа Tarzanas",
+				"id": "podgruppa-tarzanas"
+			}
+		]
+	},
+	{
+		"slug": "desechable-slozhnye-veschi",
+		"title": "Desechable сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Desechable сложные вещи:",
+				"id": "gruppa-desechable-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Desechable легкие вещи:",
+				"id": "gruppa-desechable-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p9",
+		"title": "Desechable",
+		"short": "Desechable",
+		"headings": [
+			{
+				"text": "Подгруппа Desechable",
+				"id": "podgruppa-desechable"
+			},
+			{
+				"text": "Подгруппа Hassium",
+				"id": "podgruppa-hassium"
+			},
+			{
+				"text": "Подгруппа Zikkurat",
+				"id": "podgruppa-zikkurat"
+			}
+		]
+	},
+	{
+		"slug": "inframundo-slozhnye-veschi",
+		"title": "Inframundo сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Inframundo сложные вещи:",
+				"id": "gruppa-inframundo-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Inframundo легкие вещи:",
+				"id": "gruppa-inframundo-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p34",
+		"title": "Inframundo",
+		"short": "Inframundo",
+		"headings": [
+			{
+				"text": "Подгруппа Inframundo",
+				"id": "podgruppa-inframundo"
+			},
+			{
+				"text": "Подгруппа Inframundo en Flor",
+				"id": "podgruppa-inframundo-en-flor"
+			},
+			{
+				"text": "Подгруппа Inframundo Zoom",
+				"id": "podgruppa-inframundo-zoom"
+			},
+			{
+				"text": "Подгруппа Bandera Nivelada",
+				"id": "podgruppa-bandera-nivelada"
+			}
+		]
+	},
+	{
+		"slug": "mini-giros-slozhnye-veschi",
+		"title": "Mini-Giros сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Mini-Giros",
+				"id": "gruppa-mini-giros"
+			},
+			{
+				"text": "ГРУППА Mini-Giros легкие вещи:",
+				"id": "gruppa-mini-giros-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p33",
+		"title": "Mini-Giros",
+		"short": "Mini-Giros",
+		"headings": [
+			{
+				"text": "Подгруппа Sillas (ножные крутилки)",
+				"id": "podgruppa-sillas-nozhnye-krutilki"
+			},
+			{
+				"text": "Подгруппа Rollos (животные крутилки)",
+				"id": "podgruppa-rollos-zhivotnye-krutilki"
+			},
+			{
+				"text": "Подгруппа T Soles (тенсорные крутилки)",
+				"id": "podgruppa-t-soles-tensornye-krutilki"
+			},
+			{
+				"text": "Подгруппа Momias (крутилки в упавших флагах)",
+				"id": "podgruppa-momias-krutilki-v-upavshikh-flagakh"
+			},
+			{
+				"text": "Подгруппа Angeles (флаговые крутилки)",
+				"id": "podgruppa-angeles-flagovye-krutilki"
+			},
+			{
+				"text": "Подгруппа Rushes (эскуадровые крутилки)",
+				"id": "podgruppa-rushes-eskuadrovye-krutilki"
+			},
+			{
+				"text": "Подгруппа Nivelsol (нивеладные крутилки)",
+				"id": "podgruppa-nivelsol-niveladnye-krutilki"
+			},
+			{
+				"text": "Подгруппа Darts",
+				"id": "podgruppa-darts"
+			}
+		]
+	},
+	{
+		"slug": "yoyo-medio-slozhnye-veschi",
+		"title": "Yoyo Medio сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Yoyo Medio",
+				"id": "gruppa-yoyo-medio"
+			},
+			{
+				"text": "ГРУППА Yoyo Medio легкие вещи:",
+				"id": "gruppa-yoyo-medio-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p38",
+		"title": "Yoyo Medio",
+		"short": "Yoyo Medio",
+		"headings": [
+			{
+				"text": "Подгруппа Yoyo Medio",
+				"id": "podgruppa-yoyo-medio"
+			},
+			{
+				"text": "Подгруппа Yoyo Recto",
+				"id": "podgruppa-yoyo-recto"
+			}
+		]
+	},
+	{
+		"slug": "estaticos-slozhnye-veschi",
+		"title": "Estaticos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Estaticos сложные вещи:",
+				"id": "gruppa-estaticos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Estaticos легкие вещи:",
+				"id": "gruppa-estaticos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p7",
+		"title": "Estaticos",
+		"short": "Estaticos",
+		"headings": [
+			{
+				"text": "Подгруппа Parada",
+				"id": "podgruppa-parada"
+			},
+			{
+				"text": "Подгруппа Arco Estatico",
+				"id": "podgruppa-arco-estatico"
+			},
+			{
+				"text": "Подгруппа Planche",
+				"id": "podgruppa-planche"
+			},
+			{
+				"text": "Подгруппа Crock",
+				"id": "podgruppa-crock"
+			},
+			{
+				"text": "Подгруппа Tabla",
+				"id": "podgruppa-tabla"
+			},
+			{
+				"text": "Подгруппа Bandera",
+				"id": "podgruppa-bandera"
+			},
+			{
+				"text": "Подгруппа Fuerza Extrema",
+				"id": "podgruppa-fuerza-extrema"
+			}
+		]
+	},
+	{
+		"slug": "niveladas-slozhnye-veschi",
+		"title": "Niveladas сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Niveladas сложные вещи:",
+				"id": "gruppa-niveladas-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Niveladas легкие вещи:",
+				"id": "gruppa-niveladas-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p13",
+		"title": "Niveladas",
+		"short": "Niveladas",
+		"headings": [
+			{
+				"text": "Подгруппа Nivelada Original",
+				"id": "podgruppa-nivelada-original"
+			},
+			{
+				"text": "Подгруппа Iglesia Nivelada",
+				"id": "podgruppa-iglesia-nivelada"
+			},
+			{
+				"text": "Подгруппа Magnun Infinity",
+				"id": "podgruppa-magnun-infinity"
+			},
+			{
+				"text": "Подгруппа 10",
+				"id": "podgruppa-10"
+			},
+			{
+				"text": "Подгруппа 11 Nivelada",
+				"id": "podgruppa-11-nivelada"
+			},
+			{
+				"text": "Подгруппа Amarilla Nivelada",
+				"id": "podgruppa-amarilla-nivelada"
+			},
+			{
+				"text": "Подгруппа Kraxila Nivelada",
+				"id": "podgruppa-kraxila-nivelada"
+			},
+			{
+				"text": "Подгруппа Levitada",
+				"id": "podgruppa-levitada"
+			},
+			{
+				"text": "Подгруппа Mortero Nivelada",
+				"id": "podgruppa-mortero-nivelada"
+			},
+			{
+				"text": "Подгруппа Karkava",
+				"id": "podgruppa-karkava"
+			},
+			{
+				"text": "Подгруппа Kraken Nivelada",
+				"id": "podgruppa-kraken-nivelada"
+			}
+		]
+	},
+	{
+		"slug": "satankit-slozhnye-veschi",
+		"title": "Satan/Kit сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Satan/Kit сложные вещи:",
+				"id": "gruppa-satan-kit-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Satan/Kit легкие вещи:",
+				"id": "gruppa-satan-kit-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p5",
+		"title": "Satan/Kit",
+		"short": "Satan/Kit",
+		"headings": [
+			{
+				"text": "Подгруппа Satan",
+				"id": "podgruppa-satan"
+			},
+			{
+				"text": "Подгруппа Kit",
+				"id": "podgruppa-kit"
+			}
+		]
+	},
+	{
+		"slug": "demonios-slozhnye-veschi",
+		"title": "Demonios сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Demonios",
+				"id": "gruppa-demonios"
+			},
+			{
+				"text": "ГРУППА Demonios легкие вещи:",
+				"id": "gruppa-demonios-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p32",
+		"title": "Demonios",
+		"short": "Demonios",
+		"headings": [
+			{
+				"text": "Подгруппа Demonio",
+				"id": "podgruppa-demonio"
+			},
+			{
+				"text": "Подгруппа Demonio Anclado",
+				"id": "podgruppa-demonio-anclado"
+			},
+			{
+				"text": "Подгруппа Demonio A",
+				"id": "podgruppa-demonio-a"
+			},
+			{
+				"text": "Подгруппа Demonio Kit",
+				"id": "podgruppa-demonio-kit"
+			},
+			{
+				"text": "Подгруппа Demonio Tarzan",
+				"id": "podgruppa-demonio-tarzan"
+			},
+			{
+				"text": "Подгруппа Tornillo",
+				"id": "podgruppa-tornillo"
+			},
+			{
+				"text": "Tornillo en Rambo",
+				"id": "tornillo-en-rambo"
+			},
+			{
+				"text": "Подгруппа Tornillo Anclado",
+				"id": "podgruppa-tornillo-anclado"
+			},
+			{
+				"text": "Подгруппа Ninja",
+				"id": "podgruppa-ninja"
+			},
+			{
+				"text": "Подгруппа Ramdek",
+				"id": "podgruppa-ramdek"
+			},
+			{
+				"text": "Подгруппа Apocalipsis",
+				"id": "podgruppa-apocalipsis"
+			},
+			{
+				"text": "Подгруппа Apocalipsis A",
+				"id": "podgruppa-apocalipsis-a"
+			},
+			{
+				"text": "Подгруппа Apocalipsis Otro",
+				"id": "podgruppa-apocalipsis-otro"
+			},
+			{
+				"text": "Подгруппа Apocalipsis Otro Anclado",
+				"id": "podgruppa-apocalipsis-otro-anclado"
+			}
+		]
+	},
+	{
+		"slug": "pandorum-slozhnye-veschi",
+		"title": "Pandorum сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Pandorum сложные вещи:",
+				"id": "gruppa-pandorum-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Pandorum легкие вещи:",
+				"id": "gruppa-pandorum-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p18",
+		"title": "Pandorum",
+		"short": "Pandorum",
+		"headings": [
+			{
+				"text": "Подгруппа Pandorum",
+				"id": "podgruppa-pandorum"
+			},
+			{
+				"text": "Подгруппа Bristol a Pandorum",
+				"id": "podgruppa-bristol-a-pandorum"
+			},
+			{
+				"text": "Подгруппа Iglesia a Pandorum",
+				"id": "podgruppa-iglesia-a-pandorum"
+			},
+			{
+				"text": "Подгруппа 16 a Pandorum",
+				"id": "podgruppa-16-a-pandorum"
+			}
+		]
+	},
+	{
+		"slug": "blaztor-slozhnye-veschi",
+		"title": "Blaztor сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Blaztor сложные вещи:",
+				"id": "gruppa-blaztor-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Blaztor легкие вещи:",
+				"id": "gruppa-blaztor-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p47",
+		"title": "Blaztor",
+		"short": "Blaztor",
+		"headings": [
+			{
+				"text": "Подгруппа Blaztor",
+				"id": "podgruppa-blaztor"
+			},
+			{
+				"text": "Подгруппа Bristol a Blaztor",
+				"id": "podgruppa-bristol-a-blaztor"
+			},
+			{
+				"text": "Подгруппа Iglesia a Blaztor",
+				"id": "podgruppa-iglesia-a-blaztor"
+			},
+			{
+				"text": "Подгруппа 16 a Blaztor",
+				"id": "podgruppa-16-a-blaztor"
+			}
+		]
+	},
+	{
+		"slug": "candado-slozhnye-veschi",
+		"title": "Candado сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Candado сложные вещи:",
+				"id": "gruppa-candado-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Candado легкие вещи:",
+				"id": "gruppa-candado-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p19",
+		"title": "Candado",
+		"short": "Candado",
+		"headings": [
+			{
+				"text": "Подгруппа Candado",
+				"id": "podgruppa-candado"
+			},
+			{
+				"text": "Подгруппа Candado Doble",
+				"id": "podgruppa-candado-doble"
+			}
+		]
+	},
+	{
+		"slug": "edpede-slozhnye-veschi",
+		"title": "EdP/EdE сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА EdP/EdE сложные вещи:",
+				"id": "gruppa-edp-ede-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА EdP/EdE легкие вещи:",
+				"id": "gruppa-edp-ede-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p6",
+		"title": "EdP/EdE",
+		"short": "EdP/EdE",
+		"headings": [
+			{
+				"text": "Подгруппа EdP",
+				"id": "podgruppa-edp"
+			},
+			{
+				"text": "Подгруппа EdE",
+				"id": "podgruppa-ede"
+			}
+		]
+	},
+	{
+		"slug": "iglesia-slozhnye-veschi",
+		"title": "Iglesia сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Iglesia сложные вещи:",
+				"id": "gruppa-iglesia-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Iglesia легкие вещи:",
+				"id": "gruppa-iglesia-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p23",
+		"title": "Iglesia",
+		"short": "Iglesia",
+		"headings": [
+			{
+				"text": "Подгруппа Iglesia",
+				"id": "podgruppa-iglesia"
+			},
+			{
+				"text": "Подгруппа Azteca",
+				"id": "podgruppa-azteca"
+			},
+			{
+				"text": "Подгруппа Rambo",
+				"id": "podgruppa-rambo"
+			}
+		]
+	},
+	{
+		"slug": "kraxila-slozhnye-veschi",
+		"title": "Kraxila сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Kraxila сложные вещи:",
+				"id": "gruppa-kraxila-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Kraxila легкие вещи:",
+				"id": "gruppa-kraxila-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p21",
+		"title": "Kraxila",
+		"short": "Kraxila",
+		"headings": [
+			{
+				"text": "Подгруппа Kraxila",
+				"id": "podgruppa-kraxila"
+			},
+			{
+				"text": "Подгруппа Kraxila Doble (двуножные)",
+				"id": "podgruppa-kraxila-doble-dvunozhnye"
+			}
+		]
+	},
+	{
+		"slug": "mortero-slozhnye-veschi",
+		"title": "Mortero сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Mortero сложные вещи:",
+				"id": "gruppa-mortero-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Mortero легкие вещи:",
+				"id": "gruppa-mortero-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p12",
+		"title": "Mortero",
+		"short": "Mortero",
+		"headings": [
+			{
+				"text": "Подгруппа Mortero",
+				"id": "podgruppa-mortero"
+			},
+			{
+				"text": "Подгруппа Illusion a Mortero",
+				"id": "podgruppa-illusion-a-mortero"
+			}
+		]
+	},
+	{
+		"slug": "portela-slozhnye-veschi",
+		"title": "Portela сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Portela сложные вещи:",
+				"id": "gruppa-portela-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Portela легкие вещи:",
+				"id": "gruppa-portela-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p17",
+		"title": "Portela",
+		"short": "Portela",
+		"headings": [
+			{
+				"text": "Подгруппа Portela",
+				"id": "podgruppa-portela"
+			},
+			{
+				"text": "Chalito en Portela",
+				"id": "chalito-en-portela"
+			}
+		]
+	},
+	{
+		"slug": "vuelos-slozhnye-veschi",
+		"title": "Vuelos сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Vuelos сложные вещи:",
+				"id": "gruppa-vuelos-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Vuelos легкие вещи:",
+				"id": "gruppa-vuelos-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p3",
+		"title": "Vuelos",
+		"short": "Vuelos",
+		"headings": [
+			{
+				"text": "Подгруппа «перелеты через гриф»",
+				"id": "podgruppa-perelety-cherez-grif"
+			},
+			{
+				"text": "Подгруппа «перелеты через гриф с сальто»",
+				"id": "podgruppa-perelety-cherez-grif-s-salto"
+			},
+			{
+				"text": "Подгруппа «сальто в зацеп»",
+				"id": "podgruppa-salto-v-zatsep"
+			}
+		]
+	},
+	{
+		"slug": "acros-slozhnye-veschi",
+		"title": "Acros сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА Acros сложные вещи:",
+				"id": "gruppa-acros-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА Acros легкие вещи:",
+				"id": "gruppa-acros-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p4",
+		"title": "Acros",
+		"short": "Acros",
+		"headings": [
+			{
+				"text": "Подгруппа Mortal",
+				"id": "podgruppa-mortal"
+			},
+			{
+				"text": "Подгруппа Salida de Mortal",
+				"id": "podgruppa-salida-de-mortal"
+			},
+			{
+				"text": "Подгруппа Caida",
+				"id": "podgruppa-caida"
+			},
+			{
+				"text": "Подгруппа Acro Estey",
+				"id": "podgruppa-acro-estey"
+			}
+		]
+	},
+	{
+		"slug": "500-slozhnye-veschi",
+		"title": "500 сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА 500 сложные вещи:",
+				"id": "gruppa-500-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА 500 легкие вещи:",
+				"id": "gruppa-500-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p8",
+		"title": "500",
+		"short": "500",
+		"headings": [
+			{
+				"text": "Подгруппа 500",
+				"id": "podgruppa-500"
+			},
+			{
+				"text": "Подгруппа Anclado 500",
+				"id": "podgruppa-anclado-500"
+			}
+		]
+	},
+	{
+		"slug": "16-slozhnye-veschi",
+		"title": "16 сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА 16 сложные вещи:",
+				"id": "gruppa-16-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА 16 легкие вещи:",
+				"id": "gruppa-16-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p11",
+		"title": "16",
+		"short": "16",
+		"headings": [
+			{
+				"text": "Подгруппа 16",
+				"id": "podgruppa-16"
+			},
+			{
+				"text": "Подгруппа Flor",
+				"id": "podgruppa-flor"
+			}
+		]
+	},
+	{
+		"slug": "8-slozhnye-veschi",
+		"title": "8 сложность",
+		"short": "Сложность",
+		"headings": [
+			{
+				"text": "ГРУППА 8 сложные вещи:",
+				"id": "gruppa-8-slozhnye-veschi"
+			},
+			{
+				"text": "ГРУППА 8 легкие вещи:",
+				"id": "gruppa-8-legkie-veschi"
+			}
+		]
+	},
+	{
+		"slug": "bl4p10",
+		"title": "8",
+		"short": "8",
+		"headings": [
+			{
+				"text": "Подгруппа 8",
+				"id": "podgruppa-8"
+			},
+			{
+				"text": "Подгруппа 11",
+				"id": "podgruppa-11"
+			}
+		]
+	}
+]

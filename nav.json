@@ -1,0 +1,526 @@
+[
+	{
+		"title": "1. Основные термины",
+		"slug": "bl1"
+	},
+	{
+		"title": "2. Хваты",
+		"slug": "bl2"
+	},
+	{
+		"title": "3. Положения",
+		"slug": "bl3"
+	},
+	{
+		"title": "4. Категории элементов",
+		"slug": "bl4",
+		"children": [
+			{
+				"title": "Giros",
+				"children": [
+					{
+						"title": "Soles/Stucker",
+						"slug": "bl4p1",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "solesstucker-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Semimortal/Quinta",
+						"slug": "bl4p2",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "semimortalquinta-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Vuelos",
+						"slug": "bl4p3",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "vuelos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Acros",
+						"slug": "bl4p4",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "acros-slozhnye-veschi"
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Figuras",
+				"children": [
+					{
+						"title": "Satan/Kit",
+						"slug": "bl4p5",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "satankit-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "EdP/EdE",
+						"slug": "bl4p6",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "edpede-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Estaticos",
+						"slug": "bl4p7",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "estaticos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "500",
+						"slug": "bl4p8",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "500-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Desechable",
+						"slug": "bl4p9",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "desechable-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "8",
+						"slug": "bl4p10",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "8-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "16",
+						"slug": "bl4p11",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "16-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Mortero",
+						"slug": "bl4p12",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "mortero-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Niveladas",
+						"slug": "bl4p13",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "niveladas-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Escuadra Anclada",
+						"slug": "bl4p14",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "escuadra-anclada-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Kid a Fuerza",
+						"slug": "bl4p15",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "kid-a-fuerza-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Olimpo/Artico",
+						"slug": "bl4p16",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "olimpoartico-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Portela",
+						"slug": "bl4p17",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "portela-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Pandorum",
+						"slug": "bl4p18",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "pandorum-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Candado",
+						"slug": "bl4p19",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "candado-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Candado Kraxila",
+						"slug": "bl4p20",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "candado-kraxila-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Kraxila",
+						"slug": "bl4p21",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "kraxila-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Extreme Fuerza Anclado",
+						"slug": "bl4p22",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "extreme-fuerza-anclado-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Iglesia",
+						"slug": "bl4p23",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "iglesia-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Kraken/Illusion",
+						"slug": "bl4p24",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "krakenillusion-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Uno/Alemana",
+						"slug": "bl4p25",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "unoalemana-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Uno Supremo/Alemana Suprema",
+						"slug": "bl4p26",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "uno-supremoalemana-suprema-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Kid/Kid Aleman",
+						"slug": "bl4p27",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "kidkid-aleman-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Kid Supremo",
+						"slug": "bl4p28",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "kid-supremo-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Perezoso/Saltador",
+						"slug": "bl4p29",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "perezososaltador-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Rio/Rompe Brazo",
+						"slug": "bl4p30",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "riorompe-brazo-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Esfera/Fesfera",
+						"slug": "bl4p31",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "esferafesfera-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Demonios",
+						"slug": "bl4p32",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "demonios-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Mini-Giros",
+						"slug": "bl4p33",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "mini-giros-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Mini-Vuelos",
+						"slug": "bl4p46",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "mini-vuelos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Blaztor",
+						"slug": "bl4p47",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "blaztor-slozhnye-veschi"
+							}
+						]
+					}
+				]
+			},
+			{
+				"title": "Yoyos",
+				"children": [
+					{
+						"title": "Inframundo",
+						"slug": "bl4p34",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "inframundo-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Inframundo Tensor",
+						"slug": "bl4p35",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "inframundo-tensor"
+							}
+						]
+					},
+					{
+						"title": "Ultrabone/Yoyo H",
+						"slug": "bl4p36",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "ultraboneyoyo-h-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Pogo/Magnun",
+						"slug": "bl4p37",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "pogomagnun-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Yoyo Medio",
+						"slug": "bl4p38",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "yoyo-medio-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Gan/Escuadra Yoyos",
+						"slug": "bl4p39",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "ganescuadra-yoyos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Inframundo-Y/otros",
+						"slug": "bl4p40",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "inframundo-yotros-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Yoyo Impulso",
+						"slug": "bl4p41",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "yoyo-impulso-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Yoyo Candado",
+						"slug": "bl4p42",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "yoyo-candado-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Trump/Aero Yoyos",
+						"slug": "bl4p43",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "trumpaero-yoyos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Cobra Yoyos",
+						"slug": "bl4p44",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "cobra-yoyos-slozhnye-veschi"
+							}
+						]
+					},
+					{
+						"title": "Hiper Yoyos",
+						"slug": "bl4p45",
+						"children": [
+							{
+								"title": "Сложность",
+								"slug": "hiper-yoyos-slozhnye-veschi"
+							}
+						]
+					}
+				]
+			}
+		]
+	},
+	{
+		"title": "5. Дополнительные фазы",
+		"slug": "bl5"
+	},
+	{
+		"title": "6. Модификаторы",
+		"slug": "bl6"
+	},
+	{
+		"title": "Сложность",
+		"children": [
+			{
+				"title": "Формулы сложного",
+				"slug": "formuly-slozhnogo-iz-neslozhnoe-neslozhnoe"
+			},
+			{
+				"title": "Общие сложные вещи",
+				"slug": "obschie-slozhnye-veschi"
+			}
+		]
+	}
+]
