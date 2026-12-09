@@ -27,14 +27,14 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 \- серия Kidocatapulta (в процессе). Подсерии в виде однофазных и двуфазных.
 
 > *работающие правила/схемы:*\
-> 1\. 180 а мортал = полвинта до сальтовой части\
-> мортал 180 = полвинта с сальтовой частью\
-> мортал а 180 = полвинта после сальтовой части\
-> 2\. Бэк а/фронт а в акросах теперь работают через хорнет а/кларо а\
+> 1\. 180 а Mortal = полвинта до сальтовой части\
+> Mortal 180 = полвинта с сальтовой частью\
+> Mortal а 180 = полвинта после сальтовой части\
+> 2\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (так как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, полейные доп. фазы (в кидовис).*
+> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, полейные доп. фазы (в Kidoflor).*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, БаБ прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
 
@@ -85,7 +85,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 (версии согнувшись \[Piked\]): угол в тазобед. суставе меньше 90°, угол в коленях 180°\
 (версии прогнувшись \[Extendida\]): прямое тело\
 9\. Фиксация приземления\
-10\. Фриз приземления\
+10\. Freez приземления\
 11\. качественное стартовое положение\
 12\. фиксация в стартовом положении
 
@@ -101,12 +101,12 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 
 > *работающие правила/схемы:*
 
-> 1\. 180 а салида де мортал= полвинта до сальтовой части\
-> салида де мортал 180 = полвинта с сальтовой частью\
-> салида де мортал а 180 = полвинта после сальтовой части\
+> 1\. 180 а Salida де Mortal= полвинта до сальтовой части\
+> Salida де Mortal 180 = полвинта с сальтовой частью\
+> Salida де Mortal а 180 = полвинта после сальтовой части\
 > 2\. СХЕМА по Salida de:\
-> 1\) По дефолту все Салида де делаются с отходом назад.\
-> 2\) К салиде дописывается имя дефолтного висового сальто = Салида де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
+> 1\) По дефолту все Salida де делаются с отходом назад.\
+> 2\) К Salida дописывается имя дефолтного висового сальто = Salida де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
 > 3\) Если делаем с отходом вперёд, то пишем Adelante. Например: Salida de Catapulta Adelante (переднее сальто вперёд с ног с грифа)\
 > 3\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
@@ -133,7 +133,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 (версии согнувшись \[Piked\]): угол в тазобед. суставе меньше 90°, угол в коленях 180°\
 (версии прогнувшись \[Extendida\]): прямое тело\
 8\. Фиксация приземления\
-9\. Фриз приземления\
+9\. Freez приземления\
 10\. качественное стартовое положение\
 11\. фиксация в стартовом положении
 
@@ -151,9 +151,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 \- серия Nivelada Caida (в процессе).
 
 > *работающие правила/схемы:*\
-> 1\. Бэк а/фронт а в акросах теперь работают через хорнет а/кларо а
+> 1\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а
 
-> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в эскуадру), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, БаБ прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
 
@@ -173,13 +173,13 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 6\. Тело параллельно грифу до приземления\
 7\. Приемлемый угол в коленях при приземлении (>120)\
 8\. Фиксация приземления\
-9\. Фриз приземления\
+9\. Freez приземления\
 10\. качественное стартовое положение\
 11\. фиксация в стартовом положении
 
-0\) наличие группировки (для мортал версий)\
-0\) ноги прямые (для мортал(2) версий)\
-0\) ноги вместе (для мортал(2) версий)\
+0\) наличие группировки (для Mortal версий)\
+0\) ноги прямые (для Mortal(2) версий)\
+0\) ноги вместе (для Mortal(2) версий)\
 0\) Ровность ног (для анти-версий)
 
 ### Подгруппа Acro Estey {#podgruppa-acro-estey}
@@ -199,9 +199,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 \- серия Tapia Caida. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Tapia Caida ([vk.cc/cvdHiE)](https://vk.ru/video-16030035_456241850), Ole Caida ([vk.cc/cvdHn1),](https://vk.ru/video-16030035_456241851) Tapia Caida a Mortal (в процессе) и Ole Caida a Mortal (в процессе).
 
 > *работающие правила/схемы:*\
-> 1\. 180 а палмдроп= полвинта до сальтовой части\
-> палмдроп 180 = полвинта с сальтовой частью\
-> палмдроп а 180 = полвинта после сальтовой части\
+> 1\. 180 а Palmdrop= полвинта до сальтовой части\
+> Palmdrop 180 = полвинта с сальтовой частью\
+> Palmdrop а 180 = полвинта после сальтовой части\
 > 2\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
 > *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Zuela, Asya, Vuelo, Flint, Arco.*
@@ -232,7 +232,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 (версии прогнувшись \[Extendida\]): прямое тело\
 12\. Затяг-Пауза-Запас после крутки\
 13\. Фиксация приземления\
-14\. Фриз приземления\
+14\. Freez приземления\
 15\. качественное стартовое положение\
 16\. фиксация в стартовом положении
 

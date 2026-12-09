@@ -27,4 +27,4 @@ Ahorcado (кроме Cubital/Aqua на зашейной руке), статус�
 
 Все серии кроме элемента Palepa
 
-Gran, Ogran, Maniaco, Impulso, все полейные и иные доп. фазы (номер 3) (кроме Ascender, Gump, Faradey, инверсо версии йойошек), Ole, Tapia, Hoja, Arco
+Gran, Ogran, Maniaco, Impulso, все полейные и иные доп. фазы (номер 3) (кроме Ascender, Gump, Faradey, Inverso версии йойошек), Ole, Tapia, Hoja, Arco

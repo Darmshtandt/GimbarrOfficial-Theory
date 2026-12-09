@@ -7,11 +7,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 
 # Satan/Kit {#satan-kit}
 
-**Satan/Kit** (сатановые) - это группа элементов, где основным движением является подъем из виса в эстей или подъем из виса с поворотом в кит. Исключения: Entrada (по дефолту быстрый), Ascender Anclado (делается в анкладо)
+**Satan/Kit** (сатановые) - это группа элементов, где основным движением является подъем из виса в Estey или подъем из виса с поворотом в Kit. Исключения: Entrada (по дефолту быстрый), Ascender Anclado (делается в Anclado)
 
-> Satan - из виса через Б в естей.\
-> Entrada - из виса через тенсор в естей.\
-> Kit - из виса через Б в кит.
+> Satan - из виса через Б в Estey.\
+> Entrada - из виса через Tensor в Estey.\
+> Kit - из виса через Б в Kit.
 
 Стандартные названия в группе: Satan, Kit. Подгруппы:
 
@@ -31,7 +31,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 \- серия Uno T a Fuerza. Подсерии в виде Uno T a Fuerza ([vk.cc/d1KyYT](https://vkvideo.ru/video-16030035_456246214)) и Cubase a Fuerza ([vk.cc/d1Kz3e](https://vkvideo.ru/video-16030035_171428759)).
 
 > *работающие правила/схемы:*\
-> 1\. Х/У + сатан + /ен Х + упавший флаг\
+> 1\. Х/У + Satan + /en Х + упавший флаг\
 > хваты прописываем соответственно по второй фазе\
 > Х - поворот с супинацией\
 > У - поворот с пронацией
@@ -39,13 +39,13 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 > *2. в случае изменения хвата в процессе вывода:*\
 > *- в сатанах писать стартовый хват-итоговый флаг. например Satan en Cubital-Contra Rosa.*\
 > *- в энтрадах тоже самое только для каждой руки в случае если каждая рука меняет хват при выводе, и флаги разные. если одинаковые то добавляем +s*\
-> *3. Если делаем доп. фазу в тенсор + ентрада из тенсора, то пишем просто имя доп. фазы в тенсор + ентрада (без доп. указания тенсора). Например: Ascender Satan (сатан через подтягивание на одной).*\
+> *3. Если делаем доп. фазу в Tensor + Entrada из Tensor, то пишем просто имя доп. фазы в Tensor + Entrada (без доп. указания Tensor). Например: Ascender Satan (Satan через подтягивание на одной).*\
 > *4. Если по характеру доп. фазы понятно какой будет характер основной фазы, то доп. обозначение ее характера не пишем. Например: Freez Tenin Entrada.*\
-> *5. В случае выполнения подъема полностью одноручно пишется уни к не симметричному аналогу элемента. Например: Uni Satan (а не уни ентрада а фуерза).*\
-> *6. Tlya - стандартное имя для всех артико сатанов.*\
-> *7. Статусных ентрад нет, только ентрада а фуерза и сатан версии.*
+> *5. В случае выполнения подъема полностью одноручно пишется Uni к не симметричному аналогу элемента. Например: Uni Satan (а не Uni Entrada а Fuerza).*\
+> *6. Tlya - стандартное имя для всех Artico сатанов.*\
+> *7. Статусных ентрад нет, только Entrada а Fuerza и Satan версии.*
 
-> *работающие доп.фазы: (все только для ентрад а фуерза сразу в тенсор или эстатикос типа Antitabla)* [*Descender*](bl5.md#i-medlennye-dop-fazy)*,* [*11*](bl5.md#i-medlennye-dop-fazy)*,* [*Bandera Polea a Fuerza*](bl5.md#i-medlennye-dop-fazy)*,* [Tenin Freez](bl5.md#i-medlennye-dop-fazy), [Crin (Crisally Inverso) Freez](bl5.md#i-medlennye-dop-fazy).
+> *работающие доп.фазы: (все только для ентрад а Fuerza сразу в Tensor или Estaticos типа Antitabla)* [*Descender*](bl5.md#i-medlennye-dop-fazy)*,* [*11*](bl5.md#i-medlennye-dop-fazy)*,* [*Bandera Polea a Fuerza*](bl5.md#i-medlennye-dop-fazy)*,* [Tenin Freez](bl5.md#i-medlennye-dop-fazy), [Crin (Crisally Inverso) Freez](bl5.md#i-medlennye-dop-fazy).
 
 > *работающие моды:* [*en X*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*en XX*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*en CC*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Cerca*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Asfixia*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Ahorcado*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,*[*Big May*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Big Ben*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Cerca Big Ben*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Rompededos*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Uni*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*New*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*en Ben X*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Ben C*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*M-Ben X*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*M-Ben C*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*M-X*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*M-C*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*Dedo*](bl6.md#i-gruppa-izmenenia-ruchnykh-polozheniy-posredstvom-otpuskania-vzaimodeystvia-zve)*,* [*БаБ и Е захваты*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*диосы*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Borde*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Goon*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Lanza*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*, Divanza,* [*Recto*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Aida*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Ex*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Para*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*все узлы (включая en Loto, en Lyso и йоги)*](bl6.md#iv-gruppa-vzaimodeystvie-nogi-nog-s-rukoy-ili-sheey-loto-isklyuchenie-podgruppa)*,* [*X (поворот)*](bl6.md#i-gruppa-izmenenie-ili-sokhranenie-storony-konechnogo-polozhenia-ili-dvizhenia-o)*,* [*Y (поворот)*](bl6.md#i-gruppa-izmenenie-ili-sokhranenie-storony-konechnogo-polozhenia-ili-dvizhenia-o)*,* [*Raptor*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Otro*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*перехваты основной фазы*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*a Fuerza*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*БаБ и Е прыжки основной фазы*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*БаБ прокруты*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Bibik*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Clave*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Kitsune*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Talon*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Peligroso*](bl6.md#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot)*,* [*Tarzan*](bl6.md#ii-gruppa-izmenenie-ili-sokhranenie-khvata-zakhvata-v-pryzhke-pri-bystrom-dvizhe)*,* [*Y (для ног)*](bl6.md#iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy)*,* [*X (для ног)*](bl6.md#iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy)*,* [*Arc*](bl6.md#iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy)*,* [*Silencia*](bl6.md#iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy)*,* [*Cicada*](bl6.md#iii-gruppa-kombinirovanie-svoystv-polozheniy-mezhdu-soboy)*.*
 
@@ -67,9 +67,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 8\. фиксация в конечном положении\
 9\. прямое тело\
 10\. нет закладывания кистей (90\*)\
-0\) качественный лотос/йога (для версий в лотосе/йоге)\
+0\) качественный Loto/йога (для версий в Loto/йоге)\
 0\) разница хода рук в упор минимальна (для Entrada)\
-0\) отсутствие упора плечом при выводе анкладо (только для фронтальных версий в Contra Rosa)
+0\) отсутствие упора плечом при выводе Anclado (только для фронтальных версий в Contra Rosa)
 
 ### Подгруппа Kit {#podgruppa-kit}
 
@@ -81,7 +81,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 > *работающие правила/схемы: unknown*\
 > *1. в случае изменения хвата в процессе вывода:*\
 > *- в китах писать стартовый хват-итоговый флаг. например Kit en Cubital-Contra Rosa.*\
-> 2\. Х/У + кит + ен Х + упавший флаг\
+> 2\. Х/У + Kit + en Х + упавший флаг\
 > хваты прописываем соответственно по второй фазе\
 > Х - поворот с супинацией\
 > У - поворот с пронацией
@@ -107,5 +107,5 @@ source: "https://vk.ru/@gimbarrofficial-bl4p5"
 7\. качественное конечное положение\
 8\. фиксация в конечном положении\
 9\. прямое тело\
-0\) качественный лотос/йога (для версий в лотосе/йоге)\
-0\) отсутствие упора плечом при выводе анкладо (только для фронтальных версий в Contra Rosa)
+0\) качественный Loto/йога (для версий в Loto/йоге)\
+0\) отсутствие упора плечом при выводе Anclado (только для фронтальных версий в Contra Rosa)

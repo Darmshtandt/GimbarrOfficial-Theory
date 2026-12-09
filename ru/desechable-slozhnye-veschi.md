@@ -29,4 +29,4 @@ Dedo (кроме флаговой (именно флаг, а не упавший
 
 Все серии кроме серия Estey Desechable, Desechable Anclado, M-Desechable
 
-11 (можно Chalito перед проворотом на тенсор)
+11 (можно Chalito перед проворотом на Tensor)

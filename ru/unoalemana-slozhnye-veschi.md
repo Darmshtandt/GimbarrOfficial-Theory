@@ -27,4 +27,4 @@ Dedo (для неосновной руки) (Normal/Seudo (для висов)), 
 
 Все серии кроме серия Vetka, серия Globo, все Medio Ungan (не считая Peligroso междуногой версии), серия Ungan Tarzan, серия Apolo Tarzan, серия Single Tarzan, серия Borz (можно только двуручные), Uno-T (одноручные)
 
-все полейные и иные доп. фазы (номер 3) (кроме Deitor, Altero, Gump, Polea del L, Ruido, Madj, Faradey, инверсо версии йойошек. Только Y Aitor и Y B-Aitor)
+все полейные и иные доп. фазы (номер 3) (кроме Deitor, Altero, Gump, Polea del L, Ruido, Madj, Faradey, Inverso версии йойошек. Только Y Aitor и Y B-Aitor)

@@ -26,7 +26,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 \- серия Flintpies через гриф. Подсерии в виде версий на махе вперед, на махе назад и из упоров.
 
 > *работающие правила/схемы:*\
-> *1.* СХЕМА по ВУЕЛПАЙ:\
+> *1.* СХЕМА по Vuelpie:\
 > 1\) Pies + градусы (180,360,540 и т.д.) - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом\
 > 2)Vuelpies - Pies с изменённым начальным положением и движением через себя/заспинного зацепа\
 > 3\) Flintpies - Pies с изменённым начальным положением и движением перед собой\
@@ -35,44 +35,44 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Pies 360 Adelante -подколенное 360 на махе вперёд (лицом вперед)\
 > +при смене узловых ног или/и зацепе не подколеньями пишем через дефис начальное и конечное в конце элемента \[Pies 360 In Peligroso-Outs\] \[Pies 360 Ins-Peligrosos-out-in\] \[Pies 360 In \] \[Pies 360 en Outs\]\
 > =========Vuelpies/Flintpies==========\
-> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через катапульту)\
+> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
-> -Flor Flintpies - вариант через рывок из виса сзади в флинтпайс (как на хорнет а мортал из виса сзади)\
+> -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
 > -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
-> Komanecci Vuelpies - Версия из эстея, передним сальто в колени\
+> Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
 > -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
-> -Balón pies - из сентадоэстея крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
+> -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
-> -Xiao Rujitsu Vuelpies - фронт а катапулта в подколенья\
-> -Corbut Vuelpies - Перекрученный корбут в подколенья\
+> -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
+> -Corbut Vuelpies - Перекрученный Korbut в подколенья\
 > -Furia Vuelpies - Из стойки в подколенья через себя\
 > -Furia Flintpies - Из стойки в подколенья перед собой\
-> -Tkachev Vuelpies - Ткачев в подколенья\
-> -Flor Tkachev Vuelpies - Ткачев из виса сзади в подколенья\
+> -Tkachev Vuelpies - Tkachev в подколенья\
+> -Flor Tkachev Vuelpies - Tkachev из виса сзади в подколенья\
 > -O Vuelpies - спад с живота в сторону головы в подколенья\
 > -O Flintpies - спад с живота в сторону ног в подколенья\
 > -Japones - спад с поясницы в подколенья\
-> Sincope - спад с седа вперед (аделанте универсалес начало)\
+> Sincope - спад с седа вперед (Adelante Universales начало)\
 > =======Моды и доп. фазы =====\
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
-> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в артико + дописываем лото если допфаза была в лотосе,\
+> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем бибик/клейв если во время флинтпай/вуелпай/пай был бибик/клейв\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
 > К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в медио (*н*апример japones и sincope)\
+> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
 > 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
-> акрос\
-> вуелос\
-> мини вуелос\
-> демониос - рохос\
-> йойо медио\
-> ромпе брасо/рио\
+> Acros\
+> Vuelos\
+> мини Vuelos\
+> Demonios - рохос\
+> Yoyo Medio\
+> Rompe Brazo/Rio\
 > 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть суела
+> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в эскуадру), Descender, Tenin, Deitor.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
 
@@ -110,7 +110,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 0\) ноги вместе (для версий Piked, Extendida)\
 0\) фронтальная траектория схода (для Epsilion, Tkachev, Muerto Tkachev)\
 0\) одновременный проворот плеч (для Epsilion)\
-0\) качественный лотос/гусано/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/гусано/йога (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)\
 0\) отсутствие паузы (при исполнениии с доп. фазой)\
 0\) качественный заход (подгруппы Semimortal, Sol/Stucker в качестве доп. фазы) 0) качественный отмах/перемах (для версий с Impulso, Gran, Maniaco, Muerto, Specter, Ole, Tapia)
@@ -124,13 +124,13 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 \- серия Vuelpies через гриф. Подсерии в виде версий на махе назад, на махе вперед и из упоров.
 
 > *работающие правила/схемы:*\
-> *1.* 180 а мортал = полвинта до сальтовой части\
-> мортал 180 = полвинта с сальтовой частью\
-> мортал а 180 = полвинта после сальтовой части\
-> 2\. Бэк а/фронт а в акросах теперь работают через хорнет а/кларо а\
+> *1.* 180 а Mortal = полвинта до сальтовой части\
+> Mortal 180 = полвинта с сальтовой частью\
+> Mortal а 180 = полвинта после сальтовой части\
+> 2\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.\
-> 5\. СХЕМА по ВУЕЛПАЙ:\
+> 5\. СХЕМА по Vuelpie:\
 > 1\) Pies + градусы (180,360,540 и т.д.) - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом\
 > 2)Vuelpies - Pies с изменённым начальным положением и движением через себя/заспинного зацепа\
 > 3\) Flintpies - Pies с изменённым начальным положением и движением перед собой\
@@ -139,44 +139,44 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Pies 360 Adelante -подколенное 360 на махе вперёд (лицом вперед)\
 > +при смене узловых ног или/и зацепе не подколеньями пишем через дефис начальное и конечное в конце элемента \[Pies 360 In Peligroso-Outs\] \[Pies 360 Ins-Peligrosos-out-in\] \[Pies 360 In \] \[Pies 360 en Outs\]\
 > =========Vuelpies/Flintpies==========\
-> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через катапульту)\
+> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
-> -Flor Flintpies - вариант через рывок из виса сзади в флинтпайс (как на хорнет а мортал из виса сзади)\
+> -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
 > -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
-> Komanecci Vuelpies - Версия из эстея, передним сальто в колени\
+> Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
 > -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
-> -Balón pies - из сентадоэстея крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
+> -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
-> -Xiao Rujitsu Vuelpies - фронт а катапулта в подколенья\
-> -Corbut Vuelpies - Перекрученный корбут в подколенья\
+> -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
+> -Corbut Vuelpies - Перекрученный Korbut в подколенья\
 > -Furia Vuelpies - Из стойки в подколенья через себя\
 > -Furia Flintpies - Из стойки в подколенья перед собой\
-> -Tkachev Vuelpies - Ткачев в подколенья\
-> -Flor Tkachev Vuelpies - Ткачев из виса сзади в подколенья\
+> -Tkachev Vuelpies - Tkachev в подколенья\
+> -Flor Tkachev Vuelpies - Tkachev из виса сзади в подколенья\
 > -O Vuelpies - спад с живота в сторону головы в подколенья\
 > -O Flintpies - спад с живота в сторону ног в подколенья\
 > -Japones - спад с поясницы в подколенья\
-> Sincope - спад с седа вперед (аделанте универсалес начало)\
+> Sincope - спад с седа вперед (Adelante Universales начало)\
 > =======Моды и доп. фазы =====\
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
-> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в артико + дописываем лото если допфаза была в лотосе,\
+> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем бибик/клейв если во время флинтпай/вуелпай/пай был бибик/клейв\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
 > К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в медио (*н*апример japones и sincope)\
+> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
 > 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
-> акрос\
-> вуелос\
-> мини вуелос\
-> демониос - рохос\
-> йойо медио\
-> ромпе брасо/рио\
+> Acros\
+> Vuelos\
+> мини Vuelos\
+> Demonios - рохос\
+> Yoyo Medio\
+> Rompe Brazo/Rio\
 > 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть суела
+> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в эскуадру), Descender, Tenin, Deitor.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
 > *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
 
@@ -215,7 +215,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 18\. фиксация в конечном положении
 
 0\) ноги вместе (для версий Piked, Extendida)\
-0\) качественный лотос/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/йога (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)
 
 ### Подгруппа «сальто в зацеп» {#podgruppa-salto-v-zatsep}
@@ -227,12 +227,12 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 \- серия Vuelpies ([vk.cc/d0hFuW](https://vkvideo.ru/video-16030035_456246197)). Подсерии в виде версий на махе назад, на махе вперед и из упоров.
 
 > *работающие правила/схемы:*\
-> *1.* Mortal en Flor (бывш. Jaeger Inverso Flor, который бывший ех-флор). Потому что егерь наоборот это бэк ту бэк, и не сходится глобально.\
+> *1.* Mortal en Flor (бывш. Jaeger Inverso Flor, который бывший ех-Flor). Потому что Jaeger наоборот это бэк ту бэк, и не сходится глобально.\
 > По хватам для виса сзади:\
 > a) если держимся сверху = дефолт\
-> b) если держимся снизу = ен нормалс\
-> c) если два кубитала = ен апокалипсисес\
-> 2\. СХЕМА по ВУЕЛПАЙ:\
+> b) если держимся снизу = en Normals\
+> c) если два Cubital = en Apocalipsises\
+> 2\. СХЕМА по Vuelpie:\
 > 1\) Pies + градусы (180,360,540 и т.д.) - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом\
 > 2)Vuelpies - Pies с изменённым начальным положением и движением через себя/заспинного зацепа\
 > 3\) Flintpies - Pies с изменённым начальным положением и движением перед собой\
@@ -241,55 +241,55 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Pies 360 Adelante -подколенное 360 на махе вперёд (лицом вперед)\
 > +при смене узловых ног или/и зацепе не подколеньями пишем через дефис начальное и конечное в конце элемента \[Pies 360 In Peligroso-Outs\] \[Pies 360 Ins-Peligrosos-out-in\] \[Pies 360 In \] \[Pies 360 en Outs\]\
 > =========Vuelpies/Flintpies==========\
-> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через катапульту)\
+> -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
-> -Flor Flintpies - вариант через рывок из виса сзади в флинтпайс (как на хорнет а мортал из виса сзади)\
+> -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
 > -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
-> Komanecci Vuelpies - Версия из эстея, передним сальто в колени\
+> Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
 > -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
-> -Balón pies - из сентадоэстея крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
+> -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
-> -Xiao Rujitsu Vuelpies - фронт а катапулта в подколенья\
-> -Corbut Vuelpies - Перекрученный корбут в подколенья\
+> -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
+> -Corbut Vuelpies - Перекрученный Korbut в подколенья\
 > -Furia Vuelpies - Из стойки в подколенья через себя\
 > -Furia Flintpies - Из стойки в подколенья перед собой\
-> -Tkachev Vuelpies - Ткачев в подколенья\
-> -Flor Tkachev Vuelpies - Ткачев из виса сзади в подколенья\
+> -Tkachev Vuelpies - Tkachev в подколенья\
+> -Flor Tkachev Vuelpies - Tkachev из виса сзади в подколенья\
 > -O Vuelpies - спад с живота в сторону головы в подколенья\
 > -O Flintpies - спад с живота в сторону ног в подколенья\
 > -Japones - спад с поясницы в подколенья\
-> Sincope - спад с седа вперед (аделанте универсалес начало)\
+> Sincope - спад с седа вперед (Adelante Universales начало)\
 > =======Моды и доп. фазы =====\
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
-> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в артико + дописываем лото если допфаза была в лотосе,\
+> +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем бибик/клейв если во время флинтпай/вуелпай/пай был бибик/клейв\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
 > К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в медио (*н*апример japones и sincope)\
+> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
 > 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
-> акрос\
-> вуелос\
-> мини вуелос\
-> демониос - рохос\
-> йойо медио\
-> ромпе брасо/рио\
+> Acros\
+> Vuelos\
+> мини Vuelos\
+> Demonios - рохос\
+> Yoyo Medio\
+> Rompe Brazo/Rio\
 > 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть суела\
-> 3\. 180 а мортал = полвинта до сальтовой части мортал\
+> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela\
+> 3\. 180 а Mortal = полвинта до сальтовой части Mortal\
 > 180 = полвинта с сальтовой частью\
-> мортал а 180 = полвинта после сальтовой части\
-> 4\. Бэк а/фронт а в акросах теперь работают через хорнет а/кларо а\
+> Mortal а 180 = полвинта после сальтовой части\
+> 4\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
 > 5\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 6\. СХЕМА по Salida de:\
-> 1\) По дефолту все Салида де делаются с отходом назад.\
-> 2\) К салиде дописывается имя дефолтного висового сальто = Салида де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
+> 1\) По дефолту все Salida де делаются с отходом назад.\
+> 2\) К Salida дописывается имя дефолтного висового сальто = Salida де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
 > 3\) Если делаем с отходом вперёд, то пишем Adelante. Например: Salida de Catapulta Adelante (переднее сальто вперёд с ног с грифа)\
 > 7\. Если делаем сальто (или его часть) в какой-то упор, то пишем имя сальто + имя упора в который сделали. Исключения: серии Mortal Kit и Mortal Tarzan, где такие вещи называются через имена прыжков и перехватов (но если появляется сальтовый мод, то работает вышеописанная схема).\
 > 8\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в эскуадру), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
 
@@ -331,7 +331,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 0\) затяг-Пауза-Запас после крутки (для Palmdrop в зацеп)\
 0\) отсутствие смещения в сторону (для Korbut, Salida de Catapulta в зацеп, Strap в зацеп)\
 0\) наличие фазы полета (для Vivo Vuelo de Trebuchet)\
-0\) качественный лотос/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/йога (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)\
 0\) отсутствие паузы (при исполнениии с доп. фазой)\
 0\) качественный заход (подгруппы Semimortal, Sol/Stucker в качестве доп. фазы) 0) качественный отмах/перемах (для версий с Impulso, Gran, Maniaco, Muerto, Ole, Tapia)

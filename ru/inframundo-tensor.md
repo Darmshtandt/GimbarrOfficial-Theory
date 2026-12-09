@@ -25,6 +25,6 @@ Normal, Cripta/Seudo Muñeca/Chalito (неосновная рука), Anclado/Co
 
 en X/C, Ahorcado, Big May, Big Ben, Cerca Big Ben, en Ben X, Ben C,M-Ben X, M-Ben C, M-X, Diesel, Dedo (неосновная рука, только висы), K, Pronto, Azamat, Recto, Aida, Pod, Candy, Sapo, X (поворот), Y (поворот), Adelante, P/S, Ambar, Rev, Inverso, Hornet, Otro (для Magnun Otra)
 
-Все серии кроме всех подгруппы Cristo Yoyo, всех версий с прямой неосновной рукой, всех версий из рэмбо и его видов
+Все серии кроме всех подгруппы Cristo Yoyo, всех версий с прямой неосновной рукой, всех версий из Rambo и его видов
 
 Kamala, Gran, Ogran, Maniaco, Impulso, Ole, Asya, Tapia, 11, Mini-Giros, Hoja, Intro, Ingram, Estey, Zuela, Suicida, Rio, Flint, Arco

@@ -25,6 +25,6 @@ Normal, Seudo/Cubital/Chalito (во Flor или Tensor)/Aqua/Cripta/Muñeca/Seud
 
 en X, Cerca, Uni, Dedo (неосновная рука (только для висов), K, Pronto, Azamat, Recto (кроме Contra W и Molech M), Candy, Talon, Peligroso, дефолтные одноножные узлы (на неосновной) (кроме всех Espiral и Anti Candado Supremo), P/S, X (поворот), Y (поворот), Adelante, Ambar, Rev, перехваты (только перехват в Normal из Contra Ultra), Inverso, Sapo
 
-Все серии кроме всех серий из Escuadra и ее версий или через (в том числе Aero), Pogo/Magnun, Yoyo Impulso, Yoyo Candado Medio Yoyo (только элемент Medio Yoyo H en Seudo), все версии в упавшие флаги (и в принципе с нивеладой в упавшем флаге)
+Все серии кроме всех серий из Escuadra и ее версий или через (в том числе Aero), Pogo/Magnun, Yoyo Impulso, Yoyo Candado Medio Yoyo (только элемент Medio Yoyo H en Seudo), все версии в упавшие флаги (и в принципе с Nivelada в упавшем флаге)
 
 Gran, Ogran, Maniaco, Muerto, Impulso, Kamala, Ole, Tapia, 11, Mini-Giros, Hoja, Intro, Ingram, Estey, Zuela, Rio, Arco

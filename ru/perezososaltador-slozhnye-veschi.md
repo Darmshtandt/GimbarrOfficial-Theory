@@ -21,6 +21,6 @@ en XX, CC, en XXX, CCC, New, Dedo (основная рука), все узлы (
 
 Contrado (только Omega), Cubital, Normal, Seudo (кроме Perezoso), Anclado, Contra, Puño
 
-en X/C (все вышеперечисленные хват и флаги кроме двух флажков или кита скрестно), Recto (кроме W версий), Onix, Otro, все перехваты (кроме Insidioso en Puño)
+en X/C (все вышеперечисленные хват и флаги кроме двух флажков или Kit скрестно), Recto (кроме W версий), Onix, Otro, все перехваты (кроме Insidioso en Puño)
 
 Все серии кроме серии Invention (одноручно), Stan, Corredera (одноручно. кроме дефолтной версии и en Contra)

@@ -25,6 +25,6 @@ Normal, Cubital, Seudo (только для Aquario), Anclado, Contra, Unic, Con
 
 en X/C, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C (только в доп. фазе), K, Pronto, Recto (кроме Contra W и Molech M), Sapo, дефолтные узлы (кроме Anti Candado, Anti Candado Supremo, Badle Supremo, Espiral и его версии, Maggot, Maggot Supremo, Luthor, Luthor Supremo, Mercer, Mercer Supremo), Anti (только en Cubital), X (поворот), Y (поворот), Adelante, Tarzan
 
-Все серии кроме всех версий Yoyo Prime, Cocaine и остальных из рэмбо и подобных
+Все серии кроме всех версий Yoyo Prime, Cocaine и остальных из Rambo и подобных
 
 Ogran, Impulso, Ole, Tapia, 11, Intro, Ingram, Estey, Zuela, Rio, Arco, все полейные и иные доп. фазы (номер 3) (кроме Reverso, Deitor, Incoob, Polea del L, Polea из Zuela, аналогичных по высоте положений и выше, Gump, Altero, Q Caida и тп, всех Aitor, Faradey, Inel, Madj, Ruido)

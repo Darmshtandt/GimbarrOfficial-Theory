@@ -19,7 +19,7 @@ Dedo (основная рука), Dedo + Cubital (неосновная рука)
 
 Normal, Seudo, Chalito (только Chalito перед прокрутом в подгруппах Azteca и Rambo), Anclado, Contra
 
-en X/C/en XX/CC (для Rambo с раскрута) (кроме версии в чалито то есть рамбо зет и подобных), Otro (Torsion), Y (для ног), X (для ног), Pronto
+en X/C/en XX/CC (для Rambo с раскрута) (кроме версии в Chalito то есть Rambo Zet и подобных), Otro (Torsion), Y (для ног), X (для ног), Pronto
 
 Все серии кроме версий в упавших флагах
 

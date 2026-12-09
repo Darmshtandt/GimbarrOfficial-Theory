@@ -9,49 +9,49 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 
 **Estaticos** (статичные и стато-динамические) - это группа элементов, где основным движением является удержание тела горизонтально/вертикально с помощью силы, или попадания в эти положения. Исключения: подгруппа Extreme Fuerza. Только в данной группе для медленных элементов используются быстрые доп. фазы.
 
-> 1\. СХЕМА по движениям в эстатикос:\
+> 1\. СХЕМА по движениям в Estaticos:\
 > 0.1) В случае быстрых движений пишется имя быстрого элемента en имя статического элемента. Например: Arcoalemana en Arco Estatico, Demonio en Tabla. Для некоторых подобных элементов в Tabla/Planche пишутся уникальные названия (см. ниже).\
 > 0.2) В случае поворотов во время выполнения статических элементов пишется 180/360/540 и тд. По дефолту поворот в пронацию. Если выполняется поворот в супинацию, дописывается Inverso.\
 > Примеры: 180 Uni Crock, Inverso 360 Uni Tabla.\
 > 0.3) Для двуручных версий с крестами пишется стартовый и конечный моды крестов рук. Дефолт подразумевает выполнение двуручного поворота из стандартных для данного статического элемента хватов (например, для Antitabla - из верхних). Дописываемые хваты применяются к стартовому положению (причем порядок важен, см. схема по крестам рук блок 6).\
 > Примеры: X 180 Planche en Cubital en Seudo (из обратный поверх нижнего в крест поворот в Planche без креста верхними), 180 Antitabla en X en Seudo en Cubital (из нижний и обратный в Antitabla поворот на 180 в крест верхними).\
-> При движениях в эстатикос можно выявить такие вещи:\
-> 1\) Если дефолтное конечное положение смежно с положением группы эстатикос, то возможна замена. Например:\
-> Вис сзади - табла\
-> Кит - табла анклада.\
-> 2\) Эстеи и упавшие флаги, только в случае наличия в дефолтном элементе подъёма махом, где эстей конкретное конечное положение, чтобы не допустить например подъем разгибом где ты просто из естея поднимешься в тот же планш\
-> 3\) Если в элементе присутствует простое попадание в эстатикос то это не отдельный элемент. Простые попадания:\
-> 3.1)Естей - углы, планши, стойки\
-> 3.2)Сентадоестей - углы, планши, стойки\
-> 3.3)Суела - углы, планши, стойки\
+> При движениях в Estaticos можно выявить такие вещи:\
+> 1\) Если дефолтное конечное положение смежно с положением группы Estaticos, то возможна замена. Например:\
+> Вис сзади - Tabla\
+> Kit - Tabla Anclada.\
+> 2\) Эстеи и упавшие флаги, только в случае наличия в дефолтном элементе подъёма махом, где Estey конкретное конечное положение, чтобы не допустить например подъем разгибом где ты просто из Estey поднимешься в тот же планш\
+> 3\) Если в элементе присутствует простое попадание в Estaticos то это не отдельный элемент. Простые попадания:\
+> 3.1)Estey - углы, планши, стойки\
+> 3.2)Sentadoestey - углы, планши, стойки\
+> 3.3)Zuela - углы, планши, стойки\
 > 3.4)Подъем из-под низу в гор. висы\
-> 3.5)Разворот напрямую из смежного с одним эстатикос в другое эстатикос этой же подгруппы (пример: в мантидос разворот в передний вис)
+> 3.5)Разворот напрямую из смежного с одним Estaticos в другое Estaticos этой же подгруппы (пример: в Mantidos разворот в передний вис)
 >
-> Где применяется данная схема (какие элементы могут быть доп. фазами для эстатикос):\
-> Семимортал/кинта\
-> Вуелос\
-> Мини-вуелос\
-> Демониос\
-> Мини-хирос\
-> Уно супремо/алемана супремо\
-> Кид супремо\
-> Серия рио тарзан\
+> Где применяется данная схема (какие элементы могут быть доп. фазами для Estaticos):\
+> Semimortal/Quinta\
+> Vuelos\
+> Мини-Vuelos\
+> Demonios\
+> Mini-Giros\
+> Uno Supremo/Alemana Supremo\
+> Kid Supremo\
+> Серия Rio Tarzan\
 > \+ медленные переходы:\
 > движения заимствованные из СГ или скомбинированные на основе заимствованных из СГ элементов/движений могут присутствовать здесь:\
 > 1\) Горизонтальные упоры в вертикальные и наоборот\
 > 2\) Горизонтальные упоры в горизонтальные упоры (активное изменение ширины)\
-> 3\) Горизонтальные висы в горизонтальные висы (титаниум)\
-> 2\. СХЕМА по названиям движений в эстатикос:\
-> 1\) Если эстатикос в начальном положении пишем его до основного имени. Например: Antitabla Demonio\
-> 2\) Если эстатикос в конечном положении, то пишем его после основного имени через en. Например: Demonio en Tabla\
-> 3\) Если в элементе эстатикос и в начале, и в конце и при этом они одинаковые, то пишем имя эстатикос во множественном числе до основного имени элемента. Например: Arco Estaticos Muerto Kid Supremo Tarzan\
-> Иначе если эстатикос и в начале, и в конце и они разные, то пишем их совмещай пункты 1 и 2. Например: Antitabla Demonio en Tabla\
-> 4\) В медленных элементах с переходом из одного эстатикос/положения в другое эстатикос пишем названия этих эстатикос/эстатикос и положения через а. Например, Parada a Planche\
-> 3\. СХЕМА по прыжкам в эстатикос (являются доп. фазами хоть и не пишутся):\
+> 3\) Горизонтальные висы в горизонтальные висы (Titanium)\
+> 2\. СХЕМА по названиям движений в Estaticos:\
+> 1\) Если Estaticos в начальном положении пишем его до основного имени. Например: Antitabla Demonio\
+> 2\) Если Estaticos в конечном положении, то пишем его после основного имени через en. Например: Demonio en Tabla\
+> 3\) Если в элементе Estaticos и в начале, и в конце и при этом они одинаковые, то пишем имя Estaticos во множественном числе до основного имени элемента. Например: Arco Estaticos Muerto Kid Supremo Tarzan\
+> Иначе если Estaticos и в начале, и в конце и они разные, то пишем их совмещай пункты 1 и 2. Например: Antitabla Demonio en Tabla\
+> 4\) В медленных элементах с переходом из одного Estaticos/положения в другое Estaticos пишем названия этих Estaticos/Estaticos и положения через а. Например, Parada a Planche\
+> 3\. СХЕМА по прыжкам в Estaticos (являются доп. фазами хоть и не пишутся):\
 > 1\) Прыжок может выполняться только на обеих руках\
-> 2\) Схема для прыжка без смены положения - имя эстатикос + имя перехвата/прыжка во множественном числе или два имени в единственном. Например: Planche Flys, Supra Planche Anti Insidioso\
-> 3\) Схема для прыжка из одного эстатикос в другое - имя эстатикос из которого делаем + ен + имя эстатикос в которое делаем + имя перехвата/прыжка во множественном числе или два имени в единственном. Например: Crock en Planche Insidiosos\
-> 4\. *в случае изменения хвата в процессе удержания эстатикос или медленного перехода:*\
+> 2\) Схема для прыжка без смены положения - имя Estaticos + имя перехвата/прыжка во множественном числе или два имени в единственном. Например: Planche Flys, Supra Planche Anti Insidioso\
+> 3\) Схема для прыжка из одного Estaticos в другое - имя Estaticos из которого делаем + en + имя Estaticos в которое делаем + имя перехвата/прыжка во множественном числе или два имени в единственном. Например: Crock en Planche Insidiosos\
+> 4\. *в случае изменения хвата в процессе удержания Estaticos или медленного перехода:*\
 > *- писать стартовый хват/флаг-итоговый хват/флаг (флаг если делается из/во флаг). например Planche en Seudo-Normal.*\
 > *5. ПРАВИЛО: хваты доп. фазы подстраиваются под хваты основной фазы в Estaticos*
 
@@ -73,7 +73,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Parada a Fuerza (в процессе).
 
 > *работающие правила/схемы:*\
-> 1\. ПРАВИЛО: элемент из эстатикос поворот из стойки в стойку в отдельности не должен иметь большого оборота до или после поворота (но в связке может), иначе он становится стакером\
+> 1\. ПРАВИЛО: элемент из Estaticos поворот из стойки в стойку в отдельности не должен иметь большого оборота до или после поворота (но в связке может), иначе он становится Stucker\
 > 2.* в случае изменения хвата в процессе вывода:*\
 > *- стартовый хват/флаг-итоговый хват/флаг. например Planche a Parada en Cubital-Seudo.*\
 > *3. ПРАВИЛО по Imperial: минимальная раскачка (отклонение в несколько градусов от вертикали) или ее отсутствие - часть техники Imperial.*\
@@ -102,7 +102,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 7\. Прямые руки\
 8\. Отсутствие лишних движений\
 9\. Фиксация в конечном положении (>= 2cек)\
-0\) качественный лотос (для версий в лотосе)\
+0\) качественный Loto (для версий в Loto)\
 0\) качественное промежуточное положение (для Impulsa)\
 0\) сохранение траектории по месту прилета (для Impulsa)\
 0\) качественное конечное положение (для Impulsa)\
@@ -121,9 +121,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Manna (в процессе)
 
 > *работающие правила/схемы:*\
-> 1\. арко = положение\
-> арко естатико = елемент из естатикос\
-> аркоалемана = подъем двумя\
+> 1\. Arco = положение\
+> Arco Estatico = елемент из Estaticos\
+> Arcoalemana = подъем двумя\
 > 2\. *в случае изменения хвата в процессе вывода:*\
 > *- стартовый хват/флаг-итоговый хват/флаг. например Planche a Arco Estatico en Cubital-Seudo.*
 
@@ -147,7 +147,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 7\. Отсутствие лишних движений\
 8\. Фиксация в положении (>= 2cек)\
 9\. Максимальная оттяжка в плечах (для Manna)\
-0\) качественный лотос (для версий в лотосе)\
+0\) качественный Loto (для версий в Loto)\
 0\) Вертикальность ног (для вертикального варианта)\
 0\) Минимальный угол (=0) (для вертикального варианта)\
 0\) Ноги вместе (для Full версий)\
@@ -188,7 +188,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 8\. Мин/макс уход\
 9\. Отсутствие лишних движений\
 10\. Фиксация в положении (>= 2cек)\
-0\) качественный лотос (для версий в лотосе)\
+0\) качественный Loto (для версий в Loto)\
 0\) Максимальный сгиб руки (согнутая рука в Planche Anclado)\
 0\) Ноги вместе (для Full версий)\
 0\) одновременность смены хвата (для версий со сменой хвата на обеих руках)
@@ -232,7 +232,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 6\. Статичность\
 7\. Отсутствие лишних движений\
 8\. Фиксация в положении (>= 2cек)\
-0\) Качественный лотос (для версий в лотосе)\
+0\) Качественный Loto (для версий в Loto)\
 0\) Отсутствие контакта руки/торс (Crock a Fuerza)\
 0\) Мин/макс уход (для a Fuerza)\
 0\) Ноги вместе (для Full версий)\
@@ -247,7 +247,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Tabla T ([vk.cc/d0hDfQ](https://vkvideo.ru/video-16030035_456246235))\
 \- серия Tabla Sentadoestey (в процессе)\
 \- серия Tabla Ocho ([vk.cc/cSXCKz](https://vkvideo.ru/video-16030035_456245686))\
-\- серия Enforcer (в процессе) (быстрые спады в таблу)\
+\- серия Enforcer (в процессе) (быстрые спады в Tabla)\
 \- серия Victorian (в процессе) (Antitabla на максимальной ширине)\
 \- серия Antitabla ([vk.cc/cSXr5x](https://vkvideo.ru/video-16030035_456245564))\
 \- серия Antitabla Anclada (в процессе)\
@@ -255,7 +255,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Antitabla T ([vk.cc/cSXr8X](https://vkvideo.ru/video-16030035_456245566))\
 \- серия B-Antitabla ([vk.cc/d1Tpa6](https://vkvideo.ru/video-16030035_456246307))\
 \- серия Antitabla Estey (в процессе)\
-\- серия Mercenary (в процессе) (быстрые спады в антитаблу)\
+\- серия Mercenary (в процессе) (быстрые спады в Antitabla)\
 \- серия Antivictorian (в процессе) (Tabla на максимальной ширине)
 
 > *работающие правила/схемы:*\
@@ -283,11 +283,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 8\. Отсутствие лишних движений\
 9\. Фиксация в положении (>= 2cек)\
 10\. Отсутствие плечевого отклонения\
-0\) качественный лотос (для версий в лотосе)\
+0\) качественный Loto (для версий в Loto)\
 0\) Согнутые руки(\<90) (для Tabla Tensor)\
 0\) Отсутствие закладывания (для Tabla Tensor)\
 0\) Касание телом (для Tabla Tensor, Tabla Anclada)\
-0\) сохранение положения тела в табле на протяжении всего исполнения (для Super Tabla)\
+0\) сохранение положения тела в Tabla на протяжении всего исполнения (для Super Tabla)\
 0\) разница хода рук минимальна (для Super Tabla)\
 0\) качественный угол (для Titanium)\
 0\) отсутствие ускорения в моменте раскрытия-закладывания (для Titanium)\
@@ -305,22 +305,22 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Bandera Dragon ([vk.cc/d0hHjr](https://vkvideo.ru/video-16030035_456246173))\
 \- серия Bandera Satélite (в процессе)\
 \- серия Bandera Antisatélite (в процессе)\
-\- серия Anclado Bandera (анклады на диосе). Подсерии в виде Anclado Bandera (в процессе), Anclado Super Bandera (в процессе), Anclado Bandera Dragon (в процессе), Anclado Bandera Satélite (в процессе) и Anclado Bandera Antisatélite (в процессе).\
+\- серия Anclado Bandera (анклады на Diosa). Подсерии в виде Anclado Bandera (в процессе), Anclado Super Bandera (в процессе), Anclado Bandera Dragon (в процессе), Anclado Bandera Satélite (в процессе) и Anclado Bandera Antisatélite (в процессе).\
 \- серия Bandera en Ultra (низкие упавшие флаги на грифе). Подсерии в виде Bandera en Ultra ([vk.cc/d0hHeE](https://vkvideo.ru/video-16030035_456246175)), Super Bandera en Ultra (в процессе), Bandera de Estreño en Ultra (в процессе), Bandera Dragon en Ultra (в процессе), Bandera Satélite en Ultra (в процессе) и Bandera Antisatélite en Ultra (в процессе).\
-\- серия Codo Bandera (кодо на диосе). Подсерии в виде Codo Bandera (в процессе), Codo Super Bandera (в процессе), Codo Bandera Dragon (в процессе), Codo Bandera Satélite (в процессе) и Codo Bandera Antisatélite (в процессе).\
-\- серия Paleta Bandera (упавшие естеи на диосе). Подсерии в виде Paleta Bandera (в процессе), Paleta Super Bandera (в процессе), Paleta Bandera Dragon (в процессе), Paleta Bandera Satélite (в процессе) и Paleta Bandera Antisatélite (в процессе).\
+\- серия Codo Bandera (Codo на Diosa). Подсерии в виде Codo Bandera (в процессе), Codo Super Bandera (в процессе), Codo Bandera Dragon (в процессе), Codo Bandera Satélite (в процессе) и Codo Bandera Antisatélite (в процессе).\
+\- серия Paleta Bandera (упавшие естеи на Diosa). Подсерии в виде Paleta Bandera (в процессе), Paleta Super Bandera (в процессе), Paleta Bandera Dragon (в процессе), Paleta Bandera Satélite (в процессе) и Paleta Bandera Antisatélite (в процессе).\
 \- серия Bandera Tensor. Подсерии в виде Bandera Tensor (в процессе), Super Bandera Tensor (в процессе), Bandera Satélite Tensor (в процессе), Bandera Antisatélite Tensor (в процессе), Bandera Dragon Tensor (в процессе).
 
 > *работающие правила/схемы:*\
-> *1. Дефолтная бандера дрэгон делается держась обеими руками за гриф за вертикальной стойкой (плечо упирается в нее).*\
+> *1. Дефолтная Bandera Dragon делается держась обеими руками за гриф за вертикальной стойкой (плечо упирается в нее).*\
 > *2. Дефолтный хват для нижней руки, которая упирается в боковую стойку, в бандерах - Seudo. Если делаем верхним, пишем Normal Bandera.*\
-> *3. Только в бандерах существуют Paleta и Cuprum полностью на диосе.*\
+> *3. Только в бандерах существуют Paleta и Cuprum полностью на Diosa.*\
 > 4\. Имя положения до имени бандеры - данное положение на нижней руке (упоровой)\
 > Имя положения через en после имени бандеры - данное положение на верхней руке (висовой)\
 > Так как по дефолту верхняя (висовая) рука является основной\
 > 5\. *в случае изменения хвата в процессе вывода:*\
 > *- стартовый хват/флаг-итоговый хват/флаг. например Parada a Bandera en Cubital-Seudo.*\
-> *6.* Bandera Dragon Tensor - основная (висовая) рука согнута, Bandera Dragon T - обе руки согнуты. Для остальных бандер в виду упора неосновной тенсора на ней быть не может (не путать с анкладо версией).
+> *6.* Bandera Dragon Tensor - основная (висовая) рука согнута, Bandera Dragon T - обе руки согнуты. Для остальных бандер в виду упора неосновной Tensor на ней быть не может (не путать с Anclado версией).
 
 > *работающие доп.фазы:* [*Bandera Polea a Fuerza*](bl5.md#i-medlennye-dop-fazy)*,* [Crin/Scin/Ganin/Enin *Freez*](bl5.md#i-medlennye-dop-fazy), [Incoob](bl5.md#3-poleynye-i-inye), [Intro](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Ingram](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Rio](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Gran](bl5.md#1-makhovye-visovye-dop-fazy), [Ogran](bl5.md#1-makhovye-visovye-dop-fazy), [Vivo](bl5.md#1-makhovye-visovye-dop-fazy), [Muerto](bl5.md#1-makhovye-visovye-dop-fazy), [Impulso](bl5.md#1-makhovye-visovye-dop-fazy), [Specter](bl5.md#1-makhovye-visovye-dop-fazy), [Expulso](bl5.md#1-makhovye-visovye-dop-fazy), [Lux](bl5.md#1-makhovye-visovye-dop-fazy), [Kamala](bl5.md#1-makhovye-visovye-dop-fazy), [Shadow](bl5.md#1-makhovye-visovye-dop-fazy), [Ole](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Tapia](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Asya](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Hoja](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Sincope](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Suicida](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Vuelo](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Flint](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Arco](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [*11*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* [Estey](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Zuela](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Bandera Polea](bl5.md#3-poleynye-i-inye), [Newton](bl5.md#3-poleynye-i-inye), [Kewton](bl5.md#3-poleynye-i-inye), [Faradey](bl5.md#3-poleynye-i-inye), [Hornet Polea](bl5.md#3-poleynye-i-inye), [Q](bl5.md#3-poleynye-i-inye), [Caida Q](bl5.md#3-poleynye-i-inye), [Hoja Q](bl5.md#3-poleynye-i-inye), [Julia](bl5.md#3-poleynye-i-inye), [Sueno](bl5.md#3-poleynye-i-inye), [Polea-O](bl5.md#3-poleynye-i-inye), [Omikron](bl5.md#3-poleynye-i-inye), [Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin](bl5.md#3-poleynye-i-inye), [Tenin](bl5.md#3-poleynye-i-inye), [Arin (Arteria Inverso)](bl5.md#3-poleynye-i-inye), [Aitor](bl5.md#3-poleynye-i-inye), [Descender](bl5.md#3-poleynye-i-inye), Semimortal/Quinta, Vuelos, Mini-Vuelos, Demonios, [Mini-Giros](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), Uno Supremo/Alemana Suprema, Kid Supremo, [Tenin Freez](bl5.md#i-medlennye-dop-fazy).
 
@@ -344,7 +344,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 9\. Отсутствие лишних движений\
 10\. Фиксация в положении (>= 2cек)\
 11\. Постоянство захвата\
-0\) качественный лотос (для версий в лотосе)\
+0\) качественный Loto (для версий в Loto)\
 0\) вертикальность меняется на горизонтальность (для Super Bandera, Bandera de Estreno)\
 0\) качественный флаг (для Bandera Anclado)\
 0\) Ноги вместе (для Full версий)\
@@ -358,7 +358,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 \- серия Cristo en Alas ([vk.cc/cr5Jhx](https://vk.ru/video-16030035_456241391))
 
 > *работающие правила/схемы:*\
-> *1. В случае спада в кристо/антикристо/кристо ен алас пишется Ingram en имя положения куда сделан спад (делается только безручно).*
+> *1. В случае спада в Cristo/Anticristo/Cristo en Alas пишется Ingram en имя положения куда сделан спад (делается только безручно).*
 
 > *работающие доп.фазы:* [*Incoob*](bl5.md#3-poleynye-i-inye)*,* [*Ingram*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* [*Gran*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Ogran*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Vivo*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Muerto*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Impulso*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Specter*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Expulso*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Lux*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Kamala*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Shadow*](bl5.md#1-makhovye-visovye-dop-fazy)*,* [*Ole*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* [*Tapia*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* [*Asya*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* [Hoja](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Sincope](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Suicida](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Estey](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Flint](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [Arco](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), [*11*](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)*,* Mini-Vuelos, Demonios, [Mini-Giros](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis), Uno Supremo/Alemana Suprema, Kid Supremo, Uno/Alemana, Kid/Kid Aleman, Rio/Rompe Brazo, Perezoso/Saltador, Esfera/Fesfera.
 
@@ -377,4 +377,4 @@ source: "https://vk.ru/@gimbarrofficial-bl4p7"
 4\. ноги вместе\
 5\. Отсутствие лишних движений\
 6\. Фиксация в положении(>= 2cек)\
-0\) качественный лотос (для версий в лотосе)
+0\) качественный Loto (для версий в Loto)
