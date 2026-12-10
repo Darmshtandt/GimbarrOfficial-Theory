@@ -23,7 +23,7 @@ en Х, С (кроме Mercurio версий), en XX, CC, еn XXX, CCC, еn Ben �
 
 Normal, Seudo, Cubital, Contrado (только Omega), (неосновная рука), Anclado, Contra, Puño (основная рука)
 
-С (для Mercurio версий) (Anclado/Contra, W), Dedo (неосновная рука) (M/Contra M/Omega, W/Unic W), дефолтные одноножные узлы (кроме всех эспиралов, Candado Supremo, Anti Candado Supremo)
+С (для Mercurio версий) (Anclado/Contra, W), Dedo (неосновная рука) (M/Contra M/Omega, W/Unic W), дефолтные одноножные узлы (кроме всех Espiral, Candado Supremo, Anti Candado Supremo)
 
 Все серии кроме всех Ilyich, Ultra подсерий, New, Sentadoestey Kraxila, подгруппы Kraxila Doble
 

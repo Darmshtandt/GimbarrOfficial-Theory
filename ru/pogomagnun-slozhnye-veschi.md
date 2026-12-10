@@ -25,6 +25,6 @@ Normal, Cubital/Seudo/Cripta/Aqua/Muñeca/Seudo Muñeca/Chalito/Muñeca (нео�
 
 en X, Cerca, Big May, Big Ben, Cerca Big Ben, en Ben X, Ben C, M-X, M-C, Uni (только основная фаза), Dedo (неосновная рука), K, Pronto, Azamat, Recto (для основной только M, для неосновной все кроме Contra W и Molech M), Candy, Talon, Peligroso, одноножные дефолтные узлы (кроме Anti Candado Supremo и Espiral Candado. Только для неосновной руки), статусные узлы (кроме Artico (не считая Talon и Peligroso версий), Satan Status P Supremo, Karcilla, Parcilla, Kiolita, Piolita, всех Calmar), X (поворот), Y (поворот), Adelante, Hornet, Ambar (кроме Cubital/Aqua), перехваты (кроме Goku. Для Magnun Fly, Supra, Gato (+Z)), Inverso, Sapo
 
-Все серии кроме серии Pogo Cristo en Alas, версий из гаутеров, все версии из W, Slash и их видов
+Все серии кроме серии Pogo Cristo en Alas, версий из Gauter, все версии из W, Slash и их видов
 
 Gran, Ogran, Maniaco, Muerto, Impulso, Kamala, Ole, Tapia, 11, Mini-Giros, Hoja, Intro, Ingram, Estey, Zuela, Rio, Arco

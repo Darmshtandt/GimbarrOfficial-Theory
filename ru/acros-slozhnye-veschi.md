@@ -15,7 +15,7 @@ Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, C
 
 Parada, Planche, Rofl XC, Flor XC, Slash, Slash W, Antiplanche, Bandera de Estreño, Rompe упоры, выполнение из Estaticos
 
-Uni, Big May, Big Ben, Cerca Big Ben, Dedo,en XX, CC, Diesel, en Loto (кроме Mortal) и йоги, Bibik, Clave, повороты на 360 и более (для Ole Caida и Tapia Caida 540 и более, для Rollo Dexter Caida 180 и более), Kick, DioKick, Hit, Diohit, Arriba, en Pausa, Doble, Triple, Extendida (для всего кроме Mortal)
+Uni, Big May, Big Ben, Cerca Big Ben, Dedo,en XX, CC, Diesel, en Loto (кроме Mortal) и Yoga, Bibik, Clave, повороты на 360 и более (для Ole Caida и Tapia Caida 540 и более, для Rollo Dexter Caida 180 и более), Kick, DioKick, Hit, Diohit, Arriba, en Pausa, Doble, Triple, Extendida (для всего кроме Mortal)
 
 Версии из упоров для подгруппы Mortal
 

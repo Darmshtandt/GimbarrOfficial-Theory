@@ -15,7 +15,7 @@ Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, C
 
 Parada, Planche, Rofl XC, Flor XC, Slash, Slash W, Antiplanche, Bandera de Estreño, Rompe упоры, выполнение из Estaticos
 
-Uni, Big May, Big Ben, Cerca Big Ben, Dedo, en XX, CC, Diesel, en Loto, Bibik, Clave, йоги, повороты на 180 и более, контр темповые версии (Claro a/Hornet a)
+Uni, Big May, Big Ben, Cerca Big Ben, Dedo, en XX, CC, Diesel, en Loto, Bibik, Clave, Yoga, повороты на 180 и более, контр темповые версии (Claro a/Hornet a)
 
 Вышеперечисленные вещи для иных доп. фаз, сложные доп. фазы:
 

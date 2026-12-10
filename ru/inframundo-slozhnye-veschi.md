@@ -23,4 +23,4 @@ Normal, Cubital, Cubital Muñeca/Cubital Acid/Normal Acid/Seudo Acid/Cripta/Seud
 
 en X, en XX (Seudo/Normal), Cerca, CC (Seudo/Normal), Big May, Big Ben, Cerca Big Ben, en Ben X, Ben C, M-Ben X, Diesel, Uni, Dedo (неосновная рука), дефолтные одноножные узлы для неосновной руки (кроме Espiral версий), Anti (только en Cubital), P/S, Ambar, Rev, Y, Zoom, Hornet
 
-Все серии кроме версий с упорами на неосновной и серии Yoyo F. Только серия Bandera Nivelada (без баб захватов) для подгруппы Bandera Nivelada
+Все серии кроме версий с упорами на неосновной и серии Yoyo F. Только серия Bandera Nivelada (без BaB захватов) для подгруппы Bandera Nivelada

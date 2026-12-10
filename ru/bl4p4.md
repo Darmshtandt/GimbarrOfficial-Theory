@@ -36,7 +36,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, полейные доп. фазы (в Kidoflor).*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, БаБ прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
 
 > *структура сложности:*\
 > *Подгруппа Mortal:*\
@@ -112,7 +112,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 
 > *работающие доп.фазы: Suicida.*
 
-> *работающие моды: 180/360/540 и тд., Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out и тп для Суелы, йоги, en Loto, en Lyso, Bibik, Clave, Kitsune, йоги, Zero, Tunnel.*
+> *работающие моды: 180/360/540 и тд., Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out и тп для Zuela, Yoga, en Loto, en Lyso, Bibik, Clave, Kitsune, Yoga, Zero, Tunnel.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -155,7 +155,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 
 > *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, БаБ прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -206,7 +206,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 
 > *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Zuela, Asya, Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Onix, Abbadon, Otro, Sibaris, Maestro, Side, БаБ прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
+> *работающие моды: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

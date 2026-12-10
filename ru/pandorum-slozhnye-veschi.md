@@ -11,7 +11,7 @@ source: "https://vk.ru/@gimbarrofficial-pandorum-slozhnye-veschi"
 
 Общие сложные вещи:
 
-Сложные хваты + Seudo, сложные флаги, en Х, С, en XX, CC, en XXX, CCC, Big May, Big Ben, Cerca Big Ben, дизель, Dedo (основная рука), лотосные, дефолтыне узлы, кальмары, en Lyso, йоги, Raptor, Tau, Berserk
+Сложные хваты + Seudo, сложные флаги, en Х, С, en XX, CC, en XXX, CCC, Big May, Big Ben, Cerca Big Ben, Diesel, Dedo (основная рука), лотосные, дефолтыне узлы, Calmar, en Lyso, Yoga, Raptor, Tau, Berserk
 
 Все ножные серии, все карнажные серии (кроме Codo и Beta карнажей (безножных))
 

@@ -21,6 +21,6 @@ en XX, CC, en XXX, CCC, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, Dedo (основ
 
 Normal, Seudo, Cubital, Contrado (только Omega), (неосновная рука), Anclado, Contra, Unic, Puño, Contra Puño, (основная рука)
 
-Dedo (неосновная рука) (Normal/Seudo, M/Contra M/Omega, W/Unic W), Anti Candado Supremo (для Mercurio) (W/Unic W, Anclado/Contra), en X (только M версии) (Anclado, M/Contra M/Omega), Cerca (только M версии) (Anclado/Contra, M/Contra M), Diesel (только дефолтная хватовая версия), дефолтные узлы (кроме Maggot, Maggot Supremo, Mercer, Mercer Supremo. Кроме всех эспиралов (не считая M версий для Candado Espiral и Candado Supremo Espiral)), кальмары
+Dedo (неосновная рука) (Normal/Seudo, M/Contra M/Omega, W/Unic W), Anti Candado Supremo (для Mercurio) (W/Unic W, Anclado/Contra), en X (только M версии) (Anclado, M/Contra M/Omega), Cerca (только M версии) (Anclado/Contra, M/Contra M), Diesel (только дефолтная хватовая версия), дефолтные узлы (кроме Maggot, Maggot Supremo, Mercer, Mercer Supremo. Кроме всех Espiral (не считая M версий для Candado Espiral и Candado Supremo Espiral)), Calmar
 
 Все серии кроме серий Candado New, Estey Candado Kraxila, Candado New Doble, Estey Candado Kraxila Doble, подсерий Ultra Candado Kraxila, Ultra Candado Kraxila Doble

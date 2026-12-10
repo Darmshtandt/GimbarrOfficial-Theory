@@ -13,11 +13,11 @@ source: "https://vk.ru/@gimbarrofficial-obschie-slozhnye-veschi"
 **Сложные хваты:**\
 Apocalipsis, Contrado, Chalito, Overchalito\
 Cubital Muñeca, Chalito Muñeca\
-Contrado Эсид, Cubital Эсид, Normal Эсид, Seudo Эсид, Chalito Эсид\
+Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid\
 Ruben, Supercripta
 
 **Сложные Флаги:**\
-флаги со сложных хватов, Unic, молех, Mikasa, пунья, Contra пунья, Unic пунья, ромпы (в том числе и иные Rompe/пунья/эсид упоры)
+флаги со сложных хватов, Unic, Molech, Mikasa, Puña, Contra Puña, Unic Puña, ромпы (в том числе и иные Rompe/Puña/Acid упоры)
 
 ### Сложные подгруппы (означает что все элементы подгруппы сложные) {#slozhnye-podgruppy-oznachaet-chto-vse-elementy-podgruppy-slozhnye}
 
@@ -37,7 +37,7 @@ Zikkurat
 ГРУППА Kid а Fuerza, подгруппы:\
 Doble Raptor\
 Raptor\
-Entrada де Анжел\
+Entrada де Angel\
 Huangel
 
 ГРУППА Candado, подгруппы:\
@@ -47,7 +47,7 @@ Kraxila Doble
 
 ГРУППА Extreme Fuerza Anclado, подгруппы:\
 Cristella\
-Кристалла en Uni Alas
+Cristella en Uni Alas
 
 ГРУППА Blaztor, подгруппы:\
 Blaztor\
@@ -61,7 +61,7 @@ Nivelsol
 
 ГРУППА Inframundo-У/Otros, подгруппы:\
 Yoyo Leshin\
-Джеди\
+Jedi\
 Inframundo Silencia
 
 ГРУППА Yoyo Impulso, подгруппы:\
@@ -80,11 +80,11 @@ Freez Yoyos
 > сложные всегда. любой эл + сложная доп. фаза = сложный двуфазный элемент
 
 Freedom\
-Pies + градусы (180,360,540 и т.д.) (кроме версий на 180 из кэнди в кэнди на другую ногу и версий на 180 из одной ноги в другую одну ногу)\
+Pies + градусы (180,360,540 и т.д.) (кроме версий на 180 из Candy в Candy на другую ногу и версий на 180 из одной ноги в другую одну ногу)\
 Vuelpies\
 Sincope\
 Carnaval\
-Polea del L (кроме всяких суб, т.е. в одноручное положение)\
+Polea del L (кроме всяких Suba, т.е. в одноручное положение)\
 Incoob\
 Trin/Locin/Truppin (Trump/Loco/Trupper Inverso)\
 Tenin (только в Uni Tensor)\
@@ -167,37 +167,37 @@ Ascender (одноручно, оба варианта)
 **Маховые/висовые доп.фазы:**
 
 Общие сложные вещи:\
-Сложные хваты + Muñecas/Seudos Muñecas/Criptas/Aquas (Chalito только для выполнения в двух Chalito (без разворотов) или одноручно в Chalito (без разворотов)), сложные флаги (при одноручном выполнении), Big May/Big Ben/Cerca Big Ben (для версий с прокрутом или заспинных), дизель (для версий с прокрутом или заспинных), Uni (для Muerto, Ogran, Expulso, Maniaco, подгруппа Alemana или подгруппа Alemana Suprema и их заспинные версии, Shadow (en Uni), Flintpies (из одной руки)), New (основная) (без Mongeke), en XX/CC (без разворотов и перехватов), en XXX/CC, en Х/С (для кидов и кидов Supremo в качестве доп. фаз, отмахов с прокрутом, Shadow и люкс (для Kidoflor/виса сзади), огранов (в том числе Maniaco), Vivo, Muerto), en Ben X/Ben C/M-Ben X/M-Ben C/M-X/M-C (без перехвата на старте), Dedo (двуручно), ре (одноручно), выполнение в некоторых узлах (анти Candado Supremo, анти Candado Doble, анти Candado Badle Supremo, Mercer, Mercer Supremo, Badle Supremo, Espiral, анти Candado Supremo en Loto/-С), en Lyso, йоги, развороты на 360 и более во время отмаха (не важно двуручно или одноручно) (для заспинных отмахов), Ambar (для заспинных отмахов), Abbadon (двуручно) (для Muerto и Expulso), brema (для Muerto и Expulso), Kitsune, en Loto/Bibik/Clave (для Shadow, люкс, Muerto, Expulso)\
+Сложные хваты + Muñecas/Seudos Muñecas/Criptas/Aquas (Chalito только для выполнения в двух Chalito (без разворотов) или одноручно в Chalito (без разворотов)), сложные флаги (при одноручном выполнении), Big May/Big Ben/Cerca Big Ben (для версий с прокрутом или заспинных), Diesel (для версий с прокрутом или заспинных), Uni (для Muerto, Ogran, Expulso, Maniaco, подгруппа Alemana или подгруппа Alemana Suprema и их заспинные версии, Shadow (en Uni), Flintpies (из одной руки)), New (основная) (без Mongeke), en XX/CC (без разворотов и перехватов), en XXX/CC, en Х/С (для Kid и Kid Supremo в качестве доп. фаз, отмахов с прокрутом, Shadow и Lux (для Kidoflor/виса сзади), Ogran (в том числе Maniaco), Vivo, Muerto), en Ben X/Ben C/M-Ben X/M-Ben C/M-X/M-C (без перехвата на старте), Dedo (двуручно), ре (одноручно), выполнение в некоторых узлах (анти Candado Supremo, анти Candado Doble, анти Candado Badle Supremo, Mercer, Mercer Supremo, Badle Supremo, Espiral, анти Candado Supremo en Loto/-С), en Lyso, Yoga, развороты на 360 и более во время отмаха (не важно двуручно или одноручно) (для заспинных отмахов), Ambar (для заспинных отмахов), Abbadon (двуручно) (для Muerto и Expulso), brema (для Muerto и Expulso), Kitsune, en Loto/Bibik/Clave (для Shadow, Lux, Muerto, Expulso)\
 Выполнение из сложных Estaticos, выполнение в Uni Tensor
 
 **Маховые доп.фазы из упора в упор / из упора в вис:**
 
 Общие сложные вещи:\
-Сложные хваты (кроме Chalito, кроме любого сложного хвата на неосновной не считая Contrado и Ruben и Apocalipsis), сложные флаги (одноручно) (кроме пунья и Unic для дефолтного Rio и Rio Estey/Estey), Uni (на старте) (для оли, Tapia, Arco, Vuelo, Flint), дизель (на старте) (для Tapia, Arco, Vuelo, Flint), New (основная рука), en Х/С (на старте) (для Tapia, Arco, Vuelo, Flint), en XX/CC (при перехвате в него или полном исполнении в двойном кресте), en XXX/CCC, Dedo (на обеих руках или на одной если доп. фаза одноручна), Azamat (для безручной суелы в безручных доп. фазах), ре (одноручно), анти Supremo Candado, анти Candado Doble, анти Candado Badle Supremo, Mercer, Mercer Supremo, en Lyso, анти Candado Supremo en Loto/-С, йоги, Ambar/Rev (для Arco, Vuelo, Flint), Otro (для Arco, Vuelo, Flint), 360 и более (для Vuelo, Arco, Flint, Zuela в одноручные положения, Ingram, ходжа, Tana, Ole, Tapia), 540 и более (для Suicida), Kitsune, en Loto/Clave (для Arco, Suicida, Zuela, Guerillera, Tana)\
-Выполнение из сложных Estaticos + парада для Rio в Anclado, выполнение в Uni Tensor
+Сложные хваты (кроме Chalito, кроме любого сложного хвата на неосновной не считая Contrado и Ruben и Apocalipsis), сложные флаги (одноручно) (кроме Puña и Unic для дефолтного Rio и Rio Estey/Estey), Uni (на старте) (для Ole, Tapia, Arco, Vuelo, Flint), Diesel (на старте) (для Tapia, Arco, Vuelo, Flint), New (основная рука), en Х/С (на старте) (для Tapia, Arco, Vuelo, Flint), en XX/CC (при перехвате в него или полном исполнении в двойном кресте), en XXX/CCC, Dedo (на обеих руках или на одной если доп. фаза одноручна), Azamat (для безручной Zuela в безручных доп. фазах), ре (одноручно), анти Supremo Candado, анти Candado Doble, анти Candado Badle Supremo, Mercer, Mercer Supremo, en Lyso, анти Candado Supremo en Loto/-С, Yoga, Ambar/Rev (для Arco, Vuelo, Flint), Otro (для Arco, Vuelo, Flint), 360 и более (для Vuelo, Arco, Flint, Zuela в одноручные положения, Ingram, Hoja, Tana, Ole, Tapia), 540 и более (для Suicida), Kitsune, en Loto/Clave (для Arco, Suicida, Zuela, Guerillera, Tana)\
+Выполнение из сложных Estaticos + Parada для Rio в Anclado, выполнение в Uni Tensor
 
 **Полейные и иные:**
 
 Общие сложные вещи:\
-Сложные хваты + Cubital/Aqua/Seudo Muñeca/Muñeca (для перехватов в них (кроме перехвата из Normal для муньеки)) (Chalito только для спадов или перехватов в него), сложные флаги (только для основной руки) (кроме пунья), New, en XXX/CCC, Dedo (основная рука), ре (одноручно), все двуножные узлы включая лотосные + анти Candado Supremo (для Altero, Gamp, Inel), завяз в анти Candado Supremo, анти Candado Doble, анти Candado Badle Supremo, Badle Supremo, анти Candado Supremo en Loto/-С, en Lyso, арциллы и иолиты, йоги, Brema (кроме Reverso), все криптовые перехваты, 360 или более (для доп. фаз в Uni Tensor/Escuadra/Gan/Uni вис с узлом/тенсорные Estaticos), Kitsune, en Loto/Clave (для Gamp, Inel, Altero, Ruido, Hornet полея с перехватами или с одной руки, Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin (Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso), Newton, кьютон, Faradey, аиторов), Bibik (для Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin (Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso))\
-Выполнение из сложных Estaticos + выполнение из парады, положения типа Estey и выше для Descender в Uni Tensor
+Сложные хваты + Cubital/Aqua/Seudo Muñeca/Muñeca (для перехватов в них (кроме перехвата из Normal для Muñeca)) (Chalito только для спадов или перехватов в него), сложные флаги (только для основной руки) (кроме Puña), New, en XXX/CCC, Dedo (основная рука), ре (одноручно), все двуножные узлы включая лотосные + анти Candado Supremo (для Altero, Gamp, Inel), завяз в анти Candado Supremo, анти Candado Doble, анти Candado Badle Supremo, Badle Supremo, анти Candado Supremo en Loto/-С, en Lyso, Karcilla/Parcilla и Kiolita/Piolita, Yoga, Brema (кроме Reverso), все криптовые перехваты, 360 или более (для доп. фаз в Uni Tensor/Escuadra/Gan/Uni вис с узлом/тенсорные Estaticos), Kitsune, en Loto/Clave (для Gamp, Inel, Altero, Ruido, Hornet Polea с перехватами или с одной руки, Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin (Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso), Newton, Kewton, Faradey, Aitor), Bibik (для Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin (Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso))\
+Выполнение из сложных Estaticos + выполнение из Parada, положения типа Estey и выше для Descender в Uni Tensor
 
 **Ascender медленный вариант:**
 
 Общие сложные вещи:\
-Сложные хваты (обе руки) + Cubitals (кроме версии за голову), Uni, en XXX/CCC, йоги, en Lyso, Maestro (только эсидные)\
+Сложные хваты (обе руки) + Cubitals (кроме версии за голову), Uni, en XXX/CCC, Yoga, en Lyso, Maestro (только эсидные)\
 Выполнение из сложных Estaticos
 
-**Descender, Зевс медленный вариант:**
+**Descender, Zeus медленный вариант:**
 
 Общие сложные вещи:\
-Сложные хваты (обе руки) + Cubitals (для Descender), Uni (кроме версии Descender из М), en XXX/CCC, Aida, йоги, en Lyso\
+Сложные хваты (обе руки) + Cubitals (для Descender), Uni (кроме версии Descender из М), en XXX/CCC, Aida, Yoga, en Lyso\
 Выполнение из сложных Estaticos
 
 **11 медленный вариант:**
 
 Общие сложные вещи:\
-Сложные хваты (Chalito только обе руки без разворотов), сложные флаги, en XXX/CCC, йоги, en Lyso, Dedo + Uni, ре (одноручно), Maestro 9только эсидные)\
+Сложные хваты (Chalito только обе руки без разворотов), сложные флаги, en XXX/CCC, Yoga, en Lyso, Dedo + Uni, ре (одноручно), Maestro 9только эсидные)\
 Выполнение в Uni Tensor
 
 **Bandera Polea а Fuerza медленный вариант:**
@@ -206,15 +206,15 @@ Ascender (одноручно, оба варианта)
 Сложные хваты + Cubital (все основная рука) (кроме Chalito и Supercripta), Dedo (основная рука), en Lyso, Penta, Zen\
 Выполнение из сложных Estaticos
 
-**Nivelada Ориджинал:**
+**Nivelada Original:**
 
 Общие сложные вещи:\
-Сложные хваты (кроме Chalito), Dedo, У, вертикал (на 360 и более), Cicada, Big May и его версии (Nivelada в Big May), йоги, en Lyso
+Сложные хваты (кроме Chalito), Dedo, У, Vertical (на 360 и более), Cicada, Big May и его версии (Nivelada в Big May), Yoga, en Lyso
 
 ### Легкие положения: {#legkie-polozhenia}
 
 все кроме:\
-Rambo и его видов (Ех-Tensor, Nivelada Вертикал в том числе) (кроме группы Iglesia Nivelada и Desechable и дефолтных Kraken, Kraken Nivelada)
+Rambo и его видов (Ех-Tensor, Nivelada Vertical в том числе) (кроме группы Iglesia Nivelada и Desechable и дефолтных Kraken, Kraken Nivelada)
 
 Estaticos (именно как стартовые положения, некоторые элементы этой группы являются легкими)
 
@@ -224,13 +224,13 @@ Rompe упоры
 
 Uni Tensor
 
-Силенсии
+Silencia
 
 Escuadra в Cubital (не считая Sismo, Crisally en Cubital и их версий)
 
 Tensor в Cubital (допускается боковой)
 
-Версии нивелад и эскуадр в упавших флагах
+Версии Nivelada и Escuadra в упавших флагах
 
 Положения на лопатках (Allas) и на животе (О) доступны лишь как стартовое (или как элемент в случае лопаток)
 

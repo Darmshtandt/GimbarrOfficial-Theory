@@ -7,12 +7,12 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 # Описание и перечисление положений {#blok-tretiy-opisanie-i-perechislenie-polozheny}
 
-Положения в Джимбарре могут быть с хватами/захватами и без них. Положений в Джимбарре насчитывают более 400 штук. Для удобства выделим две группы:
+Положения в Gimbarr могут быть с хватами/захватами и без них. Положений в Gimbarr насчитывают более 400 штук. Для удобства выделим две группы:
 
 1. Исходные – положения, которые имеют стандартную конфигурацию.
 2. Миксованные – положения, образованные соединением двух исходных.
 
-Положения также могут быть видоизменены с помощью модификаторов. Выделим подгруппы исходных положений (без миксов и модов):
+Положения также могут быть видоизменены с помощью модификаторов. Выделим подгруппы исходных положений (без Mix и модов):
 
 **I Упоры:**
 
@@ -51,15 +51,15 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 > 3\. -P: сокращение обозначения Pronto:\
 > Medio Silencia-P - Silencia, где рука проходит со стороны спины\
 > Medio Silencia-K - Silencia, где рука проходит со стороны живота\
-> 4\. Границы Kidoflor, кобры и виса сзади:\
+> 4\. Границы Kidoflor, Cobra и виса сзади:\
 > 1\) Двуручно:\
 > Вис сзади = до 90 градусов (горизонтали)\
 > Kidoflor = с пронесенными ногами под грифом от вертикали до горизонтали (границы виса сзади)\
-> Двуручной кобры как положения нет\
+> Двуручной Cobra как положения нет\
 > 2\) Одноручно:\
 > Cobra = горизонталь (возможно отклонение в обе стороны до 45 градусов)\
-> Вис сзади = ниже кобры, начиная с границы кобры (от 45 градусов)\
-> Kidoflor = от вертикали с пронесенными ногами под грифом до верхней границы кобры (диагональ 45 градусов)\
+> Вис сзади = ниже Cobra, начиная с границы Cobra (от 45 градусов)\
+> Kidoflor = от вертикали с пронесенными ногами под грифом до верхней границы Cobra (диагональ 45 градусов)\
 > 5\. Faraon - имя Ex-Omega на неосновной руке (в названии пишется без предлога. Например: Faraon Juggernaut). Есть одноименный элемент.\
 > 6\. Maut - положение, уникальный вид упавших флагов, где голова просунута под грифом и между плечом и кистью.\
 > 7\. Relo - положение, уникальный вариант постановки двух Anclado вдоль грифа, где флаги находится с разных сторон грифа и один из них аидный. Не рука в Aida является основной в дефолтном варианте.\
@@ -73,31 +73,31 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 > 4\) Если положение комбинированное двуручное и у нас есть выбор куда применить Side или Otro-Side, то:\
 > \- смотрим на фронтальность/заспинность. Дефолт у фронтальной части.\
 > \- смотрим на часть положения исходя из его похожести близости к Rofl (вису), если обе части, например, фронтальны. Та часть, которая наиболее похожа/близка к Rofl, является дефолтом - если по элементу понятно где основная рука, то относительно ее определяем как используется Side\
-> 9\. ПРАВИЛО: в Sentadoestey и его версиях Anclado и его версии, упавшие флаги и упавшие естеи не выделяются (так и останется Sentadoestey). Иными словами учитывается только факт держания грифа, без учета как он держится (но с учетом хвата).\
-> 10\. В Escuadra Silencia и схожих с ней висовых положениях дефолтный (верхний/Normal) хват - тот, в который попадаешь при дефолтном заходе из нивелады в Cubital.\
+> 9\. ПРАВИЛО: в Sentadoestey и его версиях Anclado и его версии, упавшие флаги и упавшие Estey не выделяются (так и останется Sentadoestey). Иными словами учитывается только факт держания грифа, без учета как он держится (но с учетом хвата).\
+> 10\. В Escuadra Silencia и схожих с ней висовых положениях дефолтный (верхний/Normal) хват - тот, в который попадаешь при дефолтном заходе из Nivelada в Cubital.\
 > 11\. Граница положений, которые отличаются согнутой/прямой рукой - угол 90 градусов в локтевом суставе (90 относится к прямой руке). Например:\
 > В висе \<90 - Tensor, ≥90 - Rofl\
 > В упоре \<90 - Anclado, ≥90 - Estey\
 > Правило не распространяется на Crock a Fuerza и Planche (для них граница 135 градусов).\
 > 12\. Все Cristo выполняются только безручно (исключение может составлять ситуация, где они выступают стартовыми для Cristella).\
 > 13\. Не существует положений, которые получаются из миксованных фронтальных путем разворота в заспинность так, что одна рука заспинна, а другая фронтальна накрест телу (как во Flor XC или моде K). Причем Flor XC и K Sentadoestey это правило не касается, они существуют.\
-> Положения, которые получаются в результате вышеописанного разворота рассматриваются относительно стороны заспинной руки и именуются соотвественно (например не B-Gauter, а Anclado Torch Ahorcado. В общем случае это будут крестовые ахоркадные семифлоры и их производные.\
+> Положения, которые получаются в результате вышеописанного разворота рассматриваются относительно стороны заспинной руки и именуются соотвественно (например не B-Gauter, а Anclado Torch Ahorcado. В общем случае это будут крестовые ахоркадные Semiflor и их производные.\
 > 14\. Ex-низкий упавший флаг получается из низкого упавшего флага аналогично упорам (например упавшим флагам) за счет разворота на 180 в пронацию со вкрутом плеча (движение как на Demonio). Иной вис, например, Flor, получается из своего фронтально аналога, в данном случае Rofl, за счет проноса ног под грифом без разворотов.\
-> 15\. Из всех упавших Anclado/естеев полностью на боковой стойке турника существуют только Codo и Zinc. Также существуют Paleta и Cuprum, но только для Bandera и ее версий.\
+> 15\. Из всех упавших Anclado/Estey полностью на боковой стойке турника существуют только Codo и Zinc. Также существуют Paleta и Cuprum, но только для Bandera и ее версий.\
 > 16\. Если в положении мод может применяться и к первой, и ко второй руке, то пишем часть положения дефис мод + миксованное положение. Например: Asfixia-T-B, Asfixia-Anclado-B. В первом случае Asfixia применяется к Tensor, во втором - к Anclado. В данном случае B пишется через дефис, так как это одна буква.\
 > В случае обеих +s и дефис миксованное положение. Например: Asfixias-B.\
 > 17\. Имена движения из низких упавших флагов + из Zinc (исключение) (не работает в медленных фигурах):\
-> Ultrabone - скрут из ультры\
+> Ultrabone - скрут из Ultra\
 > Dorrbone - скрут из Dorr\
 > H - скрут из Codo\
-> Sandia - скрут из беты\
+> Sandia - скрут из Beta\
 > Hydra - скрут из экспоненты\
-> Melon - скрут из беты-У\
+> Melon - скрут из Beta-У\
 > Criptonite - по дефолту скрут из криптового Dorr в Cripta, подстраивается под ситуацию через en хват Cripta\
-> Z - скрут из цинка\
+> Z - скрут из Zinc\
 > 18\. В Medio согнутая рука то есть Tensor не выделяется как отдельное положение. Medio с согнутой рукой все равно Medio.\
 > 19\. Tensor (согнутая рука) в Escuadra, Gan и Nivelada не выделяется как отдельное положение\
-> 20\. Среди всех упавших флагов (обычных и низких) хваты Cripta выделяются только в доррах\
+> 20\. Среди всех упавших флагов (обычных и низких) хваты Cripta выделяются только в Dorr\
 > 21\. Элементы с движением в немиксованный Sentadoestey считаются выполненными только если А и Б при попадании в Sentadoestey:\
 > А) Угол в локтевых суставах больше 90 градусов\
 > Б) Таз находится на уровне или выше грифа (причем не путать с положением Recto)\
@@ -129,24 +129,24 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Estey и подобные упоры: {#estey-i-podobnye-upory}
 
-[![](https://sun9-70.vkuserphoto.ru/impg/nBOmMu2jz2u-C0tLvq0iJzIg7J-RMwiop9qrsg/OZz-oJE99o8.jpg?quality=90&proxy=1&sign=761c724b994dc8f3e7c5bee4a22e7eac)](https://psv4.vkuserphoto.ru/s/v1/d2/l8kvLu2GLCjmD7E_iJUreuwqQa__im7fmjQLT9UmpqqzX3DgyElDChfSeJWVy6UjAjmvbXaGB4P1uaUSNHlu0QPD7yPjAUhMTx8YcwG2gU5hxq76ELFB8oN6OpROp0-Xn-hPTmk/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/nBOmMu2jz2u-C0tLvq0iJzIg7J-RMwiop9qrsg/OZz-oJE99o8.jpg?quality=90&proxy=1&sign=761c724b994dc8f3e7c5bee4a22e7eac)](https://psv4.vkuserphoto.ru/s/v1/d2/rbdeB8ZipPj-HbjP7QzN8gdOR5qZwcVV3RGcStOu0cfexnx-WWbch_-DaarT5xmUfbGIkGAwzCoGQxTEV9NNrcPhHmhCkkC2IpXeSZIHhYipcihSQs9U9qnHdfDTcZz9Qcoslrg/video.mp4)\
 **Estey** - двуручный упор на прямых руках.
 
-[![](https://sun1-86.vkuserphoto.ru/impg/F349NGOB7IoeWzLdK9FLSnHPb2bUdsfsIGK7Jw/hSKi1h-c_RI.jpg?quality=90&proxy=1&sign=1d8ce9a7c1f66ac54e775b6c34aa0dd5)](https://psv4.vkuserphoto.ru/s/v1/d2/2MGFSBC0J3AJnaBG2YL_MRHsfA-AX3AF68-T2bTEZhSXRMysLcU_D5LaqbOig4_mLO4XLSKNP6AWsOLSow54rzQKPWHQ05wKekL4fkcgKfinZODp_OrvtQnPdMl2zQuL18aegMY/video.mp4)\
+[![](https://sun1-86.vkuserphoto.ru/impg/F349NGOB7IoeWzLdK9FLSnHPb2bUdsfsIGK7Jw/hSKi1h-c_RI.jpg?quality=90&proxy=1&sign=1d8ce9a7c1f66ac54e775b6c34aa0dd5)](https://psv4.vkuserphoto.ru/s/v1/d2/gj7XVq-PMYdRXN4YGFFyid9CrfOyqSJ4DQYOIGABl_gxwTb6AVWf58_ApmX_WNs05HTWtZuuNU35fHGrh94tMPMALWsS102fv67A9h0mGwGJrxdHdZg9igmdxHFbTz_Q5qp3oNI/video.mp4)\
 **Sentado** - безручный сед.
 
-[![](https://sun9-62.vkuserphoto.ru/impg/WLUZEFPEveLSZMwFwa-VBxN6pBf4w0MfymfJCQ/gecIiHz5_t4.jpg?quality=90&proxy=1&sign=039a1730049e154eda9a64ac5cd18b62)](https://psv4.vkuserphoto.ru/s/v1/d2/i3ymLVquSNjr2KrYnAUGhCfWQjzGCH9CyBQS8RGqspmPSMLvbmKLgcIrizEIA6i2DsTDqY-wl1BT3CW7UBiX6WoviLsKkprpC0oKPWScly5BwoMx2U8IbVlcbbQ7IM-2lxoZsVs/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/WLUZEFPEveLSZMwFwa-VBxN6pBf4w0MfymfJCQ/gecIiHz5_t4.jpg?quality=90&proxy=1&sign=039a1730049e154eda9a64ac5cd18b62)](https://psv4.vkuserphoto.ru/s/v1/d2/-Ky7jkvGk3Es7UfWmMbwYFOjt1k9bCHA2UC44DoR5S-WQjfkS-ZJSWd6LGrl7w_eGSUmtko6G3qPtqVjIHmXwyJ_2TRAMNxtBjdrKx-Vww_DnnHCTQEECkE3fDmtu2AYPeDESJo/video.mp4)\
 **O** - безручный упор на животе (в стандартном варианте исполнения линия плеч ниже уровня грифа, но положение все равно считается упором).
 
-[![](https://sun9-38.vkuserphoto.ru/impg/ON-8o2X_MVBQGrtyk6NH_rjK9dhhFY4oWp7OYA/Bxru0VUTIVE.jpg?quality=90&proxy=1&sign=ff1470f18a8dd5579b02ab24a196302c)](https://psv4.vkuserphoto.ru/s/v1/d2/194vA1latPY1HkZPH9EkQ-OVRVVWaHCKr_SwHz6xdIgnuqOu-Y9SCbwwGCOtbCh6R9U1Tzg-6UV7tuTPb0oKtOOlQzL4ALeUh_EGROa7YOrHBCJuBDUQ34TckZWqPlETL3evaS8/video.mp4)\
+[![](https://sun9-38.vkuserphoto.ru/impg/ON-8o2X_MVBQGrtyk6NH_rjK9dhhFY4oWp7OYA/Bxru0VUTIVE.jpg?quality=90&proxy=1&sign=ff1470f18a8dd5579b02ab24a196302c)](https://psv4.vkuserphoto.ru/s/v1/d2/pdt9gY9EVkSkMua7vxhyTrEDRs7dWDXo47xIvtXyi5jII6UGwIYsfCjyk0jB0VfuqbnyVa3qrwRLyZNtco7vIvRcS9o5LNAoEERyiKOsqZZsxOZ5Q0lHGyUnKrjKK3vSeYYh33E/video.mp4)\
 **Recto** - упор на спине (в стандартном варианте исполнения линия плеч ниже уровня грифа, но положение все равно считается упором).
 
-[![](https://sun9-53.vkuserphoto.ru/impg/muOzuNKaDwKa10HyObKsVql3EizkOMnnWMb5VA/ZSo89qn_UPw.jpg?quality=90&proxy=1&sign=badaed6c241bdcd5dd015417fdc91373)](https://psv4.vkuserphoto.ru/s/v1/d2/AnuKrkw_FTaeLzJ68Y4FD5CAL0n7CcTzckB0OQhcvxn8wqVnNnny_JEgbkdWtjxbxRk5ym6JB9wDWITFBHO3LKRDMQGXD46KqroXFEuWDZOj5_XcnUfVDuh_uaZRCm2ht181Wyo/video.mp4)\
+[![](https://sun9-53.vkuserphoto.ru/impg/muOzuNKaDwKa10HyObKsVql3EizkOMnnWMb5VA/ZSo89qn_UPw.jpg?quality=90&proxy=1&sign=badaed6c241bdcd5dd015417fdc91373)](https://psv4.vkuserphoto.ru/s/v1/d2/VHhdt7mJiB5DKgkp_fvaP-jmqhDyaqUbFGi-xgZ4yGmi2r5tphGI5NkSt-cUEBjF0mbZqduR0OQ3w3AeQiV0vAOAaQybPJZqxdLqFQr167kgla10gh8xeLqVfppdYBFaluTSkKk/video.mp4)\
 **Vinsent** - уникальное имя для Uni O-Estey Pronto.
 
 > Estey и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Borde, Goon, Lanza, K, Pronto, Asfixia, Ahorcado (theory), Aida, Re, Slash, Gera, Silencia, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, Sapo
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Borde, Goon, Lanza, K, Pronto, Asfixia, Ahorcado (theory), Aida, Re, Slash, Gera, Silencia, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Sapo
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -173,18 +173,18 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Упавшие Estey и подобные упоры: {#upavshie-estey-i-podobnye-upory}
 
-[![](https://sun1-85.vkuserphoto.ru/impg/MpN5fgsnRS6quISfl98Qsqbnmaq6gMJPO3DqKQ/9vyOeUG9aR0.jpg?quality=90&proxy=1&sign=0bb33dbe2d8e0f8b1909e0e6f7e7d8f3)](https://psv4.vkuserphoto.ru/s/v1/d2/W3Qrnr4n5Ic2CgsmDoHwDdn2oAot0bkZtMY0dqFX8HiXIoK1HPWS3xWoEzgjJwVf8ScfMMyHEZE12brTDBstxoVG696gvRilCuXmakKtP4xxs5nkbf5nDNfqvX0GsT2K7cl8OD0/video.mp4)\
+[![](https://sun1-85.vkuserphoto.ru/impg/MpN5fgsnRS6quISfl98Qsqbnmaq6gMJPO3DqKQ/9vyOeUG9aR0.jpg?quality=90&proxy=1&sign=0bb33dbe2d8e0f8b1909e0e6f7e7d8f3)](https://psv4.vkuserphoto.ru/s/v1/d2/tugf2Yb0B8pTVEfGRB57qOeacb-KNx-JcNPM49HYrSRufg-SJFGi3_NUI5L0g1ItlaSjTgv4Ji6NlBpgpfSH1WqUjjZEVYj1pdtrT3ypZEMvJsBfU6sRTcHt-E1UmZmjTYc4qOY/video.mp4)\
 **Paleta** - одноручный упор на предплечье с захватом кистью.
 
-[![](https://sun9-70.vkuserphoto.ru/impg/zPT3DaVWmu-GuPf0i9WLjsLmFVPxw8ZW1khZFw/aV38MnSkPbc.jpg?quality=90&proxy=1&sign=4c8c23045988da26b9eccaee5823ebfa)](https://psv4.vkuserphoto.ru/s/v1/d2/oBQ55YFjMJBb0_ybT-wSWjQwvI8r6khE_2Zhbyq3AsRIXXf8Ym68U-utOWuMZKUUkpRvgAzkdb7iJ39w9MBMhOac4v7nCjXKhP7QFkXHbNMoYLscydHh6Ln1AgMwM8glyIiPySo/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/zPT3DaVWmu-GuPf0i9WLjsLmFVPxw8ZW1khZFw/aV38MnSkPbc.jpg?quality=90&proxy=1&sign=4c8c23045988da26b9eccaee5823ebfa)](https://psv4.vkuserphoto.ru/s/v1/d2/-OBD_7ya6620ijic1nvgO3lNnaU7Mhv25zbUwVF39UUty2jw29hf8W7Qh06PmW4ie2AZYD8sBmvmgGC16VnaYzolDS_XirCsOKtDjvHcp5E2K-YLNnri_Tqlv-Lv8VGqIVcOzGo/video.mp4)\
 **Cuprum** - одноручный упор на предплечье (без захвата кистью).
 
-[![](https://sun9-52.vkuserphoto.ru/impg/lbl9N633Y-MAWyPw9QRGt_wchGDL9Mi8ppgiOw/4aOsQIRI7a0.jpg?quality=90&proxy=1&sign=bbe6969a4486b6bf557f7028438a48dc)](https://psv4.vkuserphoto.ru/s/v1/d2/_WGcpHLEOws8ZaoWvAfTWuYdoEYk90AR2mwtmqSip32v_w8Z8PMnE0eUHtx0aTdaLAUT56ExOUlJ8z10T-rqlmvS8fxQ8mmOS4tJhkjP1Bqa6rcIFnuV1bng5T0C05mPz2040d4/video.mp4)\
+[![](https://sun9-52.vkuserphoto.ru/impg/lbl9N633Y-MAWyPw9QRGt_wchGDL9Mi8ppgiOw/4aOsQIRI7a0.jpg?quality=90&proxy=1&sign=bbe6969a4486b6bf557f7028438a48dc)](https://psv4.vkuserphoto.ru/s/v1/d2/jFD4LeWyodIxfWi-xfavpj3jC0_d1TfKuy1gobT-4riXb64jtd1fihmP4O3_Do4ULHOoMjnjEGoqIxW-1s8ZQRHpQg9lXyf2hp5ySvsXFDnuPKwW9Unm0jx-a5NSY5Ox37loQKI/video.mp4)\
 **Zinc** - одноручный упор на плече (без захвата кистью).
 
 > Упавшие Estey и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, Lanza, Asfixia, Ahorcado (theory), Aida, Re (theory), Slash (theory), Gera (theory), Silencia, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, Lanza, Asfixia, Ahorcado (theory), Aida, Re (theory), Slash (theory), Gera (theory), Silencia, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -212,7 +212,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Силовые статические упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, Lanza, K, Pronto, Asfixia, Ahorcado (theory), Aida (theory), Slash (theory), Silencia, одноножные дефолтные узлы, одноножные йоги, en Loto, en Lyso, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Wide, V, Japones, Toma, Biblia, Mexicana, Full, Vertical
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, Lanza, K, Pronto, Asfixia, Ahorcado (theory), Aida (theory), Slash (theory), Silencia, одноножные дефолтные узлы, одноножные Yoga, en Loto, en Lyso, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Wide, V, Japones, Toma, Biblia, Mexicana, Full, Vertical
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -255,10 +255,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Anclado (флаг) и подобные: {#anclado-flag-i-podobnye}
 
-[![](https://sun1-47.vkuserphoto.ru/impg/-Ix8-0cCzXlswHTz1gx6560SD1v_hqAvVnvO_w/sJX3fX2s9dI.jpg?quality=90&proxy=1&sign=6ebd3015057334aa418d49dbac545981)](https://psv4.vkuserphoto.ru/s/v1/d2/wvGjH1QZFRUCW73zSOTVglNsyp0mwtZbxomc3A6vqTitbBra9PnVo5tx9gJP1bc0fLLkCzydJozEo5BLeqAgB0tz6ToOjgk5fDxz3hHq8lRnM-cVl985KsI6YUmByfo3dsCXshA/video.mp4)\
+[![](https://sun1-47.vkuserphoto.ru/impg/-Ix8-0cCzXlswHTz1gx6560SD1v_hqAvVnvO_w/sJX3fX2s9dI.jpg?quality=90&proxy=1&sign=6ebd3015057334aa418d49dbac545981)](https://psv4.vkuserphoto.ru/s/v1/d2/qbEFtEGfeOaHg_BpooHcIqAsiysQcnNW69Y-rO77VpOAycAolCS0wA4r_9twKoGfEeyCauOpXw-GBS1OSG0lJuVtiPiDrZEUfhuIOrHqWPTQ7iYnxNvEBz2fXXqQel6v5QOyUOE/video.mp4)\
 **Anclado** - одноручный упор на согнутой руке на ладоне (флаг).
 
-[![](https://sun9-70.vkuserphoto.ru/impg/CCBCz4FZzUZD-gpPUKb4iA5z0_TVrN-3_3eqaw/1LlCjhFyEiY.jpg?quality=90&proxy=1&sign=6dadbd5ca496426fdfb199e6dfe81244)](https://psv4.vkuserphoto.ru/s/v1/d2/i8Hti9Bpcz3thV2Z-KLJblXssuG3Mhbyc6mn17efMquIVvLFAhf8j24EH9XLCPnp-9uMHyCdAUxU1HBNbL9O53PgIyQtBm0Dd8gkoBScoFZgq5TRYAKO68UgY2ALVyK5ymCuzok/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/CCBCz4FZzUZD-gpPUKb4iA5z0_TVrN-3_3eqaw/1LlCjhFyEiY.jpg?quality=90&proxy=1&sign=6dadbd5ca496426fdfb199e6dfe81244)](https://psv4.vkuserphoto.ru/s/v1/d2/TCNZJCBD_rfJbfwg30UW7EPa9IytbuguSwYOCAG_i2vjnIV7r5XZ4HHnprUrzuJA24A6i7N5xgnipVRCq-f21mUYDeN65Zt2VdHQqk0ZnfJiNOeKo1LbfyeOkN6qTApGmUd6EwI/video.mp4)\
 **Kit** - уникальное имя для Exs-Ancladas)
 
 Уникальные названия:\
@@ -268,7 +268,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Anclado (флаг) и подобные работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Diesel, Uni, New/Strike, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, Borde, Goon, Lanza, Asfixia, Ahorcado (theory), Aida, Re, Slash, Gera, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E
+> Diesel, Uni, New/Strike, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Rompe, Puño, Borde, Goon, Lanza, Asfixia, Ahorcado (theory), Aida, Re, Slash, Gera, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -283,13 +283,13 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Упавшие Anclado (флаги): {#upavshie-anclado-flagi}
 
-[![](https://sun1-94.vkuserphoto.ru/impg/nmWzbYJBYURXCkLMMLRfXHCIdVeptPgwYJx8VA/B7Zn-Zglzto.jpg?quality=90&proxy=1&sign=256ae417e1cf73dc2a51b99dc2c3f0be)](https://psv4.vkuserphoto.ru/s/v1/d2/3NElmnPrDj87YW8fvmY4tK1n0OAdr6B49mXFEasf3TeeBZBPVpG-xSUHuqWtCG9oHx1ogOCikHKnso3HGe2yEM76D49G_61MfPiRlG0XUaZhF_YmzwQfUgPvWVar5sn_xTYJhlA/video.mp4)\
+[![](https://sun1-94.vkuserphoto.ru/impg/nmWzbYJBYURXCkLMMLRfXHCIdVeptPgwYJx8VA/B7Zn-Zglzto.jpg?quality=90&proxy=1&sign=256ae417e1cf73dc2a51b99dc2c3f0be)](https://psv4.vkuserphoto.ru/s/v1/d2/jIL4Bwwt41o_B9ya-AAfT_P0PidsfIa8wYRcoXD8l9AWMxJBY5cYIUs9Eh2GZePCxZjJXKDKyQXtqV72F3U-0dn4ncmIMgrN0tP0TvQrhyyc1r3ugeI8iou-yXes9R4YKRIxH90/video.mp4)\
 **M** - одноручный упор на плече с захватом кистью ближе к телу (относительно фронтального варианта).
 
-[![](https://sun9-54.vkuserphoto.ru/impg/YatYvq9iEkM45_UQq16hoI7gc2eFegzUGTOygw/n6bEMPeICLQ.jpg?quality=90&proxy=1&sign=be40f8d447d6a32b3d2702c740abda97)](https://psv4.vkuserphoto.ru/s/v1/d2/x_Aa53yf7Tp6WKnIC4ZuocBwmjWYTh68BOsi_v7HLJm84NVHo94mAgjuosdmEamyqCI_TSDDICC7j0uDVBnk32TAWvNV9NxaJE2aT9BuguT9qbAF8KbJFqYhbeI4caABcHrBdTQ/video.mp4)\
+[![](https://sun9-54.vkuserphoto.ru/impg/YatYvq9iEkM45_UQq16hoI7gc2eFegzUGTOygw/n6bEMPeICLQ.jpg?quality=90&proxy=1&sign=be40f8d447d6a32b3d2702c740abda97)](https://psv4.vkuserphoto.ru/s/v1/d2/fODalWgRfNt78ZmIhz1vQC_MxEkg3ipLnBO0inSF0oTTnoxUXWwJKUAPxWxDWAmOewoqKlShESeU9YuN254KMFS6T1K8E0yEvIozzOrvms-Izq-9kh5ZqEa2_X5mqi8-yMYP3Rc/video.mp4)\
 **W** - одноручный упор на плече с захватом кистью дальше от тела (относительно фронтального варианта).
 
-[![](https://sun9-40.vkuserphoto.ru/impg/HPR3Qf2kq_wllrxKesyJWnnpOkM1dV4MzOWryA/6lAACIA747U.jpg?quality=90&proxy=1&sign=fa6c0e8913f15d1811d27cfa5e3eb9ff)](https://psv4.vkuserphoto.ru/s/v1/d2/HM4fJrjSeH3R4AQZ-s0EeJWXhmR6sx-peoUtmFKZTQnoOIYKwlFC0uxWcKVwfiFYyj68adV9UTGgK1avwzn8z36IyFzlHmtlOFdgpMP5Ch9OnK_odxz8gzkcjpCCUWQyiXhB-kA/video.mp4)\
+[![](https://sun9-40.vkuserphoto.ru/impg/HPR3Qf2kq_wllrxKesyJWnnpOkM1dV4MzOWryA/6lAACIA747U.jpg?quality=90&proxy=1&sign=fa6c0e8913f15d1811d27cfa5e3eb9ff)](https://psv4.vkuserphoto.ru/s/v1/d2/XsHRQfu6uFY3AqxMbsaHeBtDLfXQu0sorCEXC6ohk7J_A5oPAqOIICd3QfA1VMY7O6hOL5zIVDY_i19KHJqEPjfNnuM5nJS25ZeZMJqih8Y98700u-8TbAGZa8MxWK8EpaO71nM/video.mp4)\
 **Faraon** - уникальное имя для Ex-Omega.
 
 **Maut** - одноручный упор на плече с захватом кистью ближе к телу (относительно фронтального варианта) и головой просунутой под грифом между плечом и кистью.\
@@ -299,7 +299,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Упавшие Anclado (флаги) работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New/Strike, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, M-Ben X/M-Ben C/M-X/M-C, Dedo, Borde, Goon, Lanza, Asfixia (theory), Ahorcado (theory), Aida, Re, Slash (theory), Gera, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Recto
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New/Strike, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, M-Ben X/M-Ben C/M-X/M-C, Dedo, Borde, Goon, Lanza, Asfixia (theory), Ahorcado (theory), Aida, Re, Slash (theory), Gera, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Recto
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -314,15 +314,15 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Zuela и подобные упоры: {#zuela-i-podobnye-upory}
 
-[![](https://sun9-62.vkuserphoto.ru/impg/_-T8rmSs72zyLTAb49VIv36lYSrmybZwhaZjqA/fCiZSsCagO4.jpg?quality=90&proxy=1&sign=22f865838cf8b1bfe1ab9ee8e39b67ea)](https://psv4.vkuserphoto.ru/s/v1/d2/Ww5DJMiQbcgNKIdxxshz3IAMvHG5Bmto_W_-xaaI924JNywRfHZzZ7IM8I5uzqbROoKUkRwEnFrZquYt_bU2ucqK2L4vRTtyqK4HFPcvRF_09qd61ukVutj5rqwfWvMR3kn-efY/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/_-T8rmSs72zyLTAb49VIv36lYSrmybZwhaZjqA/fCiZSsCagO4.jpg?quality=90&proxy=1&sign=22f865838cf8b1bfe1ab9ee8e39b67ea)](https://psv4.vkuserphoto.ru/s/v1/d2/qr-3nBOhEEAD-c67pzfTY71Rt-OGHNrqQCYfCCak1Ao5QqI2vhSdpBYb32ryktBulKp6_lmczA8zr-RK-I5SU0bi-s5aEH8ftcBMiW76GCpIIqUjttzFIXI8GAAsv_E4fq53p7I/video.mp4)\
 **Suicida** - безручный упор на ногах (стопах).
 
-[![](https://sun9-77.vkuserphoto.ru/impg/kMtagAZ_lavH55rwEUSqs2f8Gq1oqjz-YehRbQ/-9sdWuq5KU0.jpg?quality=90&proxy=1&sign=554ec3e6117527eba9d6b45f4f28fd0f)](https://psv4.vkuserphoto.ru/s/v1/d2/_oXSLUUUU2LI3aCB6Bnaopa6ClrTnj7mCUmWG6Bt0kgl5iG0vaYyLYDY5uMXyWHsTXXNDImZYcMa1O_7ppYmmdhOolZukxdrhOhSe6ef0oietOdQwg3CTkcN2Ry-eXFmWUm47DE/video.mp4)\
+[![](https://sun9-77.vkuserphoto.ru/impg/kMtagAZ_lavH55rwEUSqs2f8Gq1oqjz-YehRbQ/-9sdWuq5KU0.jpg?quality=90&proxy=1&sign=554ec3e6117527eba9d6b45f4f28fd0f)](https://psv4.vkuserphoto.ru/s/v1/d2/QtiSyQXAgXJia0t8c_v4ricIBnZv40mNdKLdwRw448UwGXA3p8XIM-2_gtJKsmBSv3ncli7VSpbBmjFCsplqJADJw4VE-4PQV1YBQZzeihfk8Amr19sFXmsGxjvHc2wxw_mvKqI/video.mp4)\
 **Zuela** - уникальное имя для Suicidaestey.
 
 > Zuela и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, K, Pronto, Lanza, Asfixia, Ahorcado, Aida (theory), Silencia, одноножные дефолтные, йоги (кроме Doble), en Loto, en Lyso, диосы, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Sapo, статусные узлы
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, K, Pronto, Lanza, Asfixia, Ahorcado, Aida (theory), Silencia, одноножные дефолтные, Yoga (кроме Doble), en Loto, en Lyso, Diosa, Barra a Barra/Barra a Barra E/Barra a Barra Inverso/Barra a Barra E Inverso/E/Anti E, Sapo, статусные узлы
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -336,52 +336,52 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Вис и его варианты: {#vis-i-ego-varianty}
 
-[![](https://sun9-62.vkuserphoto.ru/impg/k8aCdH20DLu4BIsTDkmTLU31Am7feCH8EWnlXg/G_IN-ZJrBGk.jpg?quality=90&proxy=1&sign=96035d15ef5db8cfc044e6d95aab78e6)](https://psv4.vkuserphoto.ru/s/v1/d2/lsy-UmwtUpNvW96eUOIsFpKEREUtTooEWZkcTt0zTflpljjKf4cfGD5qvDpmgUEo_XlHVFXQhltcoDtbrj57_ER47xvS1y6S7EDT5bH6yEAz-CtyEqzVLrnmvScMw4mdgbT1Ank/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/k8aCdH20DLu4BIsTDkmTLU31Am7feCH8EWnlXg/G_IN-ZJrBGk.jpg?quality=90&proxy=1&sign=96035d15ef5db8cfc044e6d95aab78e6)](https://psv4.vkuserphoto.ru/s/v1/d2/QKyN7VNMba9buoQ7tR2BsaTAr8WYMeq0_GEeukPa6PBw0jMg0PHC_WnE2kE7ioC6cFaxkt8qVujptHLnRI3zJpx58yErdUVUFpN-aMvEt9Ndlx40ilqcSa5txWeS0LHafF8bSLI/video.mp4)\
 **Rofl** - вис на прямых руках.
 
-[![](https://sun9-63.vkuserphoto.ru/impg/JiSFmYY2aOWC7jjs4lO8n6faA0W6eXllx7dFQw/YNonQOnfEXE.jpg?quality=90&proxy=1&sign=5139d55d5ec856c3614f0663bc411e54)](https://psv4.vkuserphoto.ru/s/v1/d2/OfLneIGhAC_d-4eVSEOMz1qrJzaO2G3mStMTIPAzQkEhiyFIo3t9eT60cVuXvFJFsFt19cuJZlkLiu_aOXYiRAgUHQyjz3WyHfalhKOXF3JZwq-1UyerJCd4j763FLwkwRV3bvM/video.mp4)\
+[![](https://sun9-63.vkuserphoto.ru/impg/JiSFmYY2aOWC7jjs4lO8n6faA0W6eXllx7dFQw/YNonQOnfEXE.jpg?quality=90&proxy=1&sign=5139d55d5ec856c3614f0663bc411e54)](https://psv4.vkuserphoto.ru/s/v1/d2/29AkemwG1TUn8e4MMxA8wowM99AbJNK1lHjgZr4nm2UEnbXNDm0sKy2rRHB9la-4UMMOQgsC4CR0QN6IvfNM4tlEb7WV6d1ysS6fqLlIm2zWDlHBhRsXm-jApQCWYA42FtxFi8Y/video.mp4)\
 **Tensor** - вис на согнутых руках.
 
-[![](https://sun9-49.vkuserphoto.ru/impg/pbTGqgIBk0uGRVZ301dxG_wcIS0skCIENS94cg/NFVyMFGaR4A.jpg?quality=90&proxy=1&sign=8c6ea3cf8c1ab78166e8f3ea6e8c0116)](https://psv4.vkuserphoto.ru/s/v1/d2/P3I3BtVjfqzZfND-L1tLH35nvWhkYZZ_NtKger5QcJzGPQjNnxKuJ763FtbnpIL-pLqhasI7p1qvGhRjbnyY2SajDpofqup3h0SVgd-bv_CbsJzt4UNQPc6dON4c7Rmn8DWdsGE/video.mp4)\
+[![](https://sun9-49.vkuserphoto.ru/impg/pbTGqgIBk0uGRVZ301dxG_wcIS0skCIENS94cg/NFVyMFGaR4A.jpg?quality=90&proxy=1&sign=8c6ea3cf8c1ab78166e8f3ea6e8c0116)](https://psv4.vkuserphoto.ru/s/v1/d2/hPTZCwwq_g1jT-h0mM6dN9Q0kvtj_WS_6N_NYTiiO7pmuaRfJug31kVrEJ7jztq-HUqiCZzmQRdER7b2tCDahx2B_yYxwG97-oAuU8OGu6YmHw3XZSS44vlcBUHmGEmjF1M2-Ag/video.mp4)\
 **Flor** - уникальное имя для Ex-Rofl.
 
-![](https://vk.ru/doc643526050_703883403?hash=ZEERCcrqRNU1vaGkw16oEobgaocZ2GCQUMtPmSjdYTD&wnd=1)\
+![](https://vk.ru/doc643526050_703883403?hash=Hw5YIaLKX5icZ5oflFphF6lyQDuUzH9jQnDXbmhicBk&wnd=1)\
 **Kidoflor** - вертикальный вис согнувшись на прямых руках.
 
-[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/zr_MB8kQ_Yfct4up-gMSQG4HwsXTJJFskM-BopYO46KhHdPlWq9AzYro1Cs6ZXJc57TZJvwUHQswjFXUkAzxx95MbMx31-OILlfqVwN-tA5qffU8v1coeybCDA3ymtW_90Kp3i8/video.mp4)\
+[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/WkAT1JEdMe2jrww5-raUYKJfjSpjlqws3s74_nU72OTRZga25Iy1f4smPupA3lo4uY1EXaXUAe3rDtg68NkTXGHVKd7rBJI57yUDgEDOLBrWuxUKCt4HjHTFGhDeFZDpBpLe0O4/video.mp4)\
 **Cobra** - одноручный вис сзади согнувшись на прямой руке, с тазом поднятым примерно до горизонтали.
 
-[![](https://sun9-70.vkuserphoto.ru/impg/OaFr6NwkVLl891Dbh3PtftIi1zBhZtzlaFHTHg/ozzaDtytBmI.jpg?quality=90&proxy=1&sign=38eb655c7ed5323cb6345ff8840b933b)](https://psv4.vkuserphoto.ru/s/v1/d2/qOLc2RDqTVmFve_Hst19NO6He44y72nxV0Pf9Awrknx2BIX1GKFvGfNsrjERuBQq37sdbHqi2xnraKnkwBPUoGXf0OTdL5EIlj4ovBxDDxpIvuRy6z06O1bshOSPielRfR-kmpU/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/OaFr6NwkVLl891Dbh3PtftIi1zBhZtzlaFHTHg/ozzaDtytBmI.jpg?quality=90&proxy=1&sign=38eb655c7ed5323cb6345ff8840b933b)](https://psv4.vkuserphoto.ru/s/v1/d2/TLeOOE-0LWig5yM50qVfrlRltRIVsd2PHhA-mDLqUnyYCpuAKQpBH5KDcA1RGYyszzTg10RjQiXSn3dCyXa9xw8HJZRCPTEwnDRJzfdzRj7GjqLrDE9CH_UO1kQ91eB7Tzetk8s/video.mp4)\
 **Mortero** - уникальное имя для Flor Anti Candado.
 
-[![](https://sun9-49.vkuserphoto.ru/impg/tdYc5Bb0JsteKasAO-ZOX5vlWNNH9-TiBMnZAg/-vy7jbYNF5k.jpg?quality=90&proxy=1&sign=a07aae9c82d486b9f954ed5c75542573)](https://psv4.vkuserphoto.ru/s/v1/d2/JuA5mzSGyH5jDolC4R_zgLepOW6M-1MBhlo4VqB4h_c4ITFSzuK7wNviO-V6KKI1M0Rnncp2ZMh3kqNdvY7DHMnBsw64YV9G-ruxHWzSuX09vf2HfgtE2td2-MDhlk2t8w_ekdA/video.mp4)\
+[![](https://sun9-49.vkuserphoto.ru/impg/tdYc5Bb0JsteKasAO-ZOX5vlWNNH9-TiBMnZAg/-vy7jbYNF5k.jpg?quality=90&proxy=1&sign=a07aae9c82d486b9f954ed5c75542573)](https://psv4.vkuserphoto.ru/s/v1/d2/xdAJauo6m9Fu7v4yRWoD1gUAjbP6-8wBmwxJSnPVRD8kuG1Ng7Emd_6HwkQElocSF72oF0WcXp1scIUqnUkIEQwEJjbkH2Kg8ZQ2F9cqUq6IdWQ5we4Smgmw27Jo1dt4ajC8L9k/video.mp4)\
 **Demitrador** - уникальное имя для Flor Candado.
 
-[![](https://sun1-29.vkuserphoto.ru/impg/CdEpNNhJWb54MIcQUMfsaPVt-AZ4h9z4pIHILQ/p_klbU0hEXo.jpg?quality=90&proxy=1&sign=b3cade986f95cd75df018e629b97a2b3)](https://psv4.vkuserphoto.ru/s/v1/d2/uj3qGfwy32_Lsgr2qtJvJHhHIpQQWxS2zLxL_9ktuRjDXFEt96GSQ4xByvExHFTaAc2Gcu4QyLzCNwyue4jttCMyT1JJGftU7NVHRQnbUiI3j4fseYDwutlsaRcQmz0nw4HbOFQ/video.mp4)\
+[![](https://sun1-29.vkuserphoto.ru/impg/CdEpNNhJWb54MIcQUMfsaPVt-AZ4h9z4pIHILQ/p_klbU0hEXo.jpg?quality=90&proxy=1&sign=b3cade986f95cd75df018e629b97a2b3)](https://psv4.vkuserphoto.ru/s/v1/d2/3E5TlhhE5XSvADg5KuLq6PoP4OxUuyUZLa_cnsJ8zBoHW-_WrQQ7-WBhKfzd6wxs8ArcMfFoUNm0fXM5smrESvRBGijHjir99wcsWFtviDMh-cAVkVDYbPGRq5Azh32yNlr6ppI/video.mp4)\
 **Apocalipsis** - уникальное имя для Flor en Cubital.
 
-[![](https://sun9-62.vkuserphoto.ru/impg/R2YdpCPuXh1nHDY9G_rWO6zNRp3PvABtIyql1g/8irJ7KZ1fYM.jpg?quality=90&proxy=1&sign=43db730939d64c53469a5d120632f155)](https://psv4.vkuserphoto.ru/s/v1/d2/jdIC6be8har84EMAOj6-V3gywXEkN0BczA3vPkP6ejjZE2988-UoOUrgMbcrJ2dMyL2nFuXETEB_xhHIZO22GVIjiRvowjXMrsuwbGve0O4-IJbIkRuty1LkfwAj71hJFr4JA9U/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/R2YdpCPuXh1nHDY9G_rWO6zNRp3PvABtIyql1g/8irJ7KZ1fYM.jpg?quality=90&proxy=1&sign=43db730939d64c53469a5d120632f155)](https://psv4.vkuserphoto.ru/s/v1/d2/TxTntW7hq4cYJeDIPI9v_4DnVG9INEmc-a24JM4nQl-tpHDJTvpW5wazz-gj-sTj4HU4KOM76y_TuSL1MKlBVGGcvK47OUlVZZFXBsJbKDSauuVgFmu3yeKl2dWUZ9J-3TSwfUI/video.mp4)\
 **Cruz -** уникальное имя для Flor en X.
 
-[![](https://sun1-85.vkuserphoto.ru/impg/SFvUrhCq0ZHxYw8p8LszkWflhYOaifCuNIP4ng/YhoEzV54BA8.jpg?quality=90&proxy=1&sign=d8b1b29ba270cdf76862c8a6f3e89e79)](https://psv4.vkuserphoto.ru/s/v1/d2/ckO3oTKVrTLGfFDwAPPD-1_T8sIJZLfA6xpZzb5nPG_JceesJJBCEel66uA1sm4qkD04qo74vOCvgtUGQpNOK69pUYdSrUxiifzVnxEjm1U2GyouTyZyGsAEmFa854Ap56VbXHY/video.mp4)\
+[![](https://sun1-85.vkuserphoto.ru/impg/SFvUrhCq0ZHxYw8p8LszkWflhYOaifCuNIP4ng/YhoEzV54BA8.jpg?quality=90&proxy=1&sign=d8b1b29ba270cdf76862c8a6f3e89e79)](https://psv4.vkuserphoto.ru/s/v1/d2/ocid3sApyYpBA1rDjSruntytUEBIG8z7LBkTSPe3Ja72v4HHgbZ8s0f0hm_Yb9Ma6aoful0MiExoa_uzM_Bcp8-B5vpViMa5xru4qWiXYGwPDMEQ9q0JWIyYdsu1icwLCnRvulU/video.mp4)\
 **Exodo** - вис на согнутых руках, где плечо одной из них просунуто перед другим.
 
-[![](https://sun1-25.vkuserphoto.ru/impg/Tn8m41HKbBlGL3TREBXF0EFKYVJugTV9gkqCng/XMnxt4FX_oo.jpg?quality=90&proxy=1&sign=6b672d594d89efeb7d9d1b914b4bd396)](https://psv4.vkuserphoto.ru/s/v1/d2/AwdBpNT746dZyDZyK64fjUVFGR5VU_Z1UU0zZeNTjjAOmIQCPXEOhGqKvOk4jbvK7bDv7AFMK76vlVr-mb-5uIxEykKGxSiGRrp7wN8enWXGReu39uvcqCvdOYoGjwpb8clnRWc/video.mp4)\
+[![](https://sun1-25.vkuserphoto.ru/impg/Tn8m41HKbBlGL3TREBXF0EFKYVJugTV9gkqCng/XMnxt4FX_oo.jpg?quality=90&proxy=1&sign=6b672d594d89efeb7d9d1b914b4bd396)](https://psv4.vkuserphoto.ru/s/v1/d2/rtBOBy_4neO84nPYwVJqcEfNpmzzbT6smIsDSQzvUJ9FalsjC__ic5XHn6LttMBM0NT4XrZBIedaxyeuJxkpabKw31iLhc97ZVwNDy_1WQxR8PJkhc8CIryqTIBZzNnNOEoqfG0/video.mp4)\
 **Rambo** - уникальное для Semiex-Tensor.
 
-[![](https://sun9-85.vkuserphoto.ru/impg/vDeAWXB3ZBtMeQkxPqk0Yowpk-s0TL5eX__6Hg/y-m9gNi3Frw.jpg?quality=90&proxy=1&sign=854d0432924cbe0a74820fb6f2170edd)](https://psv4.vkuserphoto.ru/s/v1/d2/nIPo7pLqB25Kprzu2SFDX0bW5adttyOeKF0dkuKX_4PLptVe6BbBnxQOGcMlFmmE2wSm54H6_UWJj2B96pDdRbHYHzkgEROASI-CGPlEuBt0O9Qz3_jnM7wU95zJmGRjVlfzO2w/video.mp4)\
+[![](https://sun9-85.vkuserphoto.ru/impg/vDeAWXB3ZBtMeQkxPqk0Yowpk-s0TL5eX__6Hg/y-m9gNi3Frw.jpg?quality=90&proxy=1&sign=854d0432924cbe0a74820fb6f2170edd)](https://psv4.vkuserphoto.ru/s/v1/d2/PYWXWPAEabyX4PoV4itqiLCpbTRGSXklvX_NsADZ_sM2Uq5ijxO-ixqudsWvC48tqTrJLu9N595Cfme3YXHwS4nn5_skg0YkmQpSjVarW-8G4d9Z4hr5qREUcRqmuAFSCq5z_0w/video.mp4)\
 **Torch** - уникальное имя для Rambo en X (если считать руку в Tensor основной).
 
-[![](https://sun9-84.vkuserphoto.ru/impg/So-MdvLonPmjY7eya2BAqH3CiPtcQCJ7ngj8Dw/wUEa3SP6gkU.jpg?quality=90&proxy=1&sign=adf31dd3bd9e2907aabf91ddb9fe031e)](https://psv4.vkuserphoto.ru/s/v1/d2/juI1WwgCwaiEq0e89Q62OOAU81f_7nZasIqjk1NwtEfFpcYp0tgntA9MgEkAXUXLPDcpQwx0O_w3kW2VjY1oB1V01HhmlXcp_bZCOBYE5lo7juoCR3PUX3icrbHRwjXCLuJOlGE/video.mp4)\
+[![](https://sun9-84.vkuserphoto.ru/impg/So-MdvLonPmjY7eya2BAqH3CiPtcQCJ7ngj8Dw/wUEa3SP6gkU.jpg?quality=90&proxy=1&sign=adf31dd3bd9e2907aabf91ddb9fe031e)](https://psv4.vkuserphoto.ru/s/v1/d2/UKVcpP9s0fWntLLY6qq42dlUZmnIy9NhKNNAUZccclkLEA4Qn58-9sd_-Tm2OHBeA9tKNFqDVscWPFFdNkhe4DoIANGvBU_VuQQYCqz1V9Lu2LGjrwgeZBOPaDH_ZYwEUrj-NtA/video.mp4)\
 **Troncha** - уникальное имя для Rambo en XX (если считать руку в Tensor основной).
 
-[![](https://sun9-82.vkuserphoto.ru/impg/MwjsVuUQwlgABcJwjyUI1fe_AKpHj_Zx8QuQ0w/eMddvFfs6Qk.jpg?quality=90&proxy=1&sign=f50f0f3e3eb47662f7da346b9879976b)](https://psv4.vkuserphoto.ru/s/v1/d2/iQ3WnxjEa0xH6sb5hyAU6sKiPp3e6GIbT1FveseG9KPm0UYgDbJN7kqC6cIjnzknp4_5tPN3p2LR-LrAKsZ5y5NiD5gaM8PYDnrjnVj5EZboucdT5iAgzp-iR1JrbrosYLA1PLw/video.mp4)\
+[![](https://sun9-82.vkuserphoto.ru/impg/MwjsVuUQwlgABcJwjyUI1fe_AKpHj_Zx8QuQ0w/eMddvFfs6Qk.jpg?quality=90&proxy=1&sign=f50f0f3e3eb47662f7da346b9879976b)](https://psv4.vkuserphoto.ru/s/v1/d2/PlWTHfaGfYrr544O-csbDrw3tiWHKdsz65bb7q9Ud0l2l5vWzI7RlXfamgRwFVbSXCtdksA7fjg8RIoUu86E8tVEBT22JvCuKjm4tKqvjudbBHpGhhQMteUdS6DU9NEevmZET_Y/video.mp4)\
 **Osmosis** - уникальное имя для Pod-Exodo.
 
-[![](https://sun9-53.vkuserphoto.ru/impg/NcuOXUZFxVStGmOKqlzWYV0J5z61v-uq1302eQ/Xwig9gh3FEM.jpg?quality=90&proxy=1&sign=8ba639df107bab31d030ed4de6487134)](https://psv4.vkuserphoto.ru/s/v1/d2/i3zyFQSlalzQN3IhMdz_cMNAnPymoW8xLa3m7eTY0fIwwsrmgBDBYVtpCnxTDJiUPrva-2Kykky_W_PlojWKkvYyJ_8H0gbpYujl-Tx_kM2t676wdg6w9jXg_Z7AFm6eyBaAo1Y/video.mp4)\
+[![](https://sun9-53.vkuserphoto.ru/impg/NcuOXUZFxVStGmOKqlzWYV0J5z61v-uq1302eQ/Xwig9gh3FEM.jpg?quality=90&proxy=1&sign=8ba639df107bab31d030ed4de6487134)](https://psv4.vkuserphoto.ru/s/v1/d2/gcIGK39Et40Bo_-h1-NKlFSKVDDyuLedlCVA-C0z7CjbGjLM57voPVVyMALipZ38-bbLsTGHQkPPBtlEeBkraHNTon5KQxIi491Ubn2WtpCQDJ7H5cUgE-fSgWs62oAq_ZaZoBg/video.mp4)\
 **Rofl XC** - вис на ладонях, где каждая из рук проходит за корпусом и берется.
 
-[![](https://sun1-55.vkuserphoto.ru/impg/tWLFWtk4q7YZzVKUkQibAdvTMY-t3eudceKzmA/bxxtIJM2gmY.jpg?quality=90&proxy=1&sign=4e73f613779bcbff76dff2c0b4cc4226)](https://psv4.vkuserphoto.ru/s/v1/d2/bQU5-rcNenpYdQxYCSmOnxczlJRfX4-GctAUO28gRMJk6uDt_cLOH2EUNDs6A4op1Y8RAjRTJq75VZuZszSWb0P-Z_1puEoX5mhxRWe_yLAwVU49ImbGl3fjvgA1y_ovnrh9ZCA/video.mp4)\
+[![](https://sun1-55.vkuserphoto.ru/impg/tWLFWtk4q7YZzVKUkQibAdvTMY-t3eudceKzmA/bxxtIJM2gmY.jpg?quality=90&proxy=1&sign=4e73f613779bcbff76dff2c0b4cc4226)](https://psv4.vkuserphoto.ru/s/v1/d2/5AOtraS2-Y5N7N_3Fj4hYeC12OGTTA2h_ggc9nFbFv88krmHHczt5iDvcHNCYI4FCvbW9b1XwCYie9bs_huopXxjfZlwaoZ5wKpAswAKNPb5sd_uBRLS6rM_i2MEGBfVqf0DHmo/video.mp4)\
 **Flor XC** - уникальное имя для Ex-Rofl XC
 
 Уникальные названия:\
@@ -389,7 +389,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Вис и его варианты работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, диосы, баб захваты, Pod, Para, Silencia (только при наличии дефолтного или лотосного узла)
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Diosa, BaB захваты, Pod, Para, Silencia (только при наличии дефолтного или лотосного узла)
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -424,10 +424,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Низкие упавшие Anclado (флаги): {#nizkie-upavshie-anclado-flagi}
 
-![](https://vk.ru/doc643526050_703884061?hash=xdzcvTxljgE8EtioxxlRZ5Fw5mG9Wzy0675zdk0OC1H&wnd=1)\
+![](https://vk.ru/doc643526050_703884061?hash=xZnZR6LPXoxpfiDssfeqP3jqWzZoecSNaG5MYMLxR2k&wnd=1)\
 **Ultra** - одноручный вис на предплечье с захватом кистью ближе к телу (относительно фронтального варианта).
 
-[![](https://sun9-2.vkuserphoto.ru/impg/C7CY3PYliuegMkaAITeA3jZHDW5RyO0H8dhJAg/FcUGWlbD8dM.jpg?quality=90&proxy=1&sign=85a5c47d6ae7955241b8f77774cc220b)](https://psv4.vkuserphoto.ru/s/v1/d2/FSmc98G4C1x591GV6z-ArwAy6i_8Ao2t5ky54D2npqtatAyYOCdG2UmwXyeWuROE4YV6Bctr0KQWefI_BNDunOtlpoKKCtsEitsj4yJTLkIwiC7lRr79iPO8NbfJzR_1sCCw0ek/video.mp4)\
+[![](https://sun9-2.vkuserphoto.ru/impg/C7CY3PYliuegMkaAITeA3jZHDW5RyO0H8dhJAg/FcUGWlbD8dM.jpg?quality=90&proxy=1&sign=85a5c47d6ae7955241b8f77774cc220b)](https://psv4.vkuserphoto.ru/s/v1/d2/K1Jt6CVOp2DsRvdoEI0iIuIo12ORz_iQ3NGkJq7vuUZ-4dv7YmMbwi-4xUI-9wef3E40ALDCP4WZQUbEjLX1SCpu3CyGgKeu3SnShQ6I5onssCHQ8gAE3cZTdMdbnt9gIOIun-A/video.mp4)\
 **Codo** - одноручный вис на предплечье (без захвата кистью).
 
 **Dorr** - одноручный вис на предплечье с захватом кистью дальше от телу (относительно фронтального варианта).\
@@ -436,7 +436,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Низкие упавшие Anclado (флаги) (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, U-Ben X/U-Ben C/U-X/U-C, Dedo, Borde, Goon, Ahorcado, все дефолтные и лотосные узлы, йоги, en Loto, en Lyso, диосы, баб захваты, Pod, Para, X, Y
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, New, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, U-Ben X/U-Ben C/U-X/U-C, Dedo, Borde, Goon, Ahorcado, все дефолтные и лотосные узлы, Yoga, en Loto, en Lyso, Diosa, BaB захваты, Pod, Para, X, Y
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -453,15 +453,15 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Эскуадровые и подобные: {#eskuadrovye-i-podobnye}
 
-[![](https://sun9-4.vkuserphoto.ru/impg/IMfEL6q_RrIsFjP-T0mMg6AfUomMO7ljARrq-Q/YfPzEbBqvXE.jpg?quality=90&proxy=1&sign=205415837fa4818b7a71c7f787bceef0)](https://psv4.vkuserphoto.ru/s/v1/d2/2epEPQyIT38ivs_W0jMsctDmIrqqngEYgtYMHpARJbPA6r6bAFpEAHDaTUjp2bUAEGQcnu--FVY93kazJoz7YCo_YgQxg9jNmOnsy5Ld_KC_nfZlxCQOxz_s11NXbBwvT2EVJVY/video.mp4)\
+[![](https://sun9-4.vkuserphoto.ru/impg/IMfEL6q_RrIsFjP-T0mMg6AfUomMO7ljARrq-Q/YfPzEbBqvXE.jpg?quality=90&proxy=1&sign=205415837fa4818b7a71c7f787bceef0)](https://psv4.vkuserphoto.ru/s/v1/d2/alTiBLc9r-veLoV6SyUr2HvlOXePzgVTInoHOD7bowAeTu0s4NJaQfBYRz0K1bvqXqghwjFio_WH_aP6JzGyu6GI9BOO1UDg9KrpwV97CFLyxiWfM0w7XBMJzA5jyEVVcFBKYZA/video.mp4)\
 **Escuadra** - одноручный вис согнувшись с поднятыми и заведенными на бок ногами (вместе с ними и тазом).
 
-[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/8pJBkAvazTQwRjNdiuEFnS4H_DdjFVIYm_27N1W2t1VSj-JV3enIetARuJTSS9pp_yww0YWFeXhrJE03d4ebYGmf7VE_2wRwjWDWakcP7BZMEmYwXgSZ0yZkKRe2rGRHKHQ761c/video.mp4)\
+[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/eaW0OVodYJ8fEPqtUAW3dYXuImnTMPVpAC3_A-V9asobgyjbpKS4zcSgqyf9SAC8MHbdzw3dhapQFuHLaVxh1T33j3lA6XYU--xJ5jLQfMq_Pqu2V4FQ_ECKcSBJISbRCxyglME/video.mp4)\
 **Gan** - одноручный вис на ладони с вертикально поднятыми ногами.
 
 > Эскуадровые и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Dedo, Borde, Goon, Silencia, йоги, en Loto, en Lyso, диосы, баб захваты, X (вместе с Y), Y, Arc
+> Dedo, Borde, Goon, Silencia, Yoga, en Loto, en Lyso, Diosa, BaB захваты, X (вместе с Y), Y, Arc
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -493,7 +493,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 > Силовые статические висы (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, Silencia, одноножные дефолтные узлы, одноножные йоги, en Loto, en Lyso, диосы, баб захваты, Pod, Para, Full
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, Silencia, одноножные дефолтные узлы, одноножные Yoga, en Loto, en Lyso, Diosa, BaB захваты, Pod, Para, Full
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -554,15 +554,15 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Medio и подобные: {#medio-i-podobnye}
 
-[![](https://sun9-69.vkuserphoto.ru/impg/A_GDUUsA6IGe1nZX9JEtb9-c4vj__co9MRCr_A/frZtOr-kQOg.jpg?quality=90&proxy=1&sign=79fddf8941cc8c1958cccd547a756f6a)](https://psv4.vkuserphoto.ru/s/v1/d2/T5mgbCu2J5KMIn--q62S5inTiTbMnxHLb-jR0H6Ko6IiowNLVWEKE5mQKa1WospCp1hDCE7GmpPkY7gUl5gBg8YSwsTxZn48QkvpitLHERyO55Y0SAnnNSVaq5nFX9N4eNAvJuE/video.mp4)\
+[![](https://sun9-69.vkuserphoto.ru/impg/A_GDUUsA6IGe1nZX9JEtb9-c4vj__co9MRCr_A/frZtOr-kQOg.jpg?quality=90&proxy=1&sign=79fddf8941cc8c1958cccd547a756f6a)](https://psv4.vkuserphoto.ru/s/v1/d2/UfgkhHfn2eXok8xf-Pag43Q7b-s_j5vKxcEhV8Tz5Vuovz9d4mdmrzviOgNw-rsEEBwz6cUNpcYLD_qH9dbLmfxpVuAYccTM3eV1LmW9AdhEoOcKyqZSOZEUkhZFtf-5wWlbq2g/video.mp4)\
 **Medio** - двуручный вис на подколеньях.
 
-![](https://vk.ru/doc643526050_703884337?hash=C7aZ5rz9viseOa4l0mV3otsMiNsxuRvhTkvde6Gorqw&wnd=1)\
+![](https://vk.ru/doc643526050_703884337?hash=ReqF6XyI6kVzkQCtJH0IMUxmZxzTdvZPiHZ4yJ5BBZX&wnd=1)\
 **Pies** - безручный вис на подколеньях.
 
 > Medio и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, K, Pronto, Silencia, одноножные йоги, en Loto, en Lyso, диосы, баб захваты, Candy, Talon, Peligroso, статусные узлы (включая кальмары)
+> Big May/Big Ben/Cerca Big Ben, Diesel, Uni, en X/en XX/en XXX/Cerca/CC/CCC, Ben X/Ben C, Dedo, Borde, Goon, K, Pronto, Silencia, одноножные Yoga, en Loto, en Lyso, Diosa, BaB захваты, Candy, Talon, Peligroso, статусные узлы (включая Calmar)
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -576,12 +576,12 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Нивеладные и подобные: {#niveladnye-i-podobnye}
 
-[![](https://sun9-38.vkuserphoto.ru/impg/dDrRRgENONH1nP-RWU2mQD_C216P9ZhUmfguJg/qY96PM9y-LA.jpg?quality=90&proxy=1&sign=8093da0a27f8facbc60faf3939be2630)](https://psv4.vkuserphoto.ru/s/v1/d2/JznVw__9yzieMrz_MxKxYVcQsh9btLNQkWxwthooiMz4A-NfzcCm1dtH8dQeEBHtonHJX8RQ0uE_IRCjJs80wXaTvZvu7juwx_KMonojr18LqLrakPZHN3Pd0aCGirgIrDDNEok/video.mp4)\
+[![](https://sun9-38.vkuserphoto.ru/impg/dDrRRgENONH1nP-RWU2mQD_C216P9ZhUmfguJg/qY96PM9y-LA.jpg?quality=90&proxy=1&sign=8093da0a27f8facbc60faf3939be2630)](https://psv4.vkuserphoto.ru/s/v1/d2/8pl3m7cv--QN0Y5ooo336pRgsMln3F7wRTO50O3eaLnkeWVgsPfqGrwJNWdb9IGLSoeAu0DMHp4YYu-vmOdHL4pUAhIzniDpHRs-26ndFf2bKQtXf4U0Uz4bjTtIXTO8yLBHsoY/video.mp4)\
 **Nivelada** - одноручный вис сзади прогнувшись с поднятыми и заведенными на бок ногами (вместе с ними и тазом).
 
 > Нивеладные и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Dedo, Borde, Goon, Silencia, одноножные дефолтные узлы, йоги, en Loto, en Lyso, диосы, баб захваты, X (вместе с Y), Y, Cicada, Vertical, Lion
+> Dedo, Borde, Goon, Silencia, одноножные дефолтные узлы, Yoga, en Loto, en Lyso, Diosa, BaB захваты, X (вместе с Y), Y, Cicada, Vertical, Lion
 
 *Условия качества. При выполнение всех нижеприведенных условий это положение считается качественным:*
 
@@ -599,17 +599,17 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Прочие висы: {#prochie-visy}
 
-![](https://vk.ru/doc643526050_703884421?hash=lPt8Rz91O9Ioh8VZBAVzXPoooGbHigh0guM2kIXe18g&wnd=1)\
+![](https://vk.ru/doc643526050_703884421?hash=rRa1lBWHI90Qq8zH6dZrqFXt0zuUUZlKuIuTFhWb5VL&wnd=1)\
 **Cristo** - безручный вис сзади на шее.
 
-[![](https://sun1-21.vkuserphoto.ru/impg/ex6iDDMQQRaSx852q5j0GUR0T6DbZOfQL2rQVw/nK9-ue7eD5s.jpg?quality=90&proxy=1&sign=b916a310fe6dc529758850bda2f660c0)](https://psv4.vkuserphoto.ru/s/v1/d2/RB1XI9rRC9UjR_LugbnZmDm8AT9ID5zZSnlS2vzESl5YUjNc4FqNEvbV6TJq1Syc44TXfFRzGAKotG1GB8MPUq1Iikimd6FtEjkV-dp0tGa704HSC2oZZB4FLo1iUeAYjAJknTg/video.mp4)\
+[![](https://sun1-21.vkuserphoto.ru/impg/ex6iDDMQQRaSx852q5j0GUR0T6DbZOfQL2rQVw/nK9-ue7eD5s.jpg?quality=90&proxy=1&sign=b916a310fe6dc529758850bda2f660c0)](https://psv4.vkuserphoto.ru/s/v1/d2/F3hnjf8__PT4ay5loOCCiLPSiRAbJASK00yYHgt8VX7XLj75yGIYLzhEpR2YqWTod212YhsNRGW94RPA_FNElOhO5Q8hkQERlrcMaLdgwfzd_FvUfv7XTNLo3KV4yq2WZsWMzN8/video.mp4)\
 **Cristo en Alas** - безручный вис на лопатках.
 
 **Anticristo** - безручный вис спереди на шее.
 
 > Прочие висы (без учета миксованных версий, где мод может применяться к части положения из другой группы):
 
-> Uni (только для Cristo en Alas), Borde, йоги, en Loto, en Lyso
+> Uni (только для Cristo en Alas), Borde, Yoga, en Loto, en Lyso
 
 *Cristo/Anticristo/Cristo en Alas*\
 1\. Статичность\

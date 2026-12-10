@@ -58,23 +58,23 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
 > +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
-> К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/Pie был Bibik/Clave\
+> К Vuelpie (в качестве трюка) могут добавляться отмаховые доп. фазы\
+> К Pie (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
-> 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
+> 1\) Vuelpie, Flintpie и Pie могут быть доп. фазой в группах:\
 > Acros\
 > Vuelos\
 > мини Vuelos\
 > Demonios - рохос\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
-> 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela
+> 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
+> *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
 > *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -110,7 +110,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 0\) ноги вместе (для версий Piked, Extendida)\
 0\) фронтальная траектория схода (для Epsilion, Tkachev, Muerto Tkachev)\
 0\) одновременный проворот плеч (для Epsilion)\
-0\) качественный Loto/гусано/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/Gusano/Yoga (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)\
 0\) отсутствие паузы (при исполнениии с доп. фазой)\
 0\) качественный заход (подгруппы Semimortal, Sol/Stucker в качестве доп. фазы) 0) качественный отмах/перемах (для версий с Impulso, Gran, Maniaco, Muerto, Specter, Ole, Tapia)
@@ -162,23 +162,23 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
 > +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
-> К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/Pie был Bibik/Clave\
+> К Vuelpie (в качестве трюка) могут добавляться отмаховые доп. фазы\
+> К Pie (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
-> 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
+> 1\) Vuelpie, Flintpie и Pie могут быть доп. фазой в группах:\
 > Acros\
 > Vuelos\
 > мини Vuelos\
 > Demonios - рохос\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
-> 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela
+> 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
+> *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
 > *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
-> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
+> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -215,7 +215,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 18\. фиксация в конечном положении
 
 0\) ноги вместе (для версий Piked, Extendida)\
-0\) качественный Loto/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/Yoga (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)
 
 ### Подгруппа «сальто в зацеп» {#podgruppa-salto-v-zatsep}
@@ -264,19 +264,19 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > +Uni если залет выполнен одноручно или pie выполнено с одной ноги. Добавляем s на конце Vuelpie/Flintpie/Pie если зацеп выполнен двумя ногами (в версии без s на конце цепляемся одной ногой)\
 > +In - Out - Ins- Outs - peligroso и т.д. версии возможны, пропись как в Artico + дописываем Loto если допфаза была в Loto,\
 > прилет в подлколенья\
-> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/пай был Bibik/Clave\
-> К вуелпаям (в качестве трюка) могут добавляться отмаховые доп. фазы\
-> К паям (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
+> +дописыаем Bibik/Clave если во время Flintpie/Vuelpie/Pie был Bibik/Clave\
+> К Vuelpie (в качестве трюка) могут добавляться отмаховые доп. фазы\
+> К Pie (в качестве трюка) могут добавляться спадовые доп. фазы в Medio (*н*апример japones и sincope)\
 > ===========Рамки========\
-> 1\) Вуелпаи, флинтпаи и паи могут быть доп. фазой в группах:\
+> 1\) Vuelpie, Flintpie и Pie могут быть доп. фазой в группах:\
 > Acros\
 > Vuelos\
 > мини Vuelos\
 > Demonios - рохос\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
-> 2\) Паи и вуелпаи могут быт*ь самостояльными элементами*\
-> *3) Только в вуелпаях/флинтпаях/паях конечным положен*ием может быть Zuela\
+> 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
+> *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela\
 > 3\. 180 а Mortal = полвинта до сальтовой части Mortal\
 > 180 = полвинта с сальтовой частью\
 > Mortal а 180 = полвинта после сальтовой части\
@@ -291,7 +291,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 
 > *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, баб захваты, диосы, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и йоги), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, БаБ прыжки, баб прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -331,7 +331,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 0\) затяг-Пауза-Запас после крутки (для Palmdrop в зацеп)\
 0\) отсутствие смещения в сторону (для Korbut, Salida de Catapulta в зацеп, Strap в зацеп)\
 0\) наличие фазы полета (для Vivo Vuelo de Trebuchet)\
-0\) качественный Loto/йога (для версий в Loto/Yoga)\
+0\) качественный Loto/Yoga (для версий в Loto/Yoga)\
 0\) складывание в течении основного движения элемента (для версий Clave/Bibik)\
 0\) отсутствие паузы (при исполнениии с доп. фазой)\
 0\) качественный заход (подгруппы Semimortal, Sol/Stucker в качестве доп. фазы) 0) качественный отмах/перемах (для версий с Impulso, Gran, Maniaco, Muerto, Ole, Tapia)

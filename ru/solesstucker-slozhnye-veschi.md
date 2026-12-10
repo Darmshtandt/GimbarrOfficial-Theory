@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-solesstucker-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Seudo Muñeca, Muñeca, Aqua, Cripta, Cubital (для версий вперёд (Soles и т. п.) и в висе сзади), хваты (два) не по направлению движения (Girolunas, Girosoles)
 
-Side, Big May, Big Ben, Cerca Big Ben, Uni версии, Dedo, en XX, CC, en X/C + вышеперечисленные хваты, Diesel, прыжки (Fly, перехваты обе руки в том числе Stucker), en Loto/Bibik/Clave для всего кроме обычных Soles, Lunas, Eclipse, Seclipse, йоги
+Side, Big May, Big Ben, Cerca Big Ben, Uni версии, Dedo, en XX, CC, en X/C + вышеперечисленные хваты, Diesel, прыжки (Fly, перехваты обе руки в том числе Stucker), en Loto/Bibik/Clave для всего кроме обычных Soles, Lunas, Eclipse, Seclipse, Yoga
 
 Для доп. фаз любые повороты + вышеперечисленное (не считая хватов не по направлению движения ибо движение в доп. фазе в стойку)
 
