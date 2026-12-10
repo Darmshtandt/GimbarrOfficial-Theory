@@ -27,4 +27,4 @@ en X/C (только на старте кроме версий en Cubitals и Ce
 
 Все серии кроме версий Gauter, подгруппы Demonio Tarzan, всех подгрупп Apocalipsis, Ramdek A/Kit/Anclado. Только дефолтное Tornillo, из подгрупп Demonio Kit и Demonio A только серии Demonio Kit/A, T-Demonio Kit/A, 4 Kit/A (кроме пункта мертвый мах) + Kulidemonio A
 
-Kamala, Gran, Ogran, Maniaco, Impulso, все полейные и иные доп. фазы (номер 3) (кроме Reverso, Ascender, Altero, Gump, Polea del L, Ruido, Madj, Faradey, Inverso версии йойошек. Только Y Aitor и Y B-Aitor), Ole, Tapia, 11, Mini-Giros, Hoja, Intro, Ingram, Estey, Zuela, Suicida, Rio, Flint, Arco
+Kamala, Gran, Ogran, Maniaco, Impulso, все Polea и иные доп. фазы (номер 3) (кроме Reverso, Ascender, Altero, Gump, Polea del L, Ruido, Madj, Faradey, Inverso версии йойошек. Только Y Aitor и Y B-Aitor), Ole, Tapia, 11, Mini-Giros, Hoja, Intro, Ingram, Estey, Zuela, Suicida, Rio, Flint, Arco

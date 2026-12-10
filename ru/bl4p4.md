@@ -30,11 +30,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 > 1\. 180 а Mortal = полвинта до сальтовой части\
 > Mortal 180 = полвинта с сальтовой частью\
 > Mortal а 180 = полвинта после сальтовой части\
-> 2\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
+> 2\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (так как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, полейные доп. фазы (в Kidoflor).*
+> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, Polea доп. фазы (в Kidoflor).*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
 
@@ -151,9 +151,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 \- серия Nivelada Caida (в процессе).
 
 > *работающие правила/схемы:*\
-> 1\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а
+> 1\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а
 
-> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
 
@@ -180,7 +180,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 0\) наличие группировки (для Mortal версий)\
 0\) ноги прямые (для Mortal(2) версий)\
 0\) ноги вместе (для Mortal(2) версий)\
-0\) Ровность ног (для анти-версий)
+0\) Ровность ног (для Anti-версий)
 
 ### Подгруппа Acro Estey {#podgruppa-acro-estey}
 

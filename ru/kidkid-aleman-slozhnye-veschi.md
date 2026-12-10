@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-kidkid-aleman-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Aqua, Cripta (хотя бы на одной руке), Unic, Cubitals, для Kid Aguila все хваты хотя бы на одной руке кроме Cubital на старте если основная рука отсуствует, для Kid Anclado и его версий на неосновной только Acid и его версии, Contra Rosa, Contra Rosa Acid, Molech/Mikasa/Milk-Qart/Contra Puño/Puño/Unic Acid/Acid Anclado/Contra Acid (на двух руках или для одноручных)
 
-en XX, CC, en XXX, CCC, en X, C, Dedos, Yoga и ее версии, Maestro, 360 и более, Toma, Mexicana, Biblia, Silencia, Re (одноручное), все прокруты, New, Big May, Big Ben, Cerca Big Ben, Uni, Diesel, en Loto/Bibik/Clave для Tarzan версий, Pronto, все стандартные и лотосные узлы, Anti, Doble, Triple
+en XX, CC, en XXX, CCC, en X, C, Dedos, Yoga и ее версии, Maestro, 360 и более, Toma, Mexicana, Biblia, Silencia, Re (одноручное), все прокруты, New, Big May, Big Ben, Cerca Big Ben, Uni, Diesel, en Loto/Bibik/Clave для Tarzan версий, Pronto, все стандартные и Loto узлы, Anti, Doble, Triple
 
 Palepa
 
@@ -27,4 +27,4 @@ Ahorcado (кроме Cubital/Aqua на зашейной руке), статус�
 
 Все серии кроме элемента Palepa
 
-Gran, Ogran, Maniaco, Impulso, все полейные и иные доп. фазы (номер 3) (кроме Ascender, Gump, Faradey, Inverso версии йойошек), Ole, Tapia, Hoja, Arco
+Gran, Ogran, Maniaco, Impulso, все Polea и иные доп. фазы (номер 3) (кроме Ascender, Gump, Faradey, Inverso версии йойошек), Ole, Tapia, Hoja, Arco

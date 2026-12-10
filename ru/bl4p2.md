@@ -7,7 +7,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p2"
 
 # Semimortal/Quinta {#semimortal-quinta}
 
-**Semimortal/Quinta** (семимортальные) - группа элементов, где основным движением являются большой оборот с близким доп.движением к грифу.
+**Semimortal/Quinta** (Semimortal) - группа элементов, где основным движением являются большой оборот с близким доп.движением к грифу.
 
 Cтандартные названия в группе: Semimortal, Quinta. Подгруппы:
 
@@ -55,16 +55,16 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Semimortal
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -134,17 +134,17 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).\
 > 9\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Semimortal en Muerto
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -193,7 +193,7 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 3\) Поворот до основы - имя Stucker до основного имени через a. Например: Stucker a Quinta\
 > 4\) Поворот после основы - имя Stucker через а после основного имени. Например: Weiler a Stucker\
 > 2\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Weiler\
 > 3\. СХЕМА по Stucker:\
 > 1\) Lunas - солнышко с пронацией (Stucker)\
@@ -217,13 +217,13 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 5\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 6\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -270,7 +270,7 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 3\) Поворот до основы - имя Stucker до основного имени через a. Например: Stucker a Quinta en Muerto\
 > 4\) Поворот после основы - имя Stucker через а после основного имени. Например: Weiler de Muerto a Stucker\
 > 2\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Quinta en Muerto\
 > 3\. СХЕМА по Stucker:\
 > 1\) Lunas - солнышко с пронацией (Stucker)\
@@ -294,14 +294,14 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 5\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 6\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 7\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -347,7 +347,7 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 3\) Поворот до основы - имя Stucker до основного имени через a. Например: Stucker a Stalder\
 > 4\) Поворот после основы - имя Stucker через а после основного имени. Например: Endo a Stucker\
 > 3\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Stalder\
 > 4\. СХЕМА по Stucker:\
 > 1\) Lunas - солнышко с пронацией (Stucker)\
@@ -371,13 +371,13 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -425,7 +425,7 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 3\) Поворот до основы - имя Stucker до основного имени через a. Например: Stucker a Stalder en Muerto\
 > 4\) Поворот после основы - имя Stucker через а после основного имени. Например: Endo de Muerto a Stucker\
 > 3\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Stalder en Muerto\
 > 4\. СХЕМА по Stucker:\
 > 1\) Lunas - солнышко с пронацией (Stucker)\
@@ -449,14 +449,14 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -509,7 +509,7 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 3\) Поворот до основы - имя Stucker до основного имени через a. Например: Stucker a Adler\
 > 4\) Поворот после основы - имя Stucker через а после основного имени. Например: Adler a Stucker\
 > 3\. СХЕМА по Ono:\
-> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в перешмыг)\
+> 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Adler\
 > 4\. СХЕМА по Stucker:\
 > 1\) Lunas - солнышко с пронацией (Stucker)\
@@ -533,14 +533,14 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
 > *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

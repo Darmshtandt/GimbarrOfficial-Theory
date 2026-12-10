@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-pogomagnun-slozhnye-veschi"
 
 Apocalipsis, Contrado, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta (неосновная рука) + Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Cripta, Aqua, Seudo Muñeca, Seudo (RC) (основная рука), Unic, Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры)
 
-en XX, CC, en XXX, CCC, Dedo (основная рука), Asfixia (основная рука), New, Re, двуножные узлы (дефолтные и лотосные), все перехваты основной фазы (для Goku. Для Magnun Gato не является сложным. для Magnun все версии из Zinc основная рука кроме дефолтной являются сложными),Maestro, en Loto (кроме дефолтного Magnun и версий Magnun/Pogo из Kit и подобных), Bibik, Clave, en Lyso, Kitsune, Anti, все прокруты основная фаза
+en XX, CC, en XXX, CCC, Dedo (основная рука), Asfixia (основная рука), New, Re, двуножные узлы (дефолтные и Loto), все перехваты основной фазы (для Goku. Для Magnun Gato не является сложным. для Magnun все версии из Zinc основная рука кроме дефолтной являются сложными),Maestro, en Loto (кроме дефолтного Magnun и версий Magnun/Pogo из Kit и подобных), Bibik, Clave, en Lyso, Kitsune, Anti, все прокруты основная фаза
 
 Серия Pogo Cristo en Alas, все версии из W, Slash и их видов
 

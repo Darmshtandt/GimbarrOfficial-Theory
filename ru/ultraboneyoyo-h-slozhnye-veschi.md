@@ -13,11 +13,11 @@ source: "https://vk.ru/@gimbarrofficial-ultraboneyoyo-h-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta (кроме Chalito во Flor) (неосновная рука) + Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Seudo Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Cripta, Seudo (RC) (основная рука), Unic, Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры)
 
-en XX, CC, en XXX, CCC, Dedo (основная рука), Asfixia, Big May и его версии, New, дефолтные и лотосные узлы на основной, Anti, все перехваты (кроме перехвата в Normal из Contra Ultra, Beta, Aquadorr), Geo, Maestro, все прокруты основная фаза, en Loto/Bibik/Clave (кроме версий в верхнем хвате, но для Dorr и его версий сложное), en Lyso, Kitsune
+en XX, CC, en XXX, CCC, Dedo (основная рука), Asfixia, Big May и его версии, New, дефолтные и Loto узлы на основной, Anti, все перехваты (кроме перехвата в Normal из Contra Ultra, Beta, Aquadorr), Geo, Maestro, все прокруты основная фаза, en Loto/Bibik/Clave (кроме версий в верхнем хвате, но для Dorr и его версий сложное), en Lyso, Kitsune
 
 Все версии из Escuadra и ее версий или через (в том числе Aero), Pogo/Magnun, Yoyo Impulso, Yoyo Candado, все версии в упавшие флаги (кроме en Seudo Codo, en Giradedos в Nivelada)
 
-Sincope, Lux, Shadow, Vuelo, Incoob, полейные доп. фазы не в Gan, все Pies
+Sincope, Lux, Shadow, Vuelo, Incoob, Polea доп. фазы не в Gan, все Pies
 
 ### ГРУППА Ultrabone/Yoyo H легкие вещи: {#gruppa-ultrabone-yoyo-h-legkie-veschi}
 

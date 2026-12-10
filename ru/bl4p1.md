@@ -7,7 +7,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 
 # Soles/Stucker {#soles-stucker}
 
-**Soles/Stucker** (Sol/стакерные) - группа элементов, где основным движением является большой оборот с поворотами и без, а также большой оборот в висе сзади.
+**Soles/Stucker** (Sol/Stucker) - группа элементов, где основным движением является большой оборот с поворотами и без, а также большой оборот в висе сзади.
 
 Стандартные названия в группе: Soles, Stucker. Подгруппы:
 
@@ -121,7 +121,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 > СХЕМА Side в Stucker:\
 > 1\) Если Stucker сделан из бокового оборота (поворот 270, из полунижних), то пишется de Side\
 > 2\) Если Stucker сделан в боковой оборот (поворот 270, как в обычных Stucker дефолт хваты), то пишется en Side\
-> 3\) Если Stucker делается из бокового оборота в боковой (анти из полунижнего в полуобратный, Inverso анти из полуобратного в полунижний, поворот 180), то пишется Side\
+> 3\) Если Stucker делается из бокового оборота в боковой (Anti из полунижнего в полуобратный, Inverso Anti из полуобратного в полунижний, поворот 180), то пишется Side\
 > 3\. СХЕМА по двойным Stucker:\
 > 0\) Только тут если сделать большой оборот внутри которого укладываются два Stucker не важно в какой момент оборота они сделаны, то элемент считается выполненным\
 > 1\) Если делаем Stucker сразу после которого следует ещё один Stucker (или как в пункте 0), то называем этот элемент через a и названия Stucker, который в нем сделаны. Например: Stucker Inverso a Stucker\
@@ -142,7 +142,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 
 > *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Suicida.*
 
-> *работающие моды: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, все узлы включая лотосные и Yoga (статусные только для седа), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки, BaB прокруты первой фазы, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540 и тд, V, Wide.*
+> *работающие моды: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки, BaB прокруты первой фазы, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540 и тд, V, Wide.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

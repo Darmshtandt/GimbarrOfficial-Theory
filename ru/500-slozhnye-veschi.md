@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-500-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Seudo Muñeca (для двуножных), Unic (только для двуножных), Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры) (Acid/Contra Acid/Puño/Contra Puño только для ножных и Anclado 500)
 
-en X (для двуножных), C, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Maestro, Ben C, Dedo (на основной), en Lyso, Raptor, New, Necroid, Tau, Anti Supremo, Espiral, Calmar и его версии, лотосные узлы, все двуножные дефолтные узлы кроме Doble Candado, Yoga и ее версии, Asfixia
+en X (для двуножных), C, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Maestro, Ben C, Dedo (на основной), en Lyso, Raptor, New, Necroid, Tau, Anti Supremo, Espiral, Calmar и его версии, Loto узлы, все двуножные дефолтные узлы кроме Doble Candado, Yoga и ее версии, Asfixia
 
 Серии Estey 500, Estey 500 en Candado, Anclado 500 en Candado
 

@@ -27,4 +27,4 @@ en X, Cerca, Big May, Big Ben, Cerca Big Ben, en Ben X, Ben C, M-X, M-C, Diesel 
 
 Все серии кроме всех Freedom, Seldom с отмахов и с перехватом/прыжком при попадании в промежуточное положение (сюда же Baler), серии Veyron, подгруппы Yoyo Gan. Для подгруппы Enigma только серия Enigma
 
-Kamala, Ogran, 11, Hoja, Arco, все полейные и иные доп. фазы (номер 3) (кроме Reverso, Descender, Deitor, Ascender, Tenin, Incoob, Polea del L, Polea из Zuela, аналогичных по высоте положений и выше, Gump, Altero, Q Caida и тп, Faradey, Inel, Madj, Ruido. Только Y Aitor и Y B-Aitor)
+Kamala, Ogran, 11, Hoja, Arco, все Polea и иные доп. фазы (номер 3) (кроме Reverso, Descender, Deitor, Ascender, Tenin, Incoob, Polea del L, Polea из Zuela, аналогичных по высоте положений и выше, Gump, Altero, Q Caida и тп, Faradey, Inel, Madj, Ruido. Только Y Aitor и Y B-Aitor)

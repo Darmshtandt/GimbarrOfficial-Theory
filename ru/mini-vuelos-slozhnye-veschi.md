@@ -15,7 +15,7 @@ Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, C
 
 Dedo (двуручно), en XX, CC, en XXX, CCC, New, Re (одноручно), все двуножные узлы, Candado Espiral/Candado Espiral Supremo/Luthor Espiral Supremo/Mercer Espiral/Ivanich/Ivanich Luthor/Espiral Badle/Espiral Badle Supremo/Doble Espiral, Yoga и ее версии, Uni, Diesel, Big May, Big Ben, Cerca Big Ben, Azamat, Aida, Asfixia, Ahorcado, Pod, Y (для Nivelada и Escuadra), X-Y, Arc, en Loto, Bibik, Clave, en Lyso, Kitsune, Silencia, Cicada, Vertical, 360 и более (для подгруппы 360 - 720 и более), Talon/Peligroso (кроме дефолтной Vuelo del Caida)
 
-Sincope, полейные доп. фазы в Gan/Uni вис с узлом/Escuadra Y/Arc
+Sincope, Polea доп. фазы в Gan/Uni вис с узлом/Escuadra Y/Arc
 
 ### ГРУППА Mini-Vuelos легкие вещи: {#gruppa-mini-vuelos-legkie-veschi}
 

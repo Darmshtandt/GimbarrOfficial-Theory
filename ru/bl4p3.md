@@ -38,10 +38,10 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
 > -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
-> -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
+> -Flor Vuelpies - вариант с седа/из виса сзади через движение Trebuchet-\
 > Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
-> -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
+> -Estey Flintpies - Из упора безручный залет в подколенья (как на Ole)\
 > -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
 > -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
@@ -66,13 +66,13 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > Acros\
 > Vuelos\
 > мини Vuelos\
-> Demonios - рохос\
+> Demonios - Rojos\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
 > 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
 > *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
 
@@ -127,7 +127,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > *1.* 180 а Mortal = полвинта до сальтовой части\
 > Mortal 180 = полвинта с сальтовой частью\
 > Mortal а 180 = полвинта после сальтовой части\
-> 2\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
+> 2\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.\
 > 5\. СХЕМА по Vuelpie:\
@@ -142,10 +142,10 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
 > -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
-> -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
+> -Flor Vuelpies - вариант с седа/из виса сзади через движение Trebuchet-\
 > Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
-> -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
+> -Estey Flintpies - Из упора безручный залет в подколенья (как на Ole)\
 > -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
 > -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
@@ -170,13 +170,13 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > Acros\
 > Vuelos\
 > мини Vuelos\
-> Demonios - рохос\
+> Demonios - Rojos\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
 > 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
 > *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
 > *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
 
@@ -227,7 +227,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 \- серия Vuelpies ([vk.cc/d0hFuW](https://vkvideo.ru/video-16030035_456246197)). Подсерии в виде версий на махе назад, на махе вперед и из упоров.
 
 > *работающие правила/схемы:*\
-> *1.* Mortal en Flor (бывш. Jaeger Inverso Flor, который бывший ех-Flor). Потому что Jaeger наоборот это бэк ту бэк, и не сходится глобально.\
+> *1.* Mortal en Flor (бывш. Jaeger Inverso Flor, который бывший Ex-Flor). Потому что Jaeger наоборот это бэк ту бэк, и не сходится глобально.\
 > По хватам для виса сзади:\
 > a) если держимся сверху = дефолт\
 > b) если держимся снизу = en Normals\
@@ -244,10 +244,10 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > -Vuelpies - на махе назад залет из виса в колени сальтовым движением через себя (через Catapulta)\
 > -Flintpies - на махе назад залет из виса в колени движением перед собой (залет двумя в воркауте)\
 > -Flor Flintpies - вариант через рывок из виса сзади в Flintpies (как на Hornet а Mortal из виса сзади)\
-> -Flor Vuelpies - вариант с седа/из виса сзади через движение требушета-\
+> -Flor Vuelpies - вариант с седа/из виса сзади через движение Trebuchet-\
 > Komanecci Vuelpies - Версия из Estey, передним сальто в колени\
 > -Flintpies 180 Adelante - движение перед собой разворотом на 180 на махе вперед в подколенья\
-> -Estey Flintpies - Из упора безручный залет в подколенья (как на олли)\
+> -Estey Flintpies - Из упора безручный залет в подколенья (как на Ole)\
 > -Balón pies - из Sentadoestey крутилка на жопе в спад в подколенья \[Balón 540 pies\] \[Balón 180 pies\]\
 > -Vuelpies del L - С замка перелет на 180 над палкой в подколенья\
 > -Xiao Rujitsu Vuelpies - фронт а Catapulta в подколенья\
@@ -272,7 +272,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > Acros\
 > Vuelos\
 > мини Vuelos\
-> Demonios - рохос\
+> Demonios - Rojos\
 > Yoyo Medio\
 > Rompe Brazo/Rio\
 > 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
@@ -280,7 +280,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > 3\. 180 а Mortal = полвинта до сальтовой части Mortal\
 > 180 = полвинта с сальтовой частью\
 > Mortal а 180 = полвинта после сальтовой части\
-> 4\. Бэк а/фронт а в акросах теперь работают через Hornet а/Claro а\
+> 4\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а\
 > 5\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
 > 6\. СХЕМА по Salida de:\
 > 1\) По дефолту все Salida де делаются с отходом назад.\
@@ -289,7 +289,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > 7\. Если делаем сальто (или его часть) в какой-то упор, то пишем имя сальто + имя упора в который сделали. Исключения: серии Mortal Kit и Mortal Tarzan, где такие вещи называются через имена прыжков и перехватов (но если появляется сальтовый мод, то работает вышеописанная схема).\
 > 8\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, полейные доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
 > *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
 

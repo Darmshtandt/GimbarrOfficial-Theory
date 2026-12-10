@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-krakenillusion-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito (кроме Chalito перед прокрутом в подгруппе Kraken), Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Cripta, Unic, Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры)
 
-Dedo, Yoga и ее версии, New, Berserk, Penta (только для Kraken), Tau, Aida, все двуножные дефолтные и лотосные узлы, Calmar и его версии, Candado Anti Supremo, Candado Espiral/Candado Espiral Supremo/Luthor Espiral Supremo/Mercer Espiral/Ivanich/Ivanich Luthor/Espiral Badle/Espiral Badle Supremo/Doble Espiral
+Dedo, Yoga и ее версии, New, Berserk, Penta (только для Kraken), Tau, Aida, все двуножные дефолтные и Loto узлы, Calmar и его версии, Candado Anti Supremo, Candado Espiral/Candado Espiral Supremo/Luthor Espiral Supremo/Mercer Espiral/Ivanich/Ivanich Luthor/Espiral Badle/Espiral Badle Supremo/Doble Espiral
 
 Серии Doble Kraken, Calmar, Ultra Kraken, Illusion Doble, Illusion a Calmar, Ultra Illusion
 

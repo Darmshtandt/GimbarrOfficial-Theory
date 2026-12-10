@@ -19,6 +19,6 @@ source: "https://vk.ru/@gimbarrofficial-formuly-slozhnogo-iz-neslozhnoe-neslozhn
 
 3\) 1 пункт из разнообразия (учитываются по одной руке/ноге. если элемент двуручный без основной руки, то пункты о супинации/пронации рук и сгибанию/разгибанию по хватам должны быть сразу на двух руках для зачета. если элемент одноручный (основное движение одноручно в обоих фазах), то пункт разнообразия перехват осн. фазы + перехват 1ой фазы учитывается) + 2 мода движения
 
-4\) 3 мода положения (только для одноручных Yoyo, Giros (кроме Acros), одноручных полейных и иных доп. фаз в Escuadra/Gan/Uni Rofl с узлом/Uni Tensor, одноручных нивеладных доп. фаз, Crin/Scin/Ganin/Enin (Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez и Tenin (Yoyo Tensor Inverso) Freez)
+4\) 3 мода положения (только для одноручных Yoyo, Giros (кроме Acros), одноручных Polea и иных доп. фаз в Escuadra/Gan/Uni Rofl с узлом/Uni Tensor, одноручных Nivelada доп. фаз, Crin/Scin/Ganin/Enin (Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez и Tenin (Yoyo Tensor Inverso) Freez)
 
 5\) 3 мода движения (только для Acros, Yoyos, Lento Figuras, всех доп. фаз (кроме маховых/висовых доп.фаз))

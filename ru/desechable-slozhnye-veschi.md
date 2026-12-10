@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-desechable-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca (на двух руках), Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Aqua, Cripta (только на основной), Seudo Muñeca/Muñeca/Seudo/Normal (основная в дефолтном Desechable), Cubital (неосновная), Unic, Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры)
 
-en X (для Desechable), C, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Dedo (флаговая (именно флаг, а не упавший флаг) или на обеих), en Lyso, New, Berserk, Para, Tau, Yoga и ее версии, дефолтные и лотосные узлы также Calmar и его версии (для Desechable), лотосные и двуножные дефолтные узлы (кроме Doble Candado (для Hassium)), двуножные статусные узлы, Karcilla, Parcilla, Kiolita, Piolita, Necroid, Maestro
+en X (для Desechable), C, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Dedo (флаговая (именно флаг, а не упавший флаг) или на обеих), en Lyso, New, Berserk, Para, Tau, Yoga и ее версии, дефолтные и Loto узлы также Calmar и его версии (для Desechable), Loto и двуножные дефолтные узлы (кроме Doble Candado (для Hassium)), двуножные статусные узлы, Karcilla, Parcilla, Kiolita, Piolita, Necroid, Maestro
 
 Серия Estey Desechable
 

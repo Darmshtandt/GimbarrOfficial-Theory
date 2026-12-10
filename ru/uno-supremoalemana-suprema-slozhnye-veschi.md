@@ -27,4 +27,4 @@ Dedo (для неосновной руки) (Normal/Seudo (для висов)), 
 
 Все серии кроме всех Tyanka Rapid, Plumelet Anclado, Ex-Alemana Suprema Ancladas, Plumelet Estey, Ex-Alemana Suprema
 
-Gran, Ogran, Maniaco, Impulso, все полейные и иные доп. фазы (номер 3) (кроме Deitor, Ascender, Reverso)
+Gran, Ogran, Maniaco, Impulso, все Polea и иные доп. фазы (номер 3) (кроме Deitor, Ascender, Reverso)

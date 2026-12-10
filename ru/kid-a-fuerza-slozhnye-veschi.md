@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-kid-a-fuerza-slozhnye-veschi"
 
 Unic, Acid Anclado, Unic Acid, Contra, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры) (кроме Rompe Contra), Muñeca (только для ангелоподобных, две руки), Cubital Muñeca
 
-en X, C, en XX, CC, en XXX, CCC, Diesel, Dedo (на двух руках), Wide, V, дефолтный и лостоные узлы, en Lyso, Yoga и ее версии, New, Raptor, Penta, Recto
+en X, C, en XX, CC, en XXX, CCC, Diesel, Dedo (на двух руках), Wide, V, дефолтный и Loto узлы, en Lyso, Yoga и ее версии, New, Raptor, Penta, Recto
 
 Подгруппа Doble Raptor
 

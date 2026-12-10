@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-kraxila-slozhnye-veschi"
 
 Apocalipsis, Contrado (кроме Omega), Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Aqua, Cripta, (неосновная рука), Unic, Unic Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Contra Puño, Unic Puño, Rompe, (основная рука)
 
-en Х, С (кроме Mercurio версий), en XX, CC, еn XXX, CCC, еn Ben Х, Ben С, М-Ben Х, М-Ben С, M-X, M-C, Dedo (основная рука), Anti Candado Supremo (кроме Mercurio), Candado Supremo (кроме М), Espiral, Yoga, Recto (для Mercurio версий), New (основная рука), Diesel, Para, Aida
+en X, С (кроме Mercurio версий), en XX, CC, еn XXX, CCC, еn Ben Х, Ben С, М-Ben Х, М-Ben С, M-X, M-C, Dedo (основная рука), Anti Candado Supremo (кроме Mercurio), Candado Supremo (кроме М), Espiral, Yoga, Recto (для Mercurio версий), New (основная рука), Diesel, Para, Aida
 
 Все Ilyich
 

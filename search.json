@@ -49,7 +49,7 @@
 				"id": "nizkie-upavshie-anclado-flagi"
 			},
 			{
-				"text": "Эскуадровые и подобные:",
+				"text": "Escuadra и подобные:",
 				"id": "eskuadrovye-i-podobnye"
 			},
 			{
@@ -61,7 +61,7 @@
 				"id": "medio-i-podobnye"
 			},
 			{
-				"text": "Нивеладные и подобные:",
+				"text": "Nivelada и подобные:",
 				"id": "niveladnye-i-podobnye"
 			},
 			{
@@ -94,11 +94,11 @@
 				"id": "2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis"
 			},
 			{
-				"text": "3. Полейные и иные:",
+				"text": "3. Polea и иные:",
 				"id": "3-poleynye-i-inye"
 			},
 			{
-				"text": "4. Нивеладные доп.фазы (при выполнении Vetka/Globo):",
+				"text": "4. Nivelada доп.фазы (при выполнении Vetka/Globo):",
 				"id": "4-niveladnye-dop-fazy-pri-vypolnenii-vetka-globo"
 			},
 			{
@@ -194,11 +194,11 @@
 				"id": "2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis"
 			},
 			{
-				"text": "3. Полейные и иные:",
+				"text": "3. Polea и иные:",
 				"id": "3-poleynye-i-inye"
 			},
 			{
-				"text": "4. Нивеладные доп.фазы (при выполнении Vetka/Globo):",
+				"text": "4. Nivelada доп.фазы (при выполнении Vetka/Globo):",
 				"id": "4-niveladnye-dop-fazy-pri-vypolnenii-vetka-globo"
 			},
 			{
@@ -1228,7 +1228,7 @@
 				"id": "podgruppa-rollos-zhivotnye-krutilki"
 			},
 			{
-				"text": "Подгруппа T Soles (тенсорные крутилки)",
+				"text": "Подгруппа T Soles (Tensor крутилки)",
 				"id": "podgruppa-t-soles-tensornye-krutilki"
 			},
 			{
@@ -1240,11 +1240,11 @@
 				"id": "podgruppa-angeles-flagovye-krutilki"
 			},
 			{
-				"text": "Подгруппа Rushes (эскуадровые крутилки)",
+				"text": "Подгруппа Rushes (Escuadra крутилки)",
 				"id": "podgruppa-rushes-eskuadrovye-krutilki"
 			},
 			{
-				"text": "Подгруппа Nivelsol (нивеладные крутилки)",
+				"text": "Подгруппа Nivelsol (Nivelada крутилки)",
 				"id": "podgruppa-nivelsol-niveladnye-krutilki"
 			},
 			{

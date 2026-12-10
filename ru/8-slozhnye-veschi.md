@@ -19,6 +19,6 @@ en X, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Maestro, Ben C, Dedo (
 
 Normal, Seudo, Cubital, Muñeca, Seudo Muñeca, Cripta, Anclado, Contra, Unic, Contra Acid, Puño, Contra Puño
 
-Dedo (одна рука, кроме анкладной руки) (все вышеперечисленные хваты), Cerca (все вышеперечисленные хваты кроме Seudo Muñeca и Cripta, только Anclado), Aida (все вышеперечисленные хваты, только Anclado и Contra), Pronto (Seudo/Normal), Recto (M/Contra M) (на старте 11)
+Dedo (одна рука, кроме руки в Anclado) (все вышеперечисленные хваты), Cerca (все вышеперечисленные хваты кроме Seudo Muñeca и Cripta, только Anclado), Aida (все вышеперечисленные хваты, только Anclado и Contra), Pronto (Seudo/Normal), Recto (M/Contra M) (на старте 11)
 
 Nivelada Original

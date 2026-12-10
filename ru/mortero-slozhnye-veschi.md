@@ -13,7 +13,7 @@ source: "https://vk.ru/@gimbarrofficial-mortero-slozhnye-veschi"
 
 Apocalipsis, Contrado, Chalito, Overchalito, Cubital Muñeca, Chalito Muñeca, Contrado Acid, Cubital Acid, Normal Acid, Seudo Acid, Chalito Acid, Ruben, Supercripta, Unic, Acid Anclado, Unic Acid, Contra Acid, Molech, Contra Rosa, Contra Rosa Acid, Milk-Qart, Mikasa, Puño, Contra Puño, Unic Puño, Rompe, (в том числе и иные Rompe/Puño/Acid упоры)
 
-en X, Cerca, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Maestro, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo (основная или обе), Yoga и ее версии, все лотосные узлы, все двуножные узлы, Calmar и его версии, Aida, New, Penta, Necroid, Tau
+en X, Cerca, en XX, CC, Big May, Big Ben, Cerca Big Ben, Diesel, Maestro, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo (основная или обе), Yoga и ее версии, все Loto узлы, все двуножные узлы, Calmar и его версии, Aida, New, Penta, Necroid, Tau
 
 Серия Ultra Illusion a Mortero
 
