@@ -7,7 +7,7 @@ source: "https://vk.ru/@gimbarrofficial-bl5"
 
 # Description and List of Add-Phases {#blok-pyaty-opisanie-i-perechislenie-dopolnitelnykh-faz}
 
-An additional phase (hereinafter add-phase) is a movement that precedes the main phase and in most cases is not a separate element (there are exceptions). With an add-phase, a single-phase element can become a two-phase one. In two-phase elements, all add-phases come first.
+Additional phase/add-phase - a movement that precedes the main phase and in most cases is not a separate element (there are exceptions). With an add-phase, a single-phase element can become a two-phase one. In two-phase elements, all add-phases come first.
 
 > **General rules for add-phases:**\
 > I. Fast elements take only fast add-phases, slow elements take only slow add-phases. (Exception - Estaticos)\

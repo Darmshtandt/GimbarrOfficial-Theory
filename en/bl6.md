@@ -7,7 +7,8 @@ source: "https://vk.ru/@gimbarrofficial-bl6"
 
 # Description and List of Modifiers {#blok-shestoy-opisanie-i-perechislenie-modifikatorov}
 
-A modifier (hereinafter mod) is an additional condition applied to a position or a movement in an element. Given where mods are applied, they are divided as follows:
+Modifier/Mod - an additional condition applied to a position or a movement in an element.\
+Given where mods are applied, they are divided as follows:
 
 1\) Position mods:
 
@@ -886,7 +887,8 @@ Kitsune Cerca - change of Lyso to the same Loto. Must include a full untie, not 
 **Two-phase:**\
 1\. en Loto/Loto-Cerca= both phases in the specified leg states.\
 2\. leg mod BEFORE the name of the element=mod in the 1st phase.\
-3\. leg mod AFTER the name of the element=mod in the 2nd phase.-----------—\
+3\. leg mod AFTER the name of the element=mod in the 2nd phase.\
+\------------—\
 en Loto-Cerca - the opposite leg in Loto on top in Nivelada (for elements with Nivelada)\
 Bibik-Cerca - folding into Loto-Cerca, and:\
 (for Yoyo always, in other cases when there are two Loto mods).\
