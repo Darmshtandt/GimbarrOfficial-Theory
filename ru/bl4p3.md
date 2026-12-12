@@ -9,7 +9,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 
 **Vuelos** (перелеты и подлеты) - группа элементов, где основным движением является с/без большого оборота перелет через гриф без или с сальто в зацеп, а также сальтовый подлет.
 
-Стандартные имена: Vuelo del L (в процессе), Vuelo del имя соскока, Vuelo del имя соскока Arriba.
+Стандартные имена: Vuelo del L , Vuelo del имя соскока, Vuelo del имя соскока Arriba.
 
 Подгруппы:
 
@@ -21,7 +21,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 
 ● подгруппа «перелеты через гриф».\
 \- серия перелеты через гриф на махе вперед. Подсерии в виде версий в висе, из виса сзади, в вис сзади, из виса сзади в вис сзади и в упоры. Уникальные названия: имена СГ.\
-\- серия перелеты через гриф на махе назад. Подсерии в виде версий в висе, из виса сзади, в вис сзади, из виса сзади в вис сзади и в упоры. Уникальные названия: Epsilon (уникальное для Sapo Vuelo del L) (в процессе), имена СГ.\
+\- серия перелеты через гриф на махе назад. Подсерии в виде версий в висе, из виса сзади, в вис сзади, из виса сзади в вис сзади и в упоры. Уникальные названия: Epsilon (уникальное для Sapo Vuelo del L) , имена СГ.\
 \- серия перелеты через гриф из упоров. Подсерии в виде версий фронтальных, из заспинных упоров, в вис сзади и из заспинных упоров в вис сзади. Уникальные названия: имена СГ.\
 \- серия Flintpies через гриф. Подсерии в виде версий на махе вперед, на махе назад и из упоров.
 
@@ -72,9 +72,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
 > *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
+> *работающие доп. фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -129,7 +129,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > Mortal а 180 = полвинта после сальтовой части\
 > 2\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
-> 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.\
+> 4\. Сальто с модом 180/360/540/720/900/1080 по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.\
 > 5\. СХЕМА по Vuelpie:\
 > 1\) Pies + градусы (180,360,540 и т.д.) - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом\
 > 2)Vuelpies - Pies с изменённым начальным положением и движением через себя/заспинного зацепа\
@@ -176,9 +176,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > 2\) Pie и Vuelpie могут быт*ь самостояльными элементами*\
 > *3) Только в Vuelpie/Flintpie/Pie конечным положен*ием может быть Zuela
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
+> *работающие доп. фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin, Deitor.*
 
-> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
+> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -287,11 +287,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 > 2\) К Salida дописывается имя дефолтного висового сальто = Salida де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
 > 3\) Если делаем с отходом вперёд, то пишем Adelante. Например: Salida de Catapulta Adelante (переднее сальто вперёд с ног с грифа)\
 > 7\. Если делаем сальто (или его часть) в какой-то упор, то пишем имя сальто + имя упора в который сделали. Исключения: серии Mortal Kit и Mortal Tarzan, где такие вещи называются через имена прыжков и перехватов (но если появляется сальтовый мод, то работает вышеописанная схема).\
-> 8\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
+> 8\. Сальто с модом 180/360/540/720/900/1080 по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп. фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, Geo, все перехваты, прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB прыжки, BaB прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

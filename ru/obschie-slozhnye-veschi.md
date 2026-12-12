@@ -197,7 +197,7 @@ Ascender (одноручно, оба варианта)
 **11 медленный вариант:**
 
 Общие сложные вещи:\
-Сложные хваты (Chalito только обе руки без разворотов), сложные флаги, en XXX/CCC, Yoga, en Lyso, Dedo + Uni, ре (одноручно), Maestro 9только Acid)\
+Сложные хваты (Chalito только обе руки без разворотов), сложные флаги, en XXX/CCC, Yoga, en Lyso, Dedo + Uni, ре (одноручно), Maestro (только Acid)\
 Выполнение в Uni Tensor
 
 **Bandera Polea а Fuerza медленный вариант:**

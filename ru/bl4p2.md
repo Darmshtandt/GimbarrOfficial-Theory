@@ -62,9 +62,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Semimortal
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -101,8 +101,8 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 ### Подгруппа Muerto Semimortal {#podgruppa-muerto-semimortal}
 
 ● подгруппа Muerto Semimortal - поставить-снять в висе сзади:\
-\- серия Muerto Semimortal. Подсерии в виде Semimortal en Muerto (в процессе), Semimortal de Muerto (в процессе) и Muerto Semimortal (в процессе).\
-\- серия Muerto Semimortal Adelante. Подсерии в виде Semimortal Adelante en Muerto (в процессе), Semimortal Adelante de Muerto (в процессе) и Muerto Semimortal Adelante (в процессе).
+\- серия Muerto Semimortal. Подсерии в виде Semimortal en Muerto , Semimortal de Muerto и Muerto Semimortal .\
+\- серия Muerto Semimortal Adelante. Подсерии в виде Semimortal Adelante en Muerto , Semimortal Adelante de Muerto и Muerto Semimortal Adelante .
 
 > работающие правила/схемы:\
 > 1\. Статусные относительно Zuela(то есть ноги в Zuela аналогичны статусам. Ин-Zuelas например = Zuelas, но одна нога супинирована на 180 и т.д. по схеме Satan статусов) работают\
@@ -142,9 +142,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 1\) Ono - уникальное имя из СГ для 180 Muerto Quinta (отмах с разворотом на 180 в упор в Quinta)\
 > 2\) Если делаем вместо Quinta Weiler, Stalder и тп вещи из группы Semimortal/Quinta к которым применяются отмахи, то дописываем к Оно имя основной фазы которую мы делаем. Например: Ono Semimortal en Muerto
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -221,9 +221,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 5\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 6\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -258,10 +258,10 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 ### Подгруппа Muerto Quinta {#podgruppa-muerto-quinta}
 
 ● подгруппа Muerto Quinta - оборот не касаясь в висе сзади:\
-\- серия Muerto Quinta. Уникальные названия: имена СГ. Подсерии в виде Quinta en Muerto (в процессе), Quinta de Muerto (в процессе) и Muerto Quinta (в процессе).\
-\- серия Muerto Weiler. Уникальные названия: имена СГ. Подсерии в виде Weiler en Muerto (в процессе), Weiler de Muerto (в процессе) и Muerto Weiler (в процессе).\
-\- серия Muerto Mednov. Уникальные названия: имена СГ. Подсерии в виде Mednov en Muerto (в процессе), Mednov de Muerto (в процессе) и Muerto Mednov (в процессе).\
-\- серия Muerto Kudrya. Уникальные названия: имена СГ. Подсерии в виде Kudrya en Muerto (в процессе), Kudrya de Muerto (в процессе) и Muerto Kudrya (в процессе).
+\- серия Muerto Quinta. Уникальные названия: имена СГ. Подсерии в виде Quinta en Muerto , Quinta de Muerto и Muerto Quinta .\
+\- серия Muerto Weiler. Уникальные названия: имена СГ. Подсерии в виде Weiler en Muerto , Weiler de Muerto и Muerto Weiler .\
+\- серия Muerto Mednov. Уникальные названия: имена СГ. Подсерии в виде Mednov en Muerto , Mednov de Muerto и Muerto Mednov .\
+\- серия Muerto Kudrya. Уникальные названия: имена СГ. Подсерии в виде Kudrya en Muerto , Kudrya de Muerto и Muerto Kudrya .
 
 > *работающие правила/схемы:*\
 > *1.* СХЕМА по поворотам в группе Semimortal/Quinta:\
@@ -299,9 +299,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 6\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 7\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> *работающие моды: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -375,9 +375,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 6\. ПРАВИЛО: если в Stucker или иных поворотных элементах в стойку или через нее поворот выполняется ниже угла 90 градусов от вертикали турника (с любой стороны), то элемент не является выполненым (перенесено из СГ)\
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -414,8 +414,8 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 ### Подгруппа Muerto Endo/Stalder {#podgruppa-muerto-endo-stalder}
 
 ● подгруппа Muerto Endo/Stalder - «поставить снять не касаясь» в висе сзади:\
-\- серия Muerto Endo. Уникальные названия: имена СГ. Подсерии в виде Endo en Muerto (в процессе), Endo de Muerto (в процессе) и Muerto Endo (в процессе).\
-\- серия Muerto Stalder. Уникальные названия: имена СГ. Подсерии в виде Stalder en Muerto (в процессе), Stalder de Muerto (в процессе) и Muerto Stalder (в процессе).
+\- серия Muerto Endo. Уникальные названия: имена СГ. Подсерии в виде Endo en Muerto , Endo de Muerto и Muerto Endo .\
+\- серия Muerto Stalder. Уникальные названия: имена СГ. Подсерии в виде Stalder en Muerto , Stalder de Muerto и Muerto Stalder .
 
 > работающие правила/схемы:\
 > 1\. В Tjeretas только одноножные дефолтные узлы для ноги в угле, Supremo не работает.\
@@ -454,9 +454,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -495,11 +495,11 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 ● подгруппа Adler - продев с выходом в стойку:\
 \- серия Adler ([vk.cc/cT2Bps](https://vkvideo.ru/video-16030035_456245745)). Уникальные названия: имена СГ\
 \- серия Adler en Flor ([vk.cc/cT2Btd](https://vkvideo.ru/video-16030035_456245756)). Уникальные названия: имена СГ\
-\- серия Krasnyanskaya (в процессе). Уникальные названия: имена СГ\
-\- серия Belikov (в процессе). Уникальные названия: имена СГ\
+\- серия Krasnyanskaya . Уникальные названия: имена СГ\
+\- серия Belikov . Уникальные названия: имена СГ\
 \- серия Köste ([vk.cc/cT2BrT](https://vkvideo.ru/video-16030035_456245757)). Уникальные названия: имена СГ\
-\- серия Rofl Köste (в процессе). Уникальные названия: имена СГ\
-\- серия Köste Adelante (в процессе). Уникальные названия: имена СГ
+\- серия Rofl Köste . Уникальные названия: имена СГ\
+\- серия Köste Adelante . Уникальные названия: имена СГ
 
 > работающие правила/схемы:\
 > 1\. В Tjeretas только одноножные дефолтные узлы для ноги в угле, Supremo не работает.\
@@ -538,9 +538,9 @@ Cтандартные названия в группе: Semimortal, Quinta. По
 > 7\. ПРАВИЛО: если в Stucker который кончается одноручно делаем смену руки на другую руку, то пишем просто Otro без en Uni и т.п.\
 > 8\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 и тд, V, Wide, Adelante.*
+> работающие моды: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), X (поворот), Y (поворот), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки и прокруты, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

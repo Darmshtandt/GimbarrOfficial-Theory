@@ -7,7 +7,7 @@ source: "https://vk.ru/@gimbarrofficial-bl5"
 
 # Описание и перечисление дополнительных фаз {#blok-pyaty-opisanie-i-perechislenie-dopolnitelnykh-faz}
 
-Дополнительная фаза (далее доп.фаза) - движение, предшествующее основной фазе, не являющееся отдельным элементом в большинстве случаев (есть исключения). С помощью доп.фазы однофазный элемент может стать двуфазным. Все доп.фазы в двуфазных элементах являются первыми.
+Дополнительная фаза (далее доп.фаза)-движение, предшествующее основной фазе, не являющееся отдельным элементом в большинстве случаев (есть исключения). С помощью доп.фазы однофазный элемент может стать двуфазным. Все доп.фазы в двуфазных элементах являются первыми.
 
 > **Для доп.фаз есть общие правила:**\
 > I. Для быстрых элементов - только быстрые доп.фазы, для медленных элементов - только медленные доп.фазы. (Исключение - Estaticos)\
@@ -47,7 +47,7 @@ I Быстрые доп.фазы.
 **Shadow** - доп.фаза, обозначает на махе прыжок (Fly по дефолту) из виса в вис сзади/Kidoflor/заспинные Estaticos/Cobra или заспинный упор/заспинный низкий упавший флаг.\
 **Lux** - доп.фаза, обозначает на махе прыжок (Fly по дефолту) из виса сзади/Kidoflor/Cobra в вис или в Escuadra/Gan/Uni вис с узлом/Tensor/Estaticos/упор/низкий упавший флаг.\
 **Kamala** - доп.фаза/элемент, обозначает на махе вперед прыжок (Fly по дефолту) с разворотом на 180 из виса сзади/Kidoflor/Cobra в вис или в Escuadra/Gan/Uni вис с узлом/Tensor/Estaticos/упор/низкий упавший флаг. Уникальный фариант Lux.\
-**Pies + градусы (180,360,540 и т.д.)** - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом. Применяется в группах Acros, Vuelos, Mini-Vuelos, Demonios (только для 4), Yoyo Medio, Rio/Rompe Brazo (только для Rompe Brazo), Uno/Alemana (для Medio Ungan).\
+Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок из подколений в подколенья на махе назад (затылком вперёд) с поворотом. Применяется в группах Acros, Vuelos, Mini-Vuelos, Demonios (только для 4), Yoyo Medio, Rio/Rompe Brazo (только для Rompe Brazo), Uno/Alemana (для Medio Ungan).\
 **Vuelpies** - Pies с/без изменённым начальным положением (по дефолту вис) и движением через себя/заспинного зацепа. Применяется в группах Acros, Vuelos, Mini-Vuelos, Demonios (только для 4), Yoyo Medio, Rio/Rompe Brazo (только для Rompe Brazo), Uno/Alemana (для Medio Ungan).\
 **Flintpies** - Pies с/без изменённым начальным положением (по дефолту вис) и движением перед собой. Применяется в группах Acros, Vuelos, Mini-Vuelos, Demonios (только для 4), Yoyo Medio, Rio/Rompe Brazo (только для Rompe Brazo), Uno/Alemana (для Medio Ungan).
 
@@ -95,7 +95,7 @@ I Быстрые доп.фазы.
 > В случае старта из миксованного положения М дописываем положение. В случае выполнения вокруг другой руки дописываем Otro. В случае перехвата или поворота в другую сторону дописываем их. В безповоротных случаях пишем M-Ole и тд.
 
 **Tapia** - элемент/доп.фаза. Элемент: перемах из Estey в Sentadoestey. Допфаза: перемах из упоров (по дефолту Estey) в упоры/низкие упавшие флаги. Оба варианта между рук.\
-**11** (быстрый вариант) - доп.фаза, из Sentadoestey заспинный спад-полуоборот назад в упоры/низкие упавшие флаги/Escuadra/Gan/Uni вис с узлом/Kidoflor/Tensor/Tensor Estaticos.\
+**11** - В быстром варианте доп.фаза, из Sentadoestey заспинный спад-полуоборот назад в упоры/низкие упавшие флаги/Escuadra/Gan/Uni вис с узлом/Kidoflor/Tensor/Tensor Estaticos.\
 **Guerillera** - доп.фаза, из безручная Zuela сход на подколенья/сед.
 
 > Если делаем Guerillera с одного турника на другой, пишем имена BaB прыжков Pong, Cas, Ying
@@ -226,15 +226,15 @@ I Быстрые доп.фазы.
 
 > Имя стартового положения + Reverso = доп. фаза делается из этого положения
 
-**Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin** (**Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso)** - доп.фазы, из Nivelada переход в Escuadra/Gan/Uni вис с узлом/Kidoflor/Estaticos.\
-**Tenin (Yoyo Tensor Inverso)** - доп.фаза, из Nivelada переход в Tensor/Tensor Estaticos.\
-**Descender** (быстрый вариант) - доп.фаза, спад из упоров (по дефолту Anclado) в Tensor/Tensor Estaticos, напр. в Cubase, Zeus и др.\
-**Zeus** (быстрый вариант) - доп.фаза, из Sentadoestey спад вперед в Rambo. Уникальный вариант Descender. Есть одноименный элемент.\
-**Ascender** (быстрый вариант) - доп.фаза, подтягивание на одной/двух руках.
+**Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin/Crisally Inverso/Scotch Inverso/Yoyo Gan Inverso/Enigma Inverso/Trump Inverso/Aquario Inverso/Loco Inverso/Aspire Inverso/Prime Inverso/Trupper Inverso** - доп.фазы, из Nivelada переход в Escuadra/Gan/Uni вис с узлом/Kidoflor/Estaticos.\
+**Tenin - (сокращение Yoyo Tensor Inverso)** доп.фаза, из Nivelada переход в Tensor/Tensor Estaticos.\
+**Descender** - В быстром варианте доп.фаза, спад из упоров (по дефолту Anclado) в Tensor/Tensor Estaticos, напр. в Cubase, Zeus и др.\
+**Zeus** - (быстрый вариант) доп.фаза, из Sentadoestey спад вперед в Rambo. Уникальный вариант Descender. Есть одноименный элемент.\
+**Ascender** - В быстром варианте доп.фаза, подтягивание на одной/двух руках.
 
-**Arin (Arteria Inverso)** - доп.фаза, из Nivelada Silencia переход в Escuadra/Gan/Uni вис с узлом/Kidoflor/Estaticos.\
+**Arin - (сокращение Arteria Inverso)** доп.фаза, из Nivelada Silencia переход в Escuadra/Gan/Uni вис с узлом/Kidoflor/Estaticos.\
 **Deitor** - доп. фаза, «часть Demonio» в Kidoflor. Для версий из других положений пишем согласно сетке Aitor (вместо Aitor пишется Deitor). Например: B-Deitor, Cris-Deitor.\
-**Aitor** - доп.фаза, «часть Inframundo» без Nivelada с одноручным переходом в Escuadra/Gan/Uni вис узлом/Kidoflor/Tensor/Tensor Estaticos. Скруты/перехваты в Aitor не делаются, только Aitor из скрутовых/перехватных Yoyo (движение в начале, в Cobra). Сетка Aitor (и Deitor) (Уникальные имена пишутся через дефис до Aitor/Deitor полностью. Например: Gaviota-Aitor = из Gaviota):\
+**Aitor** - доп.фаза, «часть Inframundo» без Nivelada с одноручным переходом в Escuadra/Gan/Uni вис узлом/Kidoflor/Tensor/Tensor Estaticos. Скруты/перехваты в Aitor не делаются, только Aitor из скрутовых/перехватных Yoyo (движение в начале, в Cobra). Сетка Aitor (и Deitor) (Уникальные имена пишутся через дефис до Aitor/Deitor полностью. Например: Gaviota-Aitor= из Gaviota):\
 **Scr-Aitor** = из Scrable\
 **B-Aitor** = из Boomerang\
 **Cr-Aitor** = из Yoyo Cristo\
@@ -344,7 +344,7 @@ I Быстрые доп.фазы.
 
 ### I Медленные доп.фазы. {#i-medlennye-dop-fazy}
 
-1. **Ascender** (медленный вариант) - доп.фаза, подтягивание на одной/двух руках. Ascender одной рукой с постановкой флага второй рукой - Ascender Anclado (элемент из группы [Satan/Kit](bl4p5.md))
+1. **Ascender** - В медленном варианте доп.фаза, подтягивание на одной/двух руках. Ascender одной рукой с постановкой флага второй рукой - Ascender Anclado (элемент из группы [Satan/Kit](bl4p5.md))
 
 > *работающие правила/схемы:*\
 > *1. Группы элементов, где применяются вышеперечисленные доп.фазы:*\
@@ -360,8 +360,8 @@ I Быстрые доп.фазы.
 > 2\. Ascender (медленный вариант) работающие моды (без учета модов положений):\
 > X/Y, Otro, Maestro, Necroid/Penta/Tau/Zen
 
-2. **Descender** (медленный вариант) - доп.фаза, сход из упоров в Tensor/Tensor Estaticos.\
-   **18** (медленный вариант Zeus) - доп.фаза, из Sentadoestey (в дефолте) сход вперед в Rambo/Tensor с проворотом плеча/плеч. Уникальный вариант Descender.
+2. **Descender** - В медленном варианте доп.фаза, сход из упоров в Tensor/Tensor Estaticos.\
+   **18** - В медленном варианте (Zeus) доп.фаза, из Sentadoestey (в дефолте) сход вперед в Rambo/Tensor с проворотом плеча/плеч. Уникальный вариант Descender.
 
 > *работающие правила/схемы:*\
 > *1. Группы элементов, где применяются вышеперечисленные доп.фазы:*\
@@ -374,7 +374,7 @@ I Быстрые доп.фазы.
 > 2\. Descender (медленный вариант) и 18 работающие моды (без учета модов положений):\
 > X/Y, Otro, Maestro
 
-3. **11** (медленный вариант) - доп.фаза, из Sentadoestey заспинный спад-полуоборот назад в более низкое положение.
+3. **11** - В медленном варианте доп.фаза, из Sentadoestey заспинный спад-полуоборот назад в более низкое положение.
 
 > *работающие правила/схемы:*\
 > *1. Группы элементов, где применяются вышеперечисленные доп.фазы:*\
@@ -406,8 +406,8 @@ I Быстрые доп.фазы.
 > X/Y, Otro, Maestro
 
 4. **Bandera Polea a Fuerza** - доп.фаза, из Bandera медленное опускание в Escuadra/Gan/Uni вис с узлом/Tensor/Estaticos.\
-   **Crin/Scin/Ganin/Enin** (**Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez** - доп.фазы, из Nivelada переход в Escuadra/Gan/Uni вис с узлом/Estaticos.\
-   **Tenin (Yoyo Tensor Inverso) Freez** - доп.фаза, из Nivelada переход в Tensor/Tensor Estaticos.
+   **Crin Freez/Scin Freez/Ganin Freez/Enin** Freez/**Crisally Freez/Scotch Freez/Yoyo Gan Freez/Enigma Inverso Freez** - доп.фазы, из Nivelada переход в Escuadra/Gan/Uni вис с узлом/Estaticos.\
+   **Tenin Freez - (сокращение Yoyo Tensor Inverso Freez**) доп.фаза, из Nivelada переход в Tensor/Tensor Estaticos.
 
 > *работающие правила/схемы:*\
 > *1. Группы элементов, где применяются вышеперечисленные доп.фазы:*\

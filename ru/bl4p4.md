@@ -24,7 +24,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 \- серия Mortira ([vk.cc/cSXAK9](https://vkvideo.ru/video-16030035_456245639)). Уникальные названия: Digimortira (уникальное для Y Vivo Unis Mortira) ([vk.cc/cvdqOb)](https://vk.ru/video-16030035_456241165), имена СГ. Подсерии в виде однофазных и двуфазных.\
 \- серия Trebuchet ([vk.cc/cSXAR6](https://vkvideo.ru/video-16030035_456245640)). Уникальные названия: имена СГ. Подсерии в виде однофазных и двуфазных.\
 \- серия Kidomortal ([vk.cc/cT2CnQ](https://vkvideo.ru/video-16030035_456245761)). Подсерии в виде однофазных и двуфазных.\
-\- серия Kidocatapulta (в процессе). Подсерии в виде однофазных и двуфазных.
+\- серия Kidocatapulta . Подсерии в виде однофазных и двуфазных.
 
 > *работающие правила/схемы:*\
 > 1\. 180 а Mortal = полвинта до сальтовой части\
@@ -32,11 +32,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 > Mortal а 180 = полвинта после сальтовой части\
 > 2\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а\
 > 3\. Элемент группы Semimortal/Quinta + имя соскока = имя соскока из этого оборота, только часть элемента выступает доп. фазой (половина оборота). Например: Endocatapulta.\
-> 4\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (так как мод ее не убирает), иначе пишем Piked или другие моды сальто.
+> 4\. Сальто с модом 180/360/540/720/900/1080 по дефолту делаются в группировке (так как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, Polea доп. фазы (в Kidoflor).*
+> *работающие доп. фазы: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, Polea доп. фазы (в Kidoflor).*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
 
 > *структура сложности:*\
 > *Подгруппа Mortal:*\
@@ -96,8 +96,8 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 ### Подгруппа Salida de Mortal {#podgruppa-salida-de-mortal}
 
 ● подгруппа Salida de Mortal - сальто с грифа с ног в соскок:\
-\- серия Salida de Mortal ([vk.cc/cSXBr4](https://vkvideo.ru/video-16030035_456245645)). Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде сальто с отходом вперед и отходом назад.\
-\- серия Salida de Catapulta ([vk.cc/cr157R](https://vk.ru/video-16030035_456239738)). Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде сальто с отходом вперед и отходом назад.
+\- серия Salida de Mortal ([vk.cc/cSXBr4](https://vkvideo.ru/video-16030035_456245645)). Уникальные названия: имена СГ, имена Паркур . Подсерии в виде сальто с отходом вперед и отходом назад.\
+\- серия Salida de Catapulta ([vk.cc/cr157R](https://vk.ru/video-16030035_456239738)). Уникальные названия: имена СГ, имена Паркур . Подсерии в виде сальто с отходом вперед и отходом назад.
 
 > *работающие правила/схемы:*
 
@@ -108,11 +108,11 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 > 1\) По дефолту все Salida де делаются с отходом назад.\
 > 2\) К Salida дописывается имя дефолтного висового сальто = Salida де с сальто с стороной крутки как в указанном элементе (сальто вперёд/назад)\
 > 3\) Если делаем с отходом вперёд, то пишем Adelante. Например: Salida de Catapulta Adelante (переднее сальто вперёд с ног с грифа)\
-> 3\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
+> 3\. Сальто с модом 180/360/540/720/900/1080 по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Suicida.*
+> *работающие доп. фазы: Suicida.*
 
-> *работающие моды: 180/360/540 и тд., Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out и тп для Zuela, Yoga, en Loto, en Lyso, Bibik, Clave, Kitsune, Yoga, Zero, Tunnel.*
+> *работающие моды: 180/360/540/720/900/1080, Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out и тп для Zuela, Yoga, en Loto, en Lyso, Bibik, Clave, Kitsune, Yoga, Zero, Tunnel.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -143,19 +143,19 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 ### Подгруппа Caida {#podgruppa-caida}
 
 ● подгруппа Caida - соскок с подколений, с сальто/без, соскок из висов без сальто:\
-\- серия Caida. Уникальные названия: Kamikasi (уникальное для Candy Hoja) (в процессе), имена СГ. Подсерии в виде соскоков Caida ([vk.cc/cr15aT](https://vk.ru/video-16030035_456244420)), Hoja ([vk.cc/cvdxEn](https://vk.ru/video-16030035_456241960)), Caida a Mortal ([vk.cc/cvrI7D](https://vk.ru/video-16030035_456244634)) и Hoja a Mortal (в процессе).\
-\- серия Anti Caida. Уникальные названия: имена СГ. Подсерии в виде соскоков Anti Caida ([vk.cc/cr15d6](https://vk.ru/video-16030035_456243119)), Anti Hoja (в процессе), Anti Caida a Catapulta (в процессе) и Anti Hoja a Catapulta (в процессе).\
-\- серия Sapo Caida. Уникальные названия: имена СГ. Подсерии в виде Sapo Caida ([vk.cc/cvdFZJ](https://vk.ru/video-16030035_171713594)), Saposarco Hoja ([vk.cc/d1TkQ1](https://vkvideo.ru/video-16030035_456246246)), Sapo Caida a Mortal (в процессе) и Saposarco Hoja a Mortal (в процессе).\
+\- серия Caida. Уникальные названия: Kamikasi (уникальное для Candy Hoja) , имена СГ. Подсерии в виде соскоков Caida ([vk.cc/cr15aT](https://vk.ru/video-16030035_456244420)), Hoja ([vk.cc/cvdxEn](https://vk.ru/video-16030035_456241960)), Caida a Mortal ([vk.cc/cvrI7D](https://vk.ru/video-16030035_456244634)) и Hoja a Mortal .\
+\- серия Anti Caida. Уникальные названия: имена СГ. Подсерии в виде соскоков Anti Caida ([vk.cc/cr15d6](https://vk.ru/video-16030035_456243119)), Anti Hoja , Anti Caida a Catapulta и Anti Hoja a Catapulta .\
+\- серия Sapo Caida. Уникальные названия: имена СГ. Подсерии в виде Sapo Caida ([vk.cc/cvdFZJ](https://vk.ru/video-16030035_171713594)), Saposarco Hoja ([vk.cc/d1TkQ1](https://vkvideo.ru/video-16030035_456246246)), Sapo Caida a Mortal и Saposarco Hoja a Mortal .\
 \- серия Ninja Caida ([vk.cc/cvdGJX)](https://vk.ru/video-16030035_456242956).\
-\- серия Escuadra/Gan/Candado Caida (в процессе). Подсерии в виде однофазных и двуфазных.\
-\- серия Nivelada Caida (в процессе).
+\- серия Escuadra/Gan/Candado Caida . Подсерии в виде однофазных и двуфазных.\
+\- серия Nivelada Caida .
 
 > *работающие правила/схемы:*\
 > 1\. Бэк а/фронт а в Acros теперь работают через Hornet а/Claro а
 
-> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
+> *работающие доп. фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, Polea доп. фазы (в Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
+> *работающие моды: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -185,28 +185,28 @@ source: "https://vk.ru/@gimbarrofficial-bl4p4"
 ### Подгруппа Acro Estey {#podgruppa-acro-estey}
 
 ● подгруппа Acro Estey - соскоки из упоров с сальто/без:\
-\- серия Palmdrop. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Palmdrop ([vk.cc/cr15gg](https://vk.ru/video-16030035_456240953)) и Palmdrop Arriba (в процессе).\
-\- серия Anti Palmdrop. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Anti Palmdrop ([vk.cc/cr15jg](https://vk.ru/video-16030035_456242498)), Vuelta ([vk.cc/cvdsZ9](https://vk.ru/video-16030035_456243652)) и Vuelta a Catapulta (в процессе).\
-\- серия Strap. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Strap ([vk.cc/cSXATc](https://vkvideo.ru/video-16030035_456245641)) и Strap Arriba (в процессе).\
-\- серия Strap Catapulta. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Strap Catapulta (в процессе) и Strap Catapulta Arriba (в процессе).\
-\- серия Dash Mortal. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Dash Mortal (в процессе), Muerto Caida ([vk.cc/cvdtM7](https://vk.ru/video-16030035_456240187)) и Muerto Caida a Mortal (в процессе).\
-\- серия Dash Catapulta. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Dash Catapulta (в процессе) и Dash Catapulta Arriba (в процессе).\
-\- серия Dexter Caida ([vk.cc/cr15Mm](https://vk.ru/video-16030035_456244028)). Уникальные названия: имена СГ, имена Паркур (Unknown).\
-\- серия Dexter Anti Caida (в процессе). Уникальные названия: имена СГ, имена Паркур (Unknown).\
-\- серия Rollo Dexter Caida (в процессе). Уникальные названия: имена СГ, имена Паркур (Unknown).\
-\- серия Rollo Dexter Anti Caida ([vk.cc/cr15OT](https://vk.ru/video-16030035_456244774)). Уникальные названия: имена СГ, имена Паркур (Unknown).\
-\- серия Caida del Martillo ([vk.cc/cT2Cac](https://vkvideo.ru/video-16030035_456245752)). Уникальные названия: Caida Japones (уникальное для Sentado Caida del Martillo) ([vk.cc/cT2Cff](https://vkvideo.ru/video-16030035_456245759)), имена СГ, имена Паркур (Unknown).\
-\- серия Tapia Caida. Уникальные названия: имена СГ, имена Паркур (Unknown). Подсерии в виде Tapia Caida ([vk.cc/cvdHiE)](https://vk.ru/video-16030035_456241850), Ole Caida ([vk.cc/cvdHn1),](https://vk.ru/video-16030035_456241851) Tapia Caida a Mortal (в процессе) и Ole Caida a Mortal (в процессе).
+\- серия Palmdrop. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Palmdrop ([vk.cc/cr15gg](https://vk.ru/video-16030035_456240953)) и Palmdrop Arriba .\
+\- серия Anti Palmdrop. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Anti Palmdrop ([vk.cc/cr15jg](https://vk.ru/video-16030035_456242498)), Vuelta ([vk.cc/cvdsZ9](https://vk.ru/video-16030035_456243652)) и Vuelta a Catapulta .\
+\- серия Strap. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Strap ([vk.cc/cSXATc](https://vkvideo.ru/video-16030035_456245641)) и Strap Arriba .\
+\- серия Strap Catapulta. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Strap Catapulta и Strap Catapulta Arriba .\
+\- серия Dash Mortal. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Dash Mortal , Muerto Caida ([vk.cc/cvdtM7](https://vk.ru/video-16030035_456240187)) и Muerto Caida a Mortal .\
+\- серия Dash Catapulta. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Dash Catapulta и Dash Catapulta Arriba .\
+\- серия Dexter Caida ([vk.cc/cr15Mm](https://vk.ru/video-16030035_456244028)). Уникальные названия: имена СГ, имена Паркур .\
+\- серия Dexter Anti Caida . Уникальные названия: имена СГ, имена Паркур .\
+\- серия Rollo Dexter Caida . Уникальные названия: имена СГ, имена Паркур .\
+\- серия Rollo Dexter Anti Caida ([vk.cc/cr15OT](https://vk.ru/video-16030035_456244774)). Уникальные названия: имена СГ, имена Паркур .\
+\- серия Caida del Martillo ([vk.cc/cT2Cac](https://vkvideo.ru/video-16030035_456245752)). Уникальные названия: Caida Japones (уникальное для Sentado Caida del Martillo) ([vk.cc/cT2Cff](https://vkvideo.ru/video-16030035_456245759)), имена СГ, имена Паркур .\
+\- серия Tapia Caida. Уникальные названия: имена СГ, имена Паркур . Подсерии в виде Tapia Caida ([vk.cc/cvdHiE)](https://vk.ru/video-16030035_456241850), Ole Caida ([vk.cc/cvdHn1),](https://vk.ru/video-16030035_456241851) Tapia Caida a Mortal и Ole Caida a Mortal .
 
 > *работающие правила/схемы:*\
 > 1\. 180 а Palmdrop= полвинта до сальтовой части\
 > Palmdrop 180 = полвинта с сальтовой частью\
 > Palmdrop а 180 = полвинта после сальтовой части\
-> 2\. Сальто с модом 180/360/540 и тд по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
+> 2\. Сальто с модом 180/360/540/720/900/1080 по дефолту делаются в группировке (та как мод ее не убирает), иначе пишем Piked или другие моды сальто.
 
-> *работающие доп.фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Zuela, Asya, Vuelo, Flint, Arco.*
+> *работающие доп. фазы: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Zuela, Asya, Vuelo, Flint, Arco.*
 
-> *работающие моды: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540 и тд., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
+> *работающие моды: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB захваты, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, все узлы (включая en Loto, en Lyso и Yoga), Ambar, Rev, перехваты и прокруты доп. фазы, X (поворот), Y (поворот), Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB прыжки и прокруты доп. фазы, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\

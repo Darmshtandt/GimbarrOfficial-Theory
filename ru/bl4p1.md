@@ -25,9 +25,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 
 > *работающие правила/схемы: unknown*
 
-> *работающие доп.фазы: Suicida.*
+> *работающие доп. фазы: Suicida.*
 
-> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 и тд.*, Azamat, In-Out для Zuela в Suicida.*
+> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540/720/900/1080,* Azamat, In-Out для Zuela в Suicida.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -61,9 +61,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 
 > *работающие правила/схемы: unknown*
 
-> *работающие доп.фазы: Suicida.*
+> *работающие доп. фазы: Suicida.*
 
-> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 и тд.*, Azamat, In-Out для Zuela в Suicida.*
+> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540/720/900/1080,* Azamat, In-Out для Zuela в Suicida.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -94,9 +94,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 ### Подгруппа Stucker {#podgruppa-stucker}
 
 ● подгруппа Stucker - повороты из/в большом обороте, с прыжками и без:\
-\- серия Stucker. Уникальные названия: Tribi (уникальное для Uni Stucker) ([vk.cc/cT2Aj5](https://vkvideo.ru/video-16030035_456245741)), Tesla (уникальное для Stucker Inverso de Uni a Tribi) (в процессе), Sol a Sol (уникальное для Ogran Stucker Supra) ([vk.cc/cSXAHn](https://vkvideo.ru/video-16030035_456245638)), Teta (уникальное для Stucker Inverso 360) ([vk.cc/cTvYho](https://vkvideo.ru/video-16030035_456244997)) + имена СГ. Подсерии в виде Stucker ([vk.cc/cSXnLU](https://vkvideo.ru/video-16030035_456245538)), Stucker de Florsoles/Florlunas (в процессе) и Stucker en Florsoles/Florlunas (в процессе).\
-\- серия Stucker en Soles/Lunas Muertos. Уникальные названия: имена СГ. Подсерии в виде Stucker en Soles/Lunas Muertos (в процессе) и Stucker en Florsoles/Florlunas Muertos (в процессе).\
-\- серия Stucker de Soles/Lunas Muertos. Уникальные названия: Specter (уникальное для Anti Stucker 360 de Lunas Muertos) (в процессе) + имена СГ. Подсерии в виде Stucker de Soles/Lunas Muertos (в процессе) и Stucker de Florsoles/Florlunas Muertos (в процессе).
+\- серия Stucker. Уникальные названия: Tribi (уникальное для Uni Stucker) ([vk.cc/cT2Aj5](https://vkvideo.ru/video-16030035_456245741)), Tesla (уникальное для Stucker Inverso de Uni a Tribi) , Sol a Sol (уникальное для Ogran Stucker Supra) ([vk.cc/cSXAHn](https://vkvideo.ru/video-16030035_456245638)), Teta (уникальное для Stucker Inverso 360) ([vk.cc/cTvYho](https://vkvideo.ru/video-16030035_456244997)) + имена СГ. Подсерии в виде Stucker ([vk.cc/cSXnLU](https://vkvideo.ru/video-16030035_456245538)), Stucker de Florsoles/Florlunas и Stucker en Florsoles/Florlunas .\
+\- серия Stucker en Soles/Lunas Muertos. Уникальные названия: имена СГ. Подсерии в виде Stucker en Soles/Lunas Muertos и Stucker en Florsoles/Florlunas Muertos .\
+\- серия Stucker de Soles/Lunas Muertos. Уникальные названия: Specter (уникальное для Anti Stucker 360 de Lunas Muertos) + имена СГ. Подсерии в виде Stucker de Soles/Lunas Muertos и Stucker de Florsoles/Florlunas Muertos .
 
 > *работающие правила/схемы:*\
 > 1\. СХЕМА по Stucker:\
@@ -140,9 +140,9 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 > 7\. ПРАВИЛО: элемент из Estaticos поворот из стойки в стойку в отдельности (не в связке) становится Stucker если имеет большой оборот до или после поворота\
 > 8\. ПРАВИЛО: Отмаховый Stucker обязан иметь после себя большой оборот (до стойки после поворота)
 
-> *работающие доп.фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Suicida.*
+> *работающие доп. фазы: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Suicida.*
 
-> *работающие моды: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки, BaB прокруты первой фазы, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540 и тд, V, Wide.*
+> *работающие моды: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa захваты, BaB захваты, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, все узлы включая Loto и Yoga (статусные только для седа), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, все прокруты и перехваты, все BaB прыжки, BaB прокруты первой фазы, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540/720/900/1080, V, Wide.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -172,15 +172,15 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 ### Подгруппа Florsoles {#podgruppa-florsoles}
 
 ● подгруппа Florsoles - большие обороты в висе и висе сзади одновременно:\
-\- серия Florsoles (в процессе). Уникальные названия: Semibiblias (уникальное для Chalito Florsoles) (в процессе).\
-\- серия Florlunas (в процессе).
+\- серия Florsoles . Уникальные названия: Semibiblias (уникальное для Chalito Florsoles) .\
+\- серия Florlunas .
 
 > *работающие правила/схемы:*\
 > 1\. В подгруппе Florsoles основная рука та, что находится в обычном висе. Относительно этого ставятся хваты и моды. Например: Chalito Florsoles (Florsoles, где рука, находящаяся в висе сзади, держится хватом Chalito).
 
-> *работающие доп.фазы: Suicida.*
+> *работающие доп. фазы: Suicida.*
 
-> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 и тд.*, Azamat, In-Out для Zuela в Suicida.*
+> *работающие моды: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa захваты, Yoga, Geo, Maestro, Onix, Otro, все прокруты и перехваты, Side, все BaB прыжки и прокруты, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540/720/900/1080,* Azamat, In-Out для Zuela в Suicida.*
 
 > *структура сложности:*\
 > [Общие сложные вещи + легкие положения, доп. фазы](obschie-slozhnye-veschi.md)\
@@ -212,7 +212,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p1"
 
 > *работающие правила/схемы: unknown*
 
-> *работающие доп.фазы: unknown*
+> *работающие доп. фазы: unknown*
 
 > *работающие моды: unknown*
 
