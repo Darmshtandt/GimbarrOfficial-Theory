@@ -51,9 +51,9 @@ Cristella en Uni Alas
 
 ГРУППА Blaztor, подгруппы:\
 Blaztor\
-Bristol а Blaztor\
-Iglesia а Blaztor\
-16 а Blaztor
+Bristol a Blaztor\
+Iglesia a Blaztor\
+16 a Blaztor
 
 ГРУППА Mini-Giros, подгруппы:\
 Rushes\
@@ -167,13 +167,13 @@ Ascender (одноручно, оба варианта)
 **Маховые/висовые доп.фазы:**
 
 Общие сложные вещи:\
-Сложные хваты + Muñecas/Seudos Muñecas/Criptas/Aquas (Chalito только для выполнения в двух Chalito (без разворотов) или одноручно в Chalito (без разворотов)), сложные флаги (при одноручном выполнении), Big May/Big Ben/Cerca Big Ben (для версий с прокрутом или заспинных), Diesel (для версий с прокрутом или заспинных), Uni (для Muerto, Ogran, Expulso, Maniaco, подгруппа Alemana или подгруппа Alemana Suprema и их заспинные версии, Shadow (en Uni), Flintpies (из одной руки)), New (основная) (без Mongeke), en XX/CC (без разворотов и перехватов), en XXX/CC, en Х/С (для Kid и Kid Supremo в качестве доп. фаз, отмахов с прокрутом, Shadow и Lux (для Kidoflor/виса сзади), Ogran (в том числе Maniaco), Vivo, Muerto), en Ben X/Ben C/M-Ben X/M-Ben C/M-X/M-C (без перехвата на старте), Dedo (двуручно), ре (одноручно), выполнение в некоторых узлах (Anti Candado Supremo, Anti Candado Doble, Anti Candado Badle Supremo, Mercer, Mercer Supremo, Badle Supremo, Espiral, Anti Candado Supremo en Loto/-С), en Lyso, Yoga, развороты на 360 и более во время отмаха (не важно двуручно или одноручно) (для заспинных отмахов), Ambar (для заспинных отмахов), Abbadon (двуручно) (для Muerto и Expulso), brema (для Muerto и Expulso), Kitsune, en Loto/Bibik/Clave (для Shadow, Lux, Muerto, Expulso)\
+Сложные хваты + Muñecas/Seudos Muñecas/Criptas/Aquas (Chalito только для выполнения в двух Chalito (без разворотов) или одноручно в Chalito (без разворотов)), сложные флаги (при одноручном выполнении), Big May/Big Ben/Cerca Big Ben (для версий с прокрутом или заспинных), Diesel (для версий с прокрутом или заспинных), Uni (для Muerto, Ogran, Expulso, Maniaco, подгруппа Alemana или подгруппа Alemana Suprema и их заспинные версии, Shadow (en Uni), Flintpies (из одной руки)), New (основная) (без Mongeke), en XX/CC (без разворотов и перехватов), en XXX/CC, en X/С (для Kid и Kid Supremo в качестве доп. фаз, отмахов с прокрутом, Shadow и Lux (для Kidoflor/виса сзади), Ogran (в том числе Maniaco), Vivo, Muerto), en Ben X/Ben C/M-Ben X/M-Ben C/M-X/M-C (без перехвата на старте), Dedo (двуручно), ре (одноручно), выполнение в некоторых узлах (Anti Candado Supremo, Anti Candado Doble, Anti Candado Badle Supremo, Mercer, Mercer Supremo, Badle Supremo, Espiral, Anti Candado Supremo en Loto/-С), en Lyso, Yoga, развороты на 360 и более во время отмаха (не важно двуручно или одноручно) (для заспинных отмахов), Ambar (для заспинных отмахов), Abbadon (двуручно) (для Muerto и Expulso), brema (для Muerto и Expulso), Kitsune, en Loto/Bibik/Clave (для Shadow, Lux, Muerto, Expulso)\
 Выполнение из сложных Estaticos, выполнение в Uni Tensor
 
 **Маховые доп.фазы из упора в упор / из упора в вис:**
 
 Общие сложные вещи:\
-Сложные хваты (кроме Chalito, кроме любого сложного хвата на неосновной не считая Contrado и Ruben и Apocalipsis), сложные флаги (одноручно) (кроме Puña и Unic для дефолтного Rio и Rio Estey/Estey), Uni (на старте) (для Ole, Tapia, Arco, Vuelo, Flint), Diesel (на старте) (для Tapia, Arco, Vuelo, Flint), New (основная рука), en Х/С (на старте) (для Tapia, Arco, Vuelo, Flint), en XX/CC (при перехвате в него или полном исполнении в двойном кресте), en XXX/CCC, Dedo (на обеих руках или на одной если доп. фаза одноручна), Azamat (для безручной Zuela в безручных доп. фазах), ре (одноручно), Anti Supremo Candado, Anti Candado Doble, Anti Candado Badle Supremo, Mercer, Mercer Supremo, en Lyso, Anti Candado Supremo en Loto/-С, Yoga, Ambar/Rev (для Arco, Vuelo, Flint), Otro (для Arco, Vuelo, Flint), 360 и более (для Vuelo, Arco, Flint, Zuela в одноручные положения, Ingram, Hoja, Tana, Ole, Tapia), 540 и более (для Suicida), Kitsune, en Loto/Clave (для Arco, Suicida, Zuela, Guerillera, Tana)\
+Сложные хваты (кроме Chalito, кроме любого сложного хвата на неосновной не считая Contrado и Ruben и Apocalipsis), сложные флаги (одноручно) (кроме Puña и Unic для дефолтного Rio и Rio Estey/Estey), Uni (на старте) (для Ole, Tapia, Arco, Vuelo, Flint), Diesel (на старте) (для Tapia, Arco, Vuelo, Flint), New (основная рука), en X/С (на старте) (для Tapia, Arco, Vuelo, Flint), en XX/CC (при перехвате в него или полном исполнении в двойном кресте), en XXX/CCC, Dedo (на обеих руках или на одной если доп. фаза одноручна), Azamat (для безручной Zuela в безручных доп. фазах), ре (одноручно), Anti Supremo Candado, Anti Candado Doble, Anti Candado Badle Supremo, Mercer, Mercer Supremo, en Lyso, Anti Candado Supremo en Loto/-С, Yoga, Ambar/Rev (для Arco, Vuelo, Flint), Otro (для Arco, Vuelo, Flint), 360 и более (для Vuelo, Arco, Flint, Zuela в одноручные положения, Ingram, Hoja, Tana, Ole, Tapia), 540 и более (для Suicida), Kitsune, en Loto/Clave (для Arco, Suicida, Zuela, Guerillera, Tana)\
 Выполнение из сложных Estaticos + Parada для Rio в Anclado, выполнение в Uni Tensor
 
 **Polea и иные:**

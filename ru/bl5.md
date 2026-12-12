@@ -7,7 +7,7 @@ source: "https://vk.ru/@gimbarrofficial-bl5"
 
 # Описание и перечисление дополнительных фаз {#blok-pyaty-opisanie-i-perechislenie-dopolnitelnykh-faz}
 
-Дополнительная фаза (далее доп.фаза)-движение, предшествующее основной фазе, не являющееся отдельным элементом в большинстве случаев (есть исключения). С помощью доп.фазы однофазный элемент может стать двуфазным. Все доп.фазы в двуфазных элементах являются первыми.
+Дополнительная фаза/доп. фаза - движение, предшествующее основной фазе, не являющееся отдельным элементом в большинстве случаев (есть исключения). С помощью доп.фазы однофазный элемент может стать двуфазным. Все доп.фазы в двуфазных элементах являются первыми.
 
 > **Для доп.фаз есть общие правила:**\
 > I. Для быстрых элементов - только быстрые доп.фазы, для медленных элементов - только медленные доп.фазы. (Исключение - Estaticos)\
@@ -104,7 +104,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 **Mini-Giros** - доп.фаза, неоконченный вариант Mini-Giros в упоры/низкие упавшие флаги/Escuadra/Gan/Uni вис с узлом/Kidoflor/Tensor/Estaticos.\
 **Hoja** - доп.фаза, Mini-Giros доп. фаза из Hoja (безручный полуоборот). Не работает в Escuadra/Gan/Uni вис с узлом/Kidoflor/Tensor, там используется Hoja Q.\
 **Sincope** - доп.фаза, вариант доп.фазы Hoja с модом Adelante (часть Universales Adelante). Не работает в Escuadra/Gan/Uni вис с узлом/Kidoflor/Tensor, там используется Adelante Hoja Q.\
-**Intro** - доп.фаза, из К-Sentadoestey поворот-спад в более низкий упор/Estaticos упоры.\
+**Intro** - доп.фаза, из K-Sentadoestey поворот-спад в более низкий упор/Estaticos упоры.\
 **Ingram** - элемент/доп.фаза. Элемент: из Sentado спад в Anclado. Доп.фаза: из Sentado спад в более низкий упор/Estaticos упоры.\
 **Rio** - элемент/доп.фаза. Элемент: из Sentadoestey спад в Anclado. Доп.фаза: из Sentadoestey спад в более низкий упор/Estaticos упоры.\
 **Estey** - доп.фаза, из Estey спад в более низкий упор/низкие упавшие флаги/Estaticos упоры.
@@ -113,7 +113,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > 2\) Если делаем спад с двуручного Estey в одноручную основную фазу, то дописываем en Dos. Например, Estey en Dos Mosh.\
 > 3\) Если делаем спад с Uni Estey в двуручную основную фазу, то дописываем Uni. Например, Uni Estey Boomerang.
 
-**Zuela** -доп.фаза, из ручной Zuela сход в более низкий упор/низкие упавшие флаги/Estaticos упоры, а также может писаться перед другой упорной доп.фазой обозначая выполнение из Zuela. Напр. Zuela Intro Mosh.
+**Zuela** - доп.фаза, из ручной Zuela сход в более низкий упор/низкие упавшие флаги/Estaticos упоры, а также может писаться перед другой упорной доп.фазой обозначая выполнение из Zuela. Напр. Zuela Intro Mosh.
 
 > Для Zuela, Intro, Rio двуручный старт - некачественное выполнение (лишнее движение). В качественном варианте на старте держится только основная рука (неосновная для Intro)
 
@@ -139,7 +139,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > [- Esfera/Fesfera](bl4p31.md), все кроме Guerillera, Tana\
 > *-* [*Demonios*](bl4p32.md), все кроме Guerillera, Tana\
 > *-* [*Mini-Vuelos*](bl4p46.md)\
-> [- Inframundo](bl4p34.md), только для версий с упором на неосновной руке типа М-Inframundo, все кроме Guerillera, Tana\
+> [- Inframundo](bl4p34.md), только для версий с упором на неосновной руке типа M-Inframundo, все кроме Guerillera, Tana\
 > *-* [*Inframundo Tensor*](bl4p35.md), все кроме Guerillera, Tana\
 > *-* [Pogo/Magnun](bl4p37.md)*,* все кроме Guerillera, Tana\
 > *-* [*Yoyo Medio*](bl4p38.md)\
@@ -199,7 +199,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 
 > 1\. Движение быстрое и целостное следовательно выполнение с паузой в висе недопустимо. Для Kewton и Faradey недопустимо в принципе наличие виса (возможен только с поднятыми ногами)\
 > Если стартуем из нижнего в висе сзади и поворачиваемся на верхний в Newton, пишем Х\
-> Если стартуем из Chalito в висе сзади и поворачиваемся на Cubital в Newton, пишем У (если делаем в Escuadra У, то -Y пишется к Newton через дефис)\
+> Если стартуем из Chalito в висе сзади и поворачиваемся на Cubital в Newton, пишем У (если делаем в Escuadra Y, то -Y пишется к Newton через дефис)\
 > 2\. Если стартуем из креста, то пишем de X/de C к Newton/Kewton
 
 **Kewton** - доп.фаза, вариант Newton из Kidoflor.\
@@ -285,7 +285,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > \- [Rio/Rompe Brazo](bl4p30.md), только для Rompe Brazo (только Incoob)\
 > \- [Demonios](bl4p32.md) (все, кроме Reverso, Ascender)\
 > *-* [*Mini-Vuelos*](bl4p46.md) (все, кроме Reverso, Ascender)\
-> [- Inframundo](bl4p34.md), только для версий с упором на неосновной руке типа М-Inframundo и Yoyo Kid (только Incoob и Deitor)\
+> [- Inframundo](bl4p34.md), только для версий с упором на неосновной руке типа M-Inframundo и Yoyo Kid (только Incoob и Deitor)\
 > \- [Inframundo Tensor](bl4p35.md) (все кроме Predator, B Predator, Polea, Deitor, Reverso, Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin)\
 > \- [Pogo/Magnun](bl4p37.md) (только Incoob)\
 > [- Yoyo Medio](bl4p38.md) (только Incoob)\
@@ -349,8 +349,8 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > *работающие правила/схемы:*\
 > *1. Группы элементов, где применяются вышеперечисленные доп.фазы:*\
 > *-* [EdP/EdE](bl4p6.md)\
-> \- [Pandorum](bl4p18.md) (для Bristol а Pandorum, Iglesia а Pandorum, 16 а Pandorum)\
-> [- Blaztor](bl4p47.md) (для Bristol а Blaztor, Iglesia а Blaztor, 16 а Blaztor)\
+> \- [Pandorum](bl4p18.md) (для Bristol a Pandorum, Iglesia a Pandorum, 16 a Pandorum)\
+> [- Blaztor](bl4p47.md) (для Bristol a Blaztor, Iglesia a Blaztor, 16 a Blaztor)\
 > \- [Portela](bl4p17.md) (для Chalito en Portela)\
 > \- [Iglesia](bl4p23.md) (для Azteca, Rambo с раскрута)\
 > \- [Kraken/Illusion](bl4p24.md) (для Kraken)\
@@ -369,7 +369,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > \- [Estaticos](bl4p7.md)\
 > \- [Cobra Yoyos](bl4p44.md)\
 > \- [Hiper Yoyos](bl4p45.md)\
-> \- [Satan/Kit](bl4p5.md) (только для Entrada а Fuerza)
+> \- [Satan/Kit](bl4p5.md) (только для Entrada a Fuerza)
 
 > 2\. Descender (медленный вариант) и 18 работающие моды (без учета модов положений):\
 > X/Y, Otro, Maestro
@@ -400,7 +400,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > \- [Olimpo/Artico](bl4p16.md)\
 > \- [Cobra Yoyos](bl4p44.md)\
 > \- [Hiper Yoyos](bl4p45.md)\
-> \- [Satan/Kit](bl4p5.md) (только для Entrada а Fuerza)
+> \- [Satan/Kit](bl4p5.md) (только для Entrada a Fuerza)
 
 > 2\. 11 (медленный вариант) работающие моды (без учета модов положений):\
 > X/Y, Otro, Maestro
@@ -414,7 +414,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > *-* [*Cobra Yoyos*](bl4p44.md)\
 > [*-*](bl4p44.md) [*Hiper Yoyos*](bl4p45.md)\
 > \- [Estaticos](bl4p7.md)\
-> \- [Satan/Kit](bl4p5.md) (из Crin/Scin/Ganin/Enin (Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez только Crin Freez для версий в Estaticos типа Antitabla. Только для Entrada а Fuerza)\
+> \- [Satan/Kit](bl4p5.md) (из Crin/Scin/Ganin/Enin (Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez только Crin Freez для версий в Estaticos типа Antitabla. Только для Entrada a Fuerza)\
 > \- [EdP/EdE](bl4p6.md)
 
 > 2\. Bandera Polea a Fuerza, Crin/Scin/Ganin/Enin (Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez, Tenin (Yoyo Tensor Inverso) Freez работающие моды (без учета модов положений):\

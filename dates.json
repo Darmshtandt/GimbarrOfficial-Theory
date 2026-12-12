@@ -2,15 +2,15 @@
 	"ru": {
 		"bl1": {
 			"date": "2026-12-12",
-			"sha": "514fc57af7d7eb55bf5a43d486e92fcc60e1b09e"
+			"sha": "63d7e898a6e13dffc75bc30aa5caea7c8ed3dc57"
 		},
 		"bl2": {
 			"date": "2026-12-12",
-			"sha": "855314a27e6c4028f93167fab109b53a2e8fede1"
+			"sha": "2f34027c6d6449f39b7864f4ba55c61031ad5402"
 		},
 		"bl3": {
 			"date": "2026-12-12",
-			"sha": "dfc6775dd78077a751398950012b9b2a3631be7b"
+			"sha": "81bd2fd490495cbb87d73e7b836754cee4438932"
 		},
 		"bl4": {
 			"date": "2026-12-12",
@@ -18,11 +18,11 @@
 		},
 		"bl5": {
 			"date": "2026-12-12",
-			"sha": "829b34ccd77d35dd76bcf23915b148e0a97c351a"
+			"sha": "aca80d2f0004ec022635d6f027e09e4562836a2d"
 		},
 		"bl6": {
 			"date": "2026-12-12",
-			"sha": "fa68aa89d0cfffab494cf85ad10e711782298d9e"
+			"sha": "e04169030308a470e0bd221f90c342c829497064"
 		},
 		"formuly-slozhnogo-iz-neslozhnoe-neslozhnoe": {
 			"date": "2026-12-10",
@@ -30,7 +30,7 @@
 		},
 		"obschie-slozhnye-veschi": {
 			"date": "2026-12-12",
-			"sha": "512ad7bfae34879c8cf935bc566a4db901a67495"
+			"sha": "8a7cfb04abe6a60584c0e7a3a7d22f393cefa475"
 		},
 		"uno-supremoalemana-suprema-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -54,7 +54,7 @@
 		},
 		"bl4p39": {
 			"date": "2026-12-12",
-			"sha": "c4554fdc535bda617d4b9cc23f69c0d3149644ce"
+			"sha": "de79cf33531a20a685a5524c65262eb0a3117155"
 		},
 		"inframundo-yotros-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -86,7 +86,7 @@
 		},
 		"bl4p2": {
 			"date": "2026-12-12",
-			"sha": "a720ebc9a7c4f82e3c33f4b20d8ab25e186da9b7"
+			"sha": "b02d7583b27858ada7f19e51281d88550730b16a"
 		},
 		"escuadra-anclada-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -110,7 +110,7 @@
 		},
 		"bl4p36": {
 			"date": "2026-12-12",
-			"sha": "cfded9c68e6372d4dc3823d913f9106086248286"
+			"sha": "887b0014fe817bd2c9f483a46ed987f4156209bc"
 		},
 		"candado-kraxila-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -166,7 +166,7 @@
 		},
 		"bl4p1": {
 			"date": "2026-12-12",
-			"sha": "f6cf19a2591826032262cb26eaf244b5e8cea6cf"
+			"sha": "00bf1912065836c33ad0a8f52202dc0b9114a981"
 		},
 		"kid-a-fuerza-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -174,7 +174,7 @@
 		},
 		"bl4p15": {
 			"date": "2026-12-12",
-			"sha": "b10cf875e031c8f9e1ba38a4c5eb668aa5306953"
+			"sha": "5204b6dd79a05737ee4da98adb5c22e301be4fb4"
 		},
 		"yoyo-candado-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -222,7 +222,7 @@
 		},
 		"bl4p46": {
 			"date": "2026-12-12",
-			"sha": "65b4663ecd3b20649df65f0f77dc6639b762ec7f"
+			"sha": "1e38d76fd751351e700ff7beebba509033348c49"
 		},
 		"pogomagnun-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -254,7 +254,7 @@
 		},
 		"bl4p34": {
 			"date": "2026-12-12",
-			"sha": "891ef71dc11798e67e99dcf7e016764733543378"
+			"sha": "a324f016b9e1eb6a29fa61c0edaae52760d76fce"
 		},
 		"mini-giros-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -286,7 +286,7 @@
 		},
 		"bl4p13": {
 			"date": "2026-12-12",
-			"sha": "1d6dab68d08b6579c17eca309d034124b536c842"
+			"sha": "51bd99627f38c0d50c4111710d9444ce405846dc"
 		},
 		"satankit-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -294,7 +294,7 @@
 		},
 		"bl4p5": {
 			"date": "2026-12-12",
-			"sha": "22a9160fa0ab011f998ee1053b855d5220745e87"
+			"sha": "f5aa93ef78e8cd13342f40f0ab1f9cca25025423"
 		},
 		"demonios-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -302,11 +302,11 @@
 		},
 		"bl4p32": {
 			"date": "2026-12-12",
-			"sha": "361980e64d5e58753f18b3484dbbfe7ac69b393e"
+			"sha": "7ec04628da4169e1414a03c299bbb37558b1cd0e"
 		},
 		"pandorum-slozhnye-veschi": {
-			"date": "2026-12-10",
-			"sha": "9ec73c56b9620eb1144e9c07afef035863e9ecbf"
+			"date": "2026-12-12",
+			"sha": "eafb99349575f9d3f475461657fa5bc4918859c9"
 		},
 		"bl4p18": {
 			"date": "2026-12-12",
@@ -334,7 +334,7 @@
 		},
 		"bl4p6": {
 			"date": "2026-12-12",
-			"sha": "58f0f31e3e9b03592058cf51e1559a3fc71874ab"
+			"sha": "a7c6a1a90d15b470cd6492705f5895b2d34db29a"
 		},
 		"iglesia-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -342,7 +342,7 @@
 		},
 		"bl4p23": {
 			"date": "2026-12-12",
-			"sha": "f74520c6125eb7717736660abc433715be50b879"
+			"sha": "13b343cb8d59e7fddf99acd5020a580ff0a03609"
 		},
 		"kraxila-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -398,7 +398,7 @@
 		},
 		"bl4p11": {
 			"date": "2026-12-12",
-			"sha": "fdcbf229ac4b770b0dee993341c4b180e2a91418"
+			"sha": "e15c5839b21b83f1ee38d91d65864f53af104636"
 		},
 		"8-slozhnye-veschi": {
 			"date": "2026-12-10",

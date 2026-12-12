@@ -20,7 +20,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p6"
 \- серия EdP ([vk.cc/cr16HH](https://vk.ru/video-16030035_162292674)). Уникальные названия: Gallardo (уникальное для EdP en Cubitals en X) ([vk.cc/cTx3Up](https://vkvideo.ru/video-16030035_456245863)), Fantasma (уникальное для EdP Barra a Barra Inverso) ([vk.cc/cu71jF](https://vk.ru/video-16030035_456241650)), Kiddich (уникальное для Artico Entrada de Pecho en Seudos) ([vk.cc/cTGC9y](https://vkvideo.ru/video-16030035_456245955)).\
 \- серия T-EdP ([vk.cc/cSXCBX](https://vkvideo.ru/video-16030035_456245675)). Уникальные названия: Everest (уникальное для Uni Ascender T-EdP) ([vk.cc/d0hDZn](https://vkvideo.ru/video-16030035_456246229)), Abaleno (уникальное для Uni P-T EdP) ([vk.cc/d1Tr39](https://vkvideo.ru/video-16030035_456246339)).\
 \- серия M-EdP (версии из упавших флагов). Подсерии в виде M-EdP ([vk.cc/cSXCAg](https://vkvideo.ru/video-16030035_456245673)) (из упоров) и Ultra EdP ([vk.cc/cSXDD1](https://vkvideo.ru/video-16030035_456245712)) (из висов).\
-\- серия Anclado EdP ([vk.cc/cSXCx1](https://vkvideo.ru/video-16030035_456245671)). Уникальные названия: Enger Esparta (Borde Anclado Uni Edp) .\
+\- серия Anclado EdP ([vk.cc/cSXCx1](https://vkvideo.ru/video-16030035_456245671)). Уникальные названия: Enger Esparta (уникальное для Borde Anclado Uni Edp) .\
 \- серия Esparta ([vk.cc/cSXqzZ](https://vkvideo.ru/video-16030035_456245557)). Уникальные названия: Tyanka (уникальное для Esparta Semisentadoestey Supremo K) , Bisexual (уникальное для Y-Esparta) .\
 \- серия M-Esparta. Подсерии в виде M-Esparta (из упоров) и Ultra Esparta (из висов).\
 \- серия EdP en Nivelada ([vk.cc/cSXGFg](https://vkvideo.ru/video-16030035_456242227))
