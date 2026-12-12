@@ -10,7 +10,7 @@
 		},
 		"bl3": {
 			"date": "2026-12-12",
-			"sha": "207e9dcbbae62bea4e4bfaa6bb7f523d1322f6cc"
+			"sha": "dfc6775dd78077a751398950012b9b2a3631be7b"
 		},
 		"bl4": {
 			"date": "2026-12-12",
@@ -18,11 +18,11 @@
 		},
 		"bl5": {
 			"date": "2026-12-12",
-			"sha": "6fe65e60c8122306676945b01642aa2f7de4a3b5"
+			"sha": "829b34ccd77d35dd76bcf23915b148e0a97c351a"
 		},
 		"bl6": {
 			"date": "2026-12-12",
-			"sha": "23b53b538ead87e97218a2b0c92adf7bc1877f70"
+			"sha": "fa68aa89d0cfffab494cf85ad10e711782298d9e"
 		},
 		"formuly-slozhnogo-iz-neslozhnoe-neslozhnoe": {
 			"date": "2026-12-10",
@@ -286,7 +286,7 @@
 		},
 		"bl4p13": {
 			"date": "2026-12-12",
-			"sha": "c679696a786b7b21cb219057e13ec7fb3e3eb895"
+			"sha": "1d6dab68d08b6579c17eca309d034124b536c842"
 		},
 		"satankit-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -419,20 +419,20 @@
 			"sha": "a0805960b2160134c725a0d1c53bafc50434547a"
 		},
 		"bl3": {
-			"date": "2026-12-10",
-			"sha": "3ec3a0c51e571c2833a426b480cc04de0fa8877b"
+			"date": "2026-12-12",
+			"sha": "aadb555abb187254240ac18ce719d3a57549bc53"
 		},
 		"bl4": {
-			"date": "2026-12-10",
-			"sha": "9f2dfb7d60b4bdb9a3d2188d2bb7ddaf5f5779a4"
+			"date": "2026-12-12",
+			"sha": "e94590edbaf7a78810419a8aa68de4c4e6723f7c"
 		},
 		"bl5": {
-			"date": "2026-12-10",
-			"sha": "c1fd5cc5ee96b9bff69211dee9997c26a265ce5e"
+			"date": "2026-12-12",
+			"sha": "f7177fe9e68a431b29e89348c7c4074136c20c72"
 		},
 		"bl6": {
-			"date": "2026-12-10",
-			"sha": "fd80ddec0c75559c338bf57cba5075ba34d3a7c6"
+			"date": "2026-12-12",
+			"sha": "268ecb0266495f84f87fcd5ac2af5e30542af2e1"
 		},
 		"formuly-slozhnogo-iz-neslozhnoe-neslozhnoe": {
 			"date": "2026-12-10",
@@ -447,256 +447,256 @@
 			"sha": "95925aa1b565867d2df4ca6c713d12bcee39bc90"
 		},
 		"bl4p26": {
-			"date": "2026-12-10",
-			"sha": "99567705a25f28db84c731f184cbe0e6a53b6a9f"
+			"date": "2026-12-12",
+			"sha": "8c38ca2d45cd6190471c2758c40639b04e33502b"
 		},
 		"extreme-fuerza-anclado-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "6a15bd72b51bc5478c917a013560f7ab2bc4a864"
 		},
 		"bl4p22": {
-			"date": "2026-12-10",
-			"sha": "82c983b1659c82c837d266394b03a7a6ac45078e"
+			"date": "2026-12-12",
+			"sha": "08d47b6fd2d892bf6134d207f213f3f014194bb6"
 		},
 		"ganescuadra-yoyos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "7b885813300895c74db834e96b2d2685e140a680"
 		},
 		"bl4p39": {
-			"date": "2026-12-10",
-			"sha": "ab3a6c62a297efa644281f0a43ec8dbaa6eb6617"
+			"date": "2026-12-12",
+			"sha": "864ee6f4562a07f5c77bfa24da541008cffb57f2"
 		},
 		"inframundo-yotros-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "b01ea530fe9250cf0c984a1e57017a0525f55d3f"
 		},
 		"bl4p40": {
-			"date": "2026-12-10",
-			"sha": "76584d4e91d030a688d0e9e8123783ebf02f5ece"
+			"date": "2026-12-12",
+			"sha": "122377c37b4a8d6e425b5cfb5e1ada8849d3b1eb"
 		},
 		"inframundo-tensor": {
 			"date": "2026-12-10",
 			"sha": "452e5ef7c3b6985b3ad964c1bc9951655e81f141"
 		},
 		"bl4p35": {
-			"date": "2026-12-10",
-			"sha": "7141ac216ef331f97b1bd0a317df267b73737d60"
+			"date": "2026-12-12",
+			"sha": "0d0a028c2f91600717105a4919c7aa64816bb9f6"
 		},
 		"perezososaltador-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "cbc949f1f9a16a6a2348ea64bf9fe1a711f13ad6"
 		},
 		"bl4p29": {
-			"date": "2026-12-10",
-			"sha": "d4ca2c60d788e754f8a1d6cfe3b405d91e65225f"
+			"date": "2026-12-12",
+			"sha": "99395a765263ee68518113f46a304488949e732f"
 		},
 		"semimortalquinta-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "11e557933507f5267d858891833aaa27a16de10f"
 		},
 		"bl4p2": {
-			"date": "2026-12-10",
-			"sha": "d33408c708bac72fd39956d63c2345a88275e476"
+			"date": "2026-12-12",
+			"sha": "38b37ce3da01783187c7c52d07c7c917e439fb62"
 		},
 		"escuadra-anclada-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "22dd49d8cd7aa8f51c60f30fb907029f9887fc1f"
 		},
 		"bl4p14": {
-			"date": "2026-12-10",
-			"sha": "168bf5d4ba3cd705433ad362da2c00c3441b3310"
+			"date": "2026-12-12",
+			"sha": "c2c239f26b9693cb1b6d0e7cb3c4e93df0dea2f1"
 		},
 		"trumpaero-yoyos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "9cc6568889b802cb78c70cc4640e4ae74a4bc77f"
 		},
 		"bl4p43": {
-			"date": "2026-12-10",
-			"sha": "7da8bca37bb5604fe24dc42692cbd9dbb5c4f560"
+			"date": "2026-12-12",
+			"sha": "ee45ce83932564cba6121d6b631338558fcdcbc8"
 		},
 		"ultraboneyoyo-h-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "02a13e546a4d156fcf37fc8069811d5e88b7ec02"
 		},
 		"bl4p36": {
-			"date": "2026-12-10",
-			"sha": "27b3884a1fa1b8a708e07687c7c6daf74d878402"
+			"date": "2026-12-12",
+			"sha": "8233dcb9e7cdfa2c5010cfe6b4cd2e6d00a6e3f2"
 		},
 		"candado-kraxila-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "ba97a1b5d7b093df1d86849eb8e8dffb59ba90ae"
 		},
 		"bl4p20": {
-			"date": "2026-12-10",
-			"sha": "a5cc35cd7481277f8b61a719d6e05d021df19fb0"
+			"date": "2026-12-12",
+			"sha": "8eea8eb321041748b11bb28162d43976ba08c071"
 		},
 		"krakenillusion-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "f0c4da262ac61932e27cc731d762428213b10c7b"
 		},
 		"bl4p24": {
-			"date": "2026-12-10",
-			"sha": "1020e32353d90491a018f9476d34e0535e510de4"
+			"date": "2026-12-12",
+			"sha": "e233c2597674fccd310c641debdd2e50988d8f13"
 		},
 		"riorompe-brazo-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "a8d3e945ac4a3528f6a8bc9171d5519c127a027a"
 		},
 		"bl4p30": {
-			"date": "2026-12-10",
-			"sha": "4ccf821be451c7451e3614ea27fff3f32fea86fc"
+			"date": "2026-12-12",
+			"sha": "18502055cfeba582d5fd850f311fc9f530ada405"
 		},
 		"esferafesfera-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "8185e7d3fc390177e09921b17ec0546a471ebcac"
 		},
 		"bl4p31": {
-			"date": "2026-12-10",
-			"sha": "d6b543b93855b45df1392b5315a56352c326f93e"
+			"date": "2026-12-12",
+			"sha": "6563c752d75eb8ca4d25ca6242c1a3ef4fa75e31"
 		},
 		"kidkid-aleman-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "0b52450266d8e7eb7aecd7f9a9922e4614a7acda"
 		},
 		"bl4p27": {
-			"date": "2026-12-10",
-			"sha": "0c4e83a9401be9cde3311ec5d6a0f47073a15da4"
+			"date": "2026-12-12",
+			"sha": "18e576e9f41d25f5d034563545baed92bf8ad3a2"
 		},
 		"olimpoartico-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "9171cb5ea65e1598278b88fabbb2dfb2d9e6a5ed"
 		},
 		"bl4p16": {
-			"date": "2026-12-10",
-			"sha": "bea145baf91ecf250698f1cecdcc3693551aff21"
+			"date": "2026-12-12",
+			"sha": "6b37b656e229ead83dc3c38cb66a13fd3e9ec09f"
 		},
 		"solesstucker-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "9838c1b3c2a2495c1f0e8098a417d5b56331a269"
 		},
 		"bl4p1": {
-			"date": "2026-12-10",
-			"sha": "11f2f087fc0265b7807371e3c755418564dd37d4"
+			"date": "2026-12-12",
+			"sha": "e23cdc2e08a9cbc7b11cdf5b9855f668fb46e438"
 		},
 		"kid-a-fuerza-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "3bac1d61dc965cfa529b0c570651b92dad85de17"
 		},
 		"bl4p15": {
-			"date": "2026-12-10",
-			"sha": "66a5a2af349c763a33f914954499f36709d24ea5"
+			"date": "2026-12-12",
+			"sha": "69272562316774aeaf844d4ca4d8d686921555b4"
 		},
 		"yoyo-candado-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "2fe2c7fd0518c9a363d3e3299bfe040244356a8d"
 		},
 		"bl4p42": {
-			"date": "2026-12-10",
-			"sha": "a189c65aaf626f2eeed113403675bb03c392688a"
+			"date": "2026-12-12",
+			"sha": "51d46bfd4b700beca1973d39c284112581f5a101"
 		},
 		"yoyo-impulso-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "72ffa121db23ac244460fb876750b9dfb9867edd"
 		},
 		"bl4p41": {
-			"date": "2026-12-10",
-			"sha": "79f38f827bb12f8610c98e3bc77a0b8202f0e5fd"
+			"date": "2026-12-12",
+			"sha": "b306cd2c847e00c37288e849ee755f34d4cbd01b"
 		},
 		"cobra-yoyos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "5ddae731db7afebb852330ed6bfb8d4f717bfdf9"
 		},
 		"bl4p44": {
-			"date": "2026-12-10",
-			"sha": "cf3f2da4b0d150255519405e06631371685ce849"
+			"date": "2026-12-12",
+			"sha": "09339c6c1a4aa9326f296196b0b88f2aa3c2b61f"
 		},
 		"hiper-yoyos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "1d772cda103b08e0a06f9105362a469f5e4659bf"
 		},
 		"bl4p45": {
-			"date": "2026-12-10",
-			"sha": "d42c41ee4ef6904f18e6c1e63535f6a94d92c4ca"
+			"date": "2026-12-12",
+			"sha": "55bc8a6ba32453adbe81fe668053cf87ac5abb43"
 		},
 		"kid-supremo-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "3b44a1e426561fc29c8f486a63e968f76f7a15a9"
 		},
 		"bl4p28": {
-			"date": "2026-12-10",
-			"sha": "ca4438f141b68b9cf7d56fbaff8dc1d1cea9ce40"
+			"date": "2026-12-12",
+			"sha": "3df6f9e0dbe7c0aa613382fd92bceddfc1c29ad8"
 		},
 		"mini-vuelos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "982cfbd1b7b71123904b69186284b96268f9d2cd"
 		},
 		"bl4p46": {
-			"date": "2026-12-10",
-			"sha": "6fc4c7c04073da9b206eefbbad8954ef2e409173"
+			"date": "2026-12-12",
+			"sha": "a5554fc4923094b62db0eae0d4680e6a004e43dd"
 		},
 		"pogomagnun-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "30006507ba2f17529ef4323ef45bd930205d450c"
 		},
 		"bl4p37": {
-			"date": "2026-12-10",
-			"sha": "5ae490aa95119f449474edfca8f2d075978ad838"
+			"date": "2026-12-12",
+			"sha": "59411508cbbdf35c7a6da573a969fbd4187c0bc0"
 		},
 		"unoalemana-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "4111902a54a81f90c165fcf12b8a98362f4caaa9"
 		},
 		"bl4p25": {
-			"date": "2026-12-10",
-			"sha": "6849535a974f63ecd6bcade29c14036e65d06274"
+			"date": "2026-12-12",
+			"sha": "579696c18c5c8e9e69fcc9db6751134144a64f6b"
 		},
 		"desechable-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "3080c089953acbfc73ac152631cb216045c60c9e"
 		},
 		"bl4p9": {
-			"date": "2026-12-10",
-			"sha": "48428b91316bf6c864afe36cd6aac1e57a49a131"
+			"date": "2026-12-12",
+			"sha": "7ff7a6dd893a97911403727ca97cb3fbddcb9f5b"
 		},
 		"inframundo-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "ebe34703e407d7e1156211239eb1346291071a34"
 		},
 		"bl4p34": {
-			"date": "2026-12-10",
-			"sha": "9e170069fffa75fd4524a18de60dc875af83bb47"
+			"date": "2026-12-12",
+			"sha": "9bbb14608efeeddd4880b43d0d2b1525e9161b43"
 		},
 		"mini-giros-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "23944d3b4f85f1867e40f627ebe9b44bb2b2f5fb"
 		},
 		"bl4p33": {
-			"date": "2026-12-10",
-			"sha": "bdca0a24a526d80910534d8a67837ef7d5610a22"
+			"date": "2026-12-12",
+			"sha": "10b2c60ef2afaf12001a311b5b6d96c9c907a272"
 		},
 		"yoyo-medio-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "1775a1dde2af932894fb35aeef947826abf783f6"
 		},
 		"bl4p38": {
-			"date": "2026-12-10",
-			"sha": "440cdef822b574ab92c75d030c835ebaec147171"
+			"date": "2026-12-12",
+			"sha": "128a8387f1f4468df9b7040bef5284eafe6db5e7"
 		},
 		"estaticos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "1dd99ec9b4be609351962e220eb56d3472955432"
 		},
 		"bl4p7": {
-			"date": "2026-12-10",
-			"sha": "e695eba33526e9fc36178b37e53132464f45e4ac"
+			"date": "2026-12-12",
+			"sha": "c47897633a440f14a295654a53267cc12c43a1bf"
 		},
 		"niveladas-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "99c0e6df81c051f273a8e6e4676f34140528d0b9"
 		},
 		"bl4p13": {
-			"date": "2026-12-10",
-			"sha": "c4f194c6d4619aa583481ba110ae3d21061ab443"
+			"date": "2026-12-12",
+			"sha": "063e83987fffbc786a27450ba45414bf7986ddfb"
 		},
 		"satankit-slozhnye-veschi": {
 			"date": "2026-12-10",
@@ -711,112 +711,112 @@
 			"sha": "815073f78eee169544052f25beb9ab9fe61a37b1"
 		},
 		"bl4p32": {
-			"date": "2026-12-10",
-			"sha": "f8c769850e793efeed3d075d264d7234f62783ef"
+			"date": "2026-12-12",
+			"sha": "88bb7d1eed108785c909180bb8b42987f06a09ae"
 		},
 		"pandorum-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "4588c9b5ff57f77ee1d2113b59e472d261d2cc21"
 		},
 		"bl4p18": {
-			"date": "2026-12-10",
-			"sha": "a57c0de144e3f4afa7a18afcd047756f6f52beef"
+			"date": "2026-12-12",
+			"sha": "77702cd0672a36941aaecb9b399edd74c9347e6c"
 		},
 		"blaztor-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "ff7d964b095dd7872e8dbd8469e4050ae9658ce0"
 		},
 		"bl4p47": {
-			"date": "2026-12-10",
-			"sha": "990d4c77fd90e79e94fbbdeac26b0a62dd09cf9c"
+			"date": "2026-12-12",
+			"sha": "4389eb1a0cf0ff9f89b9cda710512b716bff538b"
 		},
 		"candado-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "a5bdbf0e0c4469f90d0e69e20e51cde52d1069d6"
 		},
 		"bl4p19": {
-			"date": "2026-12-10",
-			"sha": "bc57a6279c89be464d6262e0e7838ab15bd24a7c"
+			"date": "2026-12-12",
+			"sha": "ed2a8b5a11ea6f4ff4a398158764d33cb85aefd2"
 		},
 		"edpede-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "741841b76564ad50ee2655c4485f71e70c1be49c"
 		},
 		"bl4p6": {
-			"date": "2026-12-10",
-			"sha": "850dcc61d372816da36ff4fb0b5ccc8b9d8f4b57"
+			"date": "2026-12-12",
+			"sha": "73ac7e0f70ffcc9aa5d0ef6ca534ebb16b5a97a2"
 		},
 		"iglesia-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "364d64f33facea090b0734a85df5561720e84c43"
 		},
 		"bl4p23": {
-			"date": "2026-12-10",
-			"sha": "7f52ce56c230448b3a1c9b4cff031936beb044bc"
+			"date": "2026-12-12",
+			"sha": "77e3c546adba560f7f3a25c817a5d868809e37d0"
 		},
 		"kraxila-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "0199e7217519b89384daa1152775e6e6e0dbfa9e"
 		},
 		"bl4p21": {
-			"date": "2026-12-10",
-			"sha": "1cc953e4e31c4843445924dc63c146f9b8cde2c0"
+			"date": "2026-12-12",
+			"sha": "dc4a3a89ec0f009935ce7b8a39205316e217fd25"
 		},
 		"mortero-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "5a11d4c8ac9e9346e88d44b77dca12b7c9826cc7"
 		},
 		"bl4p12": {
-			"date": "2026-12-10",
-			"sha": "0be37e80d423bbb3727bfb5848cf4aa45d2fd18d"
+			"date": "2026-12-12",
+			"sha": "d0e9db76a9943e997814719199179bab7ad4ae2e"
 		},
 		"portela-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "d879debe1e6eddcc3f2c67f714dd012bc7f4e14f"
 		},
 		"bl4p17": {
-			"date": "2026-12-10",
-			"sha": "835c02e4b12bca0c06a859fe1ba8b2331044bff5"
+			"date": "2026-12-12",
+			"sha": "5be33a187ade650daf839ca74ae40d8c83ec56da"
 		},
 		"vuelos-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "bbd25ef7802e2ff9d14deb4a6ee1bc517919f84f"
 		},
 		"bl4p3": {
-			"date": "2026-12-10",
-			"sha": "c7dc507eee36466b057d461b15eed27e090774db"
+			"date": "2026-12-12",
+			"sha": "1f4b7122e3da3588f5b798e6e4fe7e44bd1e38dd"
 		},
 		"acros-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "d8067b5c3d9f7c2a78b18f877a724f7826582b7b"
 		},
 		"bl4p4": {
-			"date": "2026-12-10",
-			"sha": "3adde19ab17bb6cf1666da7a64548e33d9a9804f"
+			"date": "2026-12-12",
+			"sha": "ced1caf310b33be30cc176e1d8fa5c2181343050"
 		},
 		"500-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "3c06c46f34246fcfc1ba0fedf421398c64e2a4ab"
 		},
 		"bl4p8": {
-			"date": "2026-12-10",
-			"sha": "e14ce03577d67004c1c60d853783d45c0d4c178b"
+			"date": "2026-12-12",
+			"sha": "a4581f3c118931e46cbbb6b5379f4522634d5a47"
 		},
 		"16-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "ac3b3aefa9baf1abc8f90d881cdcc7c69989560c"
 		},
 		"bl4p11": {
-			"date": "2026-12-10",
-			"sha": "50f972c3d21c97c0c11ddb07907ec72ad3e6f2b1"
+			"date": "2026-12-12",
+			"sha": "9c962125d20c5bd234c30fc9b4f52667069414f7"
 		},
 		"8-slozhnye-veschi": {
 			"date": "2026-12-10",
 			"sha": "a071d391ecbd16d5f6396ae6ff2efa22d9db4c73"
 		},
 		"bl4p10": {
-			"date": "2026-12-10",
-			"sha": "751e6c61428dfceb4adc446af77ecf6adf9ff8d2"
+			"date": "2026-12-12",
+			"sha": "c2ce63e62f3a4bc2cbf7f3ec16a652159d34f73a"
 		}
 	}
 }

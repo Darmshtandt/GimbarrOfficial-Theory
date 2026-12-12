@@ -23,7 +23,7 @@ source: "https://vk.ru/@gimbarrofficial-bl6"
 > [III группа.](bl6.md#iii-gruppa-dobavlenie-vraschenia-po-gorizontalnoy-vertikalnoy-osi-a-takzhe-izmen) Добавление вращения по горизонтальной/вертикальной оси, а также изменение характера темпа движения\
 > [IV группа.](bl6.md#iv-gruppa-izmenenie-sostoyania-vsego-tela) Изменение состояния всего тела\
 > [V группа.](bl6.md#v-gruppa-izmenenie-kharaktera-dvizhenia) Изменение характера движения\
-> [VI группа.](bl6.md#vi-gruppa-barra-a-barra-mody-dvizheny) Barra а Barra моды движений\
+> [VI группа.](bl6.md#vi-gruppa-barra-a-barra-mody-dvizheny) Barra a Barra моды движений\
 > [VII группа.](bl6.md#vii-gruppa-nozhnye-mody-dvizhenia) Ножные моды движения
 
 Моды, как дополнительные условия выведены по определенным критериям, которые варьируются и имеют свое описание.
@@ -117,7 +117,7 @@ source: "https://vk.ru/@gimbarrofficial-bl6"
 
 ### ● II группа. Изменение высоты/ширины/ориентации/нахождения захвата/контакта относительно грифа или всего тела: {#ii-gruppa-izmenenie-vysoty-shiriny-orientatsii-nakhozhdenia-zakhvata-kontakta-ot}
 
-(подгруппа Barra а Barra захваты, видео: [vk.cc/cojAy9](https://vk.ru/away.php?to=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D_tU3qK6nues%26ab_channel%3DGimbarrOfficial&cc_key=cojAy9)):\
+(подгруппа Barra a Barra захваты, видео: [vk.cc/cojAy9](https://vk.ru/away.php?to=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D_tU3qK6nues%26ab_channel%3DGimbarrOfficial&cc_key=cojAy9)):\
 **Bolt**\
 **Por Dentro**\
 **Anti Por Fuera**\
@@ -142,7 +142,7 @@ source: "https://vk.ru/@gimbarrofficial-bl6"
 Diosa/**Criosa** (уникальное для Diosa en Cripta)/**Dingo** (уникальное для Paleta en Diosa Contrado)/**Diego** (уникальное для Y-Paleta en Diosa Apocalipsis) - Diosa захваты
 
 > 1\. СХЕМА по Aside:\
-> Aside означает, что мы делаем захват на Barra а Barra системе, где он изменяется в виду взаимодействия с низким грифом, который входит в вертикальную стойку турника, за который мы держимся угловым захватом\
+> Aside означает, что мы делаем захват на Barra a Barra системе, где он изменяется в виду взаимодействия с низким грифом, который входит в вертикальную стойку турника, за который мы держимся угловым захватом\
 > Все Aside:\
 > 1\) **Aside** (видео по BaB захватам)\
 > 2\) **Aside E** (видео по BaB захватам)\
@@ -340,7 +340,7 @@ Loto узлы. Левая рука неосновная\
 
 > Пункт качества для Loto: качественный Loto - эффект открытого таза (отсутствует движение сгибания бедра) и стопы у таза (отсутствует контакт пятки с внутренней стороной бедра).
 
-Barra а Barra узлы (под положением руки и ноги имеется ввиду изначальное положение плеча/бедра относительно стойки):\
+Barra a Barra узлы (под положением руки и ноги имеется ввиду изначальное положение плеча/бедра относительно стойки):\
 **Rareza** - Candado где рука находится на внешней стороне относительно стойки турника, а нога на внутренней.\
 **Anti Rareza** - Candado где рука находится на внутренней стороне относительно стойки турника, а нога на внешней.\
 **Papeza** - Candado где нога, одноименная с рукой, находится в положении Rareza, а противоположная нога - на внешней стороне относительно стойки турника. Ноги скрещены\
@@ -830,9 +830,9 @@ Calmar Badle - статус только над ногой в Candado (а не �
 **Supremo** - мод движения, меняет подъём разгибом в элементе на подъём махом. В узлах Supremo означает смену порядка ног.\
 **A Fuerza** - мод движения, в фигурах меняет техническое (быстрое) движение на силовое (замедленное). В Yoyo/Nivelada фигурах меняет движение на силовое (замедленное) через Cobra en Yoyo.
 
-### ● VI группа. Barra а Barra моды движений: {#vi-gruppa-barra-a-barra-mody-dvizheny}
+### ● VI группа. Barra a Barra моды движений: {#vi-gruppa-barra-a-barra-mody-dvizheny}
 
-Barra а Barra прыжки:\
+Barra a Barra прыжки:\
 **Cas** - прыжок с изменением высоты сверху-вниз для первой фазы (BaB, Diosa).\
 **Mon** - прыжок с изменением высоты снизу-вверх для первой фазы (BaB, Diosa).\
 **Ping** - прыжок с изменением высоты сверху-вниз для второй фазы/однофазных елементов. (BaB, Diosa).\
@@ -847,7 +847,7 @@ Barra а Barra прыжки:\
 > 2\. Ot-Yang Perezoso = только кисть держится за E\
 > Ot-Yang-Perezoso Goon = плечо полностью на второй половинке E-системы (без Goon положение ног относительно стойки изменится, они будут там же где и плечо)
 
-Barra а Barra прокруты:\
+Barra a Barra прокруты:\
 1\) Основная или вторая фаза:\
 **Neutrino** - прокрут через угол турника в сторону Por Dentro.\
 **Apophenia** - Neutrino для спадов с высоких положений через Anti версию.\

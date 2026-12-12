@@ -24,7 +24,7 @@ I Быстрые доп.фазы.
 > [2. Маховые доп.фазы из упора в упор / из упора в вис](bl5.md#2-makhovye-dop-fazy-iz-upora-v-upor-iz-upora-v-vis)\
 > [3. Polea и иные](bl5.md#3-poleynye-i-inye)\
 > [4. Nivelada доп.фазы (при выполнении Vetka)](bl5.md#4-niveladnye-dop-fazy-pri-vypolnenii-vetka)\
-> [5. Barra а Barra доп.фазы](bl5.md#5-barra-a-barra-dop-fazy)
+> [5. Barra a Barra доп.фазы](bl5.md#5-barra-a-barra-dop-fazy)
 
 [II Медленные доп.фазы.](bl5.md#medlennye-dop-fazy)
 
@@ -303,7 +303,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 
 **Yoyos** - выступают в качестве доп.фазы для элементов Vetka/Globo.
 
-### 5. Barra а Barra доп.фазы: {#5-barra-a-barra-dop-fazy}
+### 5. Barra a Barra доп.фазы: {#5-barra-a-barra-dop-fazy}
 
 **Pinzas** - прокрут вокрут стойки без поворота тела вокруг оси в сторону болта (двойной Pinzas - Doble Pinzas).\
 **Anti Pinzas** - прокрут вокрут стойки без поворота тела вокруг оси в сторону от болта (двойной Anti Pinzas - Anti Doble Pinzas).\
@@ -339,7 +339,7 @@ Pies/**Pies 180/Pies 360/Pies 540/Pies 720/Pies** 900/Pies 1080 - прыжок �
 > \- [*Inframundo-Y/otros*](bl4p40.md)*, для и Y-Yoyos, с учетом предыдущих групп Yoyos*\
 > \- [Ultrabone/Yoyo H](bl4p36.md)
 
-> 2\. Barra а Barra доп.фазы работающие моды (без учета модов положений):\
+> 2\. Barra a Barra доп.фазы работающие моды (без учета модов положений):\
 > Adelante, Ambar/Rev, Otro, Brema, Maestro, прокрут и перехваты доп. фазы, BaB прыжки, BaB прокруты, 180/360/540, Bibik, Clave, Kitsune
 
 ### I Медленные доп.фазы. {#i-medlennye-dop-fazy}
