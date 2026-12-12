@@ -389,7 +389,7 @@ Knot on the left arm (can be the main or the secondary one):\
 
 ———————————-———
 
-Artico is an element. There is no Artico knot, only the following versions:\
+Artico - an element. There is no Artico knot, only the following versions:\
 **Artico-C** - the left arm, with both legs to the left of it (only in the two-arm version for asymmetric elements).\
 **Artico-K** - both legs lie on the bar and over the left arm, which holds the bar and passes to the right of the legs.\
 **Artico-K Badle** - the right leg lies on the bar, and over it the left arm holds the bar and passes on the inner side of the right leg, over which the left leg lies on the bar.\
