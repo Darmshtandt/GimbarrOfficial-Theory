@@ -64,7 +64,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -101,8 +101,8 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 ### Subgroup Muerto Semimortal {#podgruppa-muerto-semimortal}
 
 ● subgroup Muerto Semimortal - put-take in back hang:\
-\- series Muerto Semimortal. Subseries as Semimortal en Muerto (in progress), Semimortal de Muerto (in progress) and Muerto Semimortal (in progress).\
-\- series Muerto Semimortal Adelante. Subseries as Semimortal Adelante en Muerto (in progress), Semimortal Adelante de Muerto (in progress) and Muerto Semimortal Adelante (in progress).
+\- series Muerto Semimortal. Subseries as Semimortal en Muerto , Semimortal de Muerto and Muerto Semimortal .\
+\- series Muerto Semimortal Adelante. Subseries as Semimortal Adelante en Muerto , Semimortal Adelante de Muerto and Muerto Semimortal Adelante .
 
 > applicable rules/schemes:\
 > 1\. Status ones relative to Zuela (i.e. legs in Zuela are analogous to statuses; In-Zuelas, for example, = Zuelas, but one leg is supinated on 180, etc., by the Satan status scheme) work\
@@ -144,7 +144,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -223,7 +223,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *applicable mods: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> *applicable mods: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -258,10 +258,10 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 ### Subgroup Muerto Quinta {#podgruppa-muerto-quinta}
 
 ● subgroup Muerto Quinta - circle without touching in back hang:\
-\- series Muerto Quinta. Unique names: AG names. Subseries as Quinta en Muerto (in progress), Quinta de Muerto (in progress) and Muerto Quinta (in progress).\
-\- series Muerto Weiler. Unique names: AG names. Subseries as Weiler en Muerto (in progress), Weiler de Muerto (in progress) and Muerto Weiler (in progress).\
-\- series Muerto Mednov. Unique names: AG names. Subseries as Mednov en Muerto (in progress), Mednov de Muerto (in progress) and Muerto Mednov (in progress).\
-\- series Muerto Kudrya. Unique names: AG names. Subseries as Kudrya en Muerto (in progress), Kudrya de Muerto (in progress) and Muerto Kudrya (in progress).
+\- series Muerto Quinta. Unique names: AG names. Subseries as Quinta en Muerto , Quinta de Muerto and Muerto Quinta .\
+\- series Muerto Weiler. Unique names: AG names. Subseries as Weiler en Muerto , Weiler de Muerto and Muerto Weiler .\
+\- series Muerto Mednov. Unique names: AG names. Subseries as Mednov en Muerto , Mednov de Muerto and Muerto Mednov .\
+\- series Muerto Kudrya. Unique names: AG names. Subseries as Kudrya en Muerto , Kudrya de Muerto and Muerto Kudrya .
 
 > *applicable rules/schemes:*\
 > *1.* SCHEME for turns in group Semimortal/Quinta:\
@@ -301,7 +301,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> *applicable mods: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> *applicable mods: en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -377,7 +377,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -414,8 +414,8 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 ### Subgroup Muerto Endo/Stalder {#podgruppa-muerto-endo-stalder}
 
 ● subgroup Muerto Endo/Stalder - «put-take without touching» in back hang:\
-\- series Muerto Endo. Unique names: AG names. Subseries as Endo en Muerto (in progress), Endo de Muerto (in progress) and Muerto Endo (in progress).\
-\- series Muerto Stalder. Unique names: AG names. Subseries as Stalder en Muerto (in progress), Stalder de Muerto (in progress) and Muerto Stalder (in progress).
+\- series Muerto Endo. Unique names: AG names. Subseries as Endo en Muerto , Endo de Muerto and Muerto Endo .\
+\- series Muerto Stalder. Unique names: AG names. Subseries as Stalder en Muerto , Stalder de Muerto and Muerto Stalder .
 
 > applicable rules/schemes:\
 > 1\. In Tjeretas only one-leg default knots for the leg in the L-sit; Supremo does not work.\
@@ -456,7 +456,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -495,11 +495,11 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 ● subgroup Adler - thread-through with a rise to handstand:\
 \- series Adler ([vk.cc/cT2Bps](https://vkvideo.ru/video-16030035_456245745)). Unique names: AG names\
 \- series Adler en Flor ([vk.cc/cT2Btd](https://vkvideo.ru/video-16030035_456245756)). Unique names: AG names\
-\- series Krasnyanskaya (in progress). Unique names: AG names\
-\- series Belikov (in progress). Unique names: AG names\
+\- series Krasnyanskaya . Unique names: AG names\
+\- series Belikov . Unique names: AG names\
 \- series Köste ([vk.cc/cT2BrT](https://vkvideo.ru/video-16030035_456245757)). Unique names: AG names\
-\- series Rofl Köste (in progress). Unique names: AG names\
-\- series Köste Adelante (in progress). Unique names: AG names
+\- series Rofl Köste . Unique names: AG names\
+\- series Köste Adelante . Unique names: AG names
 
 > applicable rules/schemes:\
 > 1\. In Tjeretas only one-leg default knots for the leg in the L-sit; Supremo does not work.\
@@ -540,7 +540,7 @@ Standard names in the group: Semimortal, Quinta. Subgroups:
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Hoja,* Sincope, Suicida, Mini-giros, *Zuela, Asya,* Tana, *Vuelo, Flint, Arco.*
 
-> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540 etc., V, Wide, Adelante.*
+> applicable mods: *en X, en XX, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Talon, Peligroso, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), X (turn), Y (turn), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops and rolls, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, Switch, Candy, Brema, 180/360/540/720/900/1080, V, Wide, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\

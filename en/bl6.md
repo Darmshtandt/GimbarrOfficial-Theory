@@ -79,10 +79,10 @@ Mods, as additional conditions, are derived by certain criteria, which vary and 
 **Ben C** - the main arm behind the bar, crossed under the secondary one. The main arm passes between the hand and the upper arm of the secondary one, and its hold is beyond the hand.\
 Fallen flags on the secondary arm can be added to en Ben X and Ben C (not to be confused with the M-Ben X/C versions). For versions with fallen flags on the secondary arm the definitions are kept (lowering into a hang gives the corresponding holds)\
 Unique versions with M fallen flags on the secondary arm:\
-**M-Ben X (U-Ben X, etc.)** - the main arm behind the bar, crossed behind the upper arm, under the secondary one. It passes from the outer side relative to the hand to the inner side between the upper arm and the hand, and holds behind the upper arm.\
-**M-Ben C (U-Ben C, etc.)** - the main arm behind the bar, with the arms crossed, passes between the hand and the upper arm of the secondary one and holds behind the upper arm, above it.\
-**M-X (U-X, etc.)** - the main arm crossed with the secondary arm in a fallen flag, hold behind the upper arm, the main arm under the secondary one. U-X in this case is written only like this in the abbreviated form, so as not to confuse it with X-Ultra - Ultra with a turn. Also works with Re- supports.\
-**M-C (U-C, etc.)** - the main arm crossed with the secondary arm in a fallen flag, hold behind the upper arm, the main arm over the secondary one. Also works with Re- supports.
+**M-Ben X/U-Ben X/Dorr-Ben X/W-Ben X** - the main arm behind the bar, crossed behind the upper arm, under the secondary one. It passes from the outer side relative to the hand to the inner side between the upper arm and the hand, and holds behind the upper arm.\
+**M-Ben C/U-Ben C/Dorr-Ben C/W-Ben C** - the main arm behind the bar, with the arms crossed, passes between the hand and the upper arm of the secondary one and holds behind the upper arm, above it.\
+**M-X/U-X/Dorr-X/W-X** - the main arm crossed with the secondary arm in a fallen flag, hold behind the upper arm, the main arm under the secondary one. U-X in this case is written only like this in the abbreviated form, so as not to confuse it with X-Ultra - Ultra with a turn. Also works with Re- supports.\
+**M-C/U-C/Dorr-C/W-C** - the main arm crossed with the secondary arm in a fallen flag, hold behind the upper arm, the main arm over the secondary one. Also works with Re- supports.
 
 > 1\. All versions of crosses (except the unique versions in fallen flags) are written for the hang. For other positions they are determined by moving from them into the hang without turns and without releasing the hands (except Exodo and similar, where it is judged relative to the position itself without moving into the hang). For Rambo and its mixed versions there is Troncha; a cross in the other direction in them is named via Cerca (an element can use both Cerca and en X, depending on the main arm)\
 > 2\. In elements where a cross is possible both at the start and at the end, en X, en XX, etc. for the starting position are written as X, XX, etc. before the main name of the element (there are exceptions where X can mean a turn in the first phase; for the first phase, de X is given after the add-phase but before the main name)
@@ -139,11 +139,7 @@ Unique versions with M fallen flags on the secondary arm:\
 **Barra a Barra E Inverso**\
 **Aside**\
 **Aside E**\
-Diosa holds (in progress)\
-\- **Diosa**\
-**-** **Criosa** (unique for Diosa en Cripta)\
-**-** **Dingo** (unique for Paleta en Diosa Contrado)\
-**- Diego** (unique for Y-Paleta en Diosa Apocalipsis)
+Diosa/**Criosa** (unique for Diosa en Cripta)/**Dingo** (unique for Paleta en Diosa Contrado)/**Diego** (unique for Y-Paleta en Diosa Apocalipsis) - Diosa holds
 
 > 1\. SCHEME for Aside:\
 > Aside means that we take a hold on the Barra a Barra system, where it changes due to interaction with the low bar, which goes into the vertical post of the high bar that we hold with a corner hold\
@@ -369,7 +365,7 @@ The standard variant has no name.\
 
 The right arm is the main one:\
 **Status** - the left leg on the bar.\
-**Status-C** (only in the two-arm version for asymmetric elements) - the left arm, with the left leg to the left of it.
+**Status-C** - the left arm, with the left leg to the left of it (only in the two-arm version for asymmetric elements).
 
 > 1\. -C is used in asymmetric elements (i.e. the arms differ: for example, there is a main and a secondary arm, or different grips on the arms in an element without a main arm, or different mods on the arms, etc.). It means the status knot is not between the arms, on the side of the secondary arm (between the arms is the default). Note that in Larva it works the other way round, and this is fixed in the scheme in the Olimpo/Artico group. If there is one arm or the element is symmetric, -C is not used. Pronto and K are used. Pronto/K and -C can exist in one element if the main arm and both the main and the secondary arms are crossed with the status knot.\
 > If the element is symmetric and both arms are crossed with the leg, we use Prontos/Ks\
@@ -394,7 +390,7 @@ Knot on the left arm (can be the main or the secondary one):\
 ———————————-———
 
 Artico is an element. There is no Artico knot, only the following versions:\
-**Artico-C** (only in the two-arm version for asymmetric elements) - the left arm, with both legs to the left of it.\
+**Artico-C** - the left arm, with both legs to the left of it (only in the two-arm version for asymmetric elements).\
 **Artico-K** - both legs lie on the bar and over the left arm, which holds the bar and passes to the right of the legs.\
 **Artico-K Badle** - the right leg lies on the bar, and over it the left arm holds the bar and passes on the inner side of the right leg, over which the left leg lies on the bar.\
 **Artico-P** - both legs lie on the bar and over the left arm, which holds the bar and passes to the left of the legs.\
@@ -478,7 +474,7 @@ Karcilla and Parcilla also work in the same way as the variant on the bar, but t
 
 **Calmar** - Candado + status (looking relative to the arm on which the Candado lies)\
 By default the status is between the hands (without any crosses).\
-**Badle** (in Calmar, added to Calmar) - the status only over the Candado leg (and not over the whole construction Candado leg + arm). As in the regular version, by default the status is between the hands.
+Calmar Badle - the status only over the Candado leg (and not over the whole construction Candado leg + arm). As in the regular version, by default the status is between the hands.
 
 > 1\. The -C/-K/-P versions for the status work exactly as in regular statuses (and they apply relative to the whole construction Candado leg + arm in the default statuses, and relative to the arm in Badle). So there are 4 versions with a regular Calmar: default/-C/-K/-P; and likewise 4 versions with Badle: default/-C/-K/-P\
 > 2\. When writing Calmar, Anti/Espiral/Ivanich/Ambivalencia (only one-leg knots are possible) apply to the Candado without changing the status. Supremo swaps the legs, so in Calmar Supremo the Candado changes to Candado Supremo, and the status to status Supremo (looking relative to the arm on which the Candado lies)\
@@ -794,7 +790,7 @@ If a roll has no name, but there is a name for the analogous regrip (i.e. with r
 
 ### ● Group III. Adding rotation around the horizontal/vertical axis, as well as changing the character of the movement's tempo: {#iii-gruppa-dobavlenie-vraschenia-po-gorizontalnoy-vertikalnoy-osi-a-takzhe-izmen}
 
-**180**/**360**/**540**, etc. - a movement mod, adding rotation around the horizontal/vertical axes. In some elements 180 or other numbers can be the default and are not written.\
+**180**/**360**/**540**/720/900/1080 - a movement mod, adding rotation around the horizontal/vertical axes. In some elements 180 or other numbers can be the default and are not written.\
 **Side** - a movement mod, performing the movement sideways relative to the bar. In giant circles it means performing sideways. Also works as a position mod that makes the position a side one.
 
 > Side as a condition applies to the following distinguished groups of positions:\
@@ -843,7 +839,7 @@ Barra a Barra hops:\
 **Pong** - a hop with a change of height from bottom to top for the second phase/one-phase elements (BaB, Diosa).\
 **Ying** - a hop between the halves in the E system, for the first phase.\
 **Yang** - a hop between the halves in the E system, for the second phase or one-phase elements.\
-**Ot-** (Cas/Mon/Ping/Pong/Ying/Yang) - a hop with the irregular side (back first).
+**Ot**-Cas/Ot-Mon/Ot-Ping/Ot-Pong/Ot-Ying/Ot-Yang - a hop with the irregular side (back first).
 
 > 1\. Formula:\
 > One-phase: BaB hold + element + Ping/Pong + regrip + BaB hold\
@@ -857,7 +853,7 @@ Barra a Barra rolls:\
 **Apophenia** - Neutrino for drops from high positions via the Anti version.\
 **Pareidolia** - a roll through the corner of the bar towards Esquina.\
 **Manticore** - a roll through the corner of the bar towards Aside. For other Aside versions, the name of the Aside hold is added without Aside (Por Dentro, Esquina, etc.). If we do it the other way round, from Aside towards Aside E, E is added as well.\
-Cascada in the case of landing back first = Anti Cascada (unique).\
+Anti Cascada (unique) = Cascada in the case of landing back first.\
 2\) First phase in two-phase ones:\
 **Dementor** - Manticore for the first phase.\
 **Afuera** - Pareidolia for the first phase.\
@@ -877,21 +873,20 @@ Cascada in the case of landing back first = Anti Cascada (unique).\
 
 Scheme for leg movement modifiers:\
 **One-phase:**\
-1\. en Loto - Loto for the whole element.\
-1.1= + -Cerca, if the opposite leg is on top.\
-2\. Bibik - tie into Loto (hereinafter Lt)\
-2.1= + -Cerca, if the placement is in Loto Cerca (hereinafter Lt-C)\
-3\. Clave - untie Lt-C + tie Lt.\
-3.1= + -Cerca, if untie Lt + tie Lt-C.
+en Loto - Loto for the whole element.\
+en Loto-Cerca - Loto for the whole element, the opposite leg is on top.\
+Bibik - tie into Loto (hereinafter Lt)\
+Bibik-Cerca - tie into Loto Cerca (hereinafter Lt-C)\
+Clave - untie Lt-C + tie Lt.\
+Clave-Cerca - untie Lt + tie Lt-C.
 
 en Lyso - Lyso for the whole element. Loto with the upper leg pushed further inside\
 Kitsune - change of Lyso to Loto (a different one).\
 Kitsune Cerca - change of Lyso to the same Loto. Must include a full untie, not just sticking out the toe.\
 **Two-phase:**\
 1\. en Loto/Loto-Cerca= both phases in the specified leg states.\
-2\. leg mod BEFORE the name of the element = mod in the 1st phase.\
-3\. leg mod AFTER the name of the element = mod in the 2nd phase.\
-\------------—\
+2\. leg mod BEFORE the name of the element=mod in the 1st phase.\
+3\. leg mod AFTER the name of the element=mod in the 2nd phase.-----------—\
 en Loto-Cerca - the opposite leg in Loto on top in Nivelada (for elements with Nivelada)\
 Bibik-Cerca - folding into Loto-Cerca, and:\
 (for Yoyo always, in other cases when there are two Loto mods).\

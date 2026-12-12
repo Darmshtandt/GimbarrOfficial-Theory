@@ -9,7 +9,7 @@ source: "https://vk.ru/@gimbarrofficial-bl4p3"
 
 **Vuelos** (transfers and releases) - a group of elements where the main movement is a transfer over the bar, with or without a giant circle, with or without a salto into a hook, and also a salto release.
 
-Standard names: Vuelo del L (in progress), Vuelo del dismount name, Vuelo del dismount name Arriba.
+Standard names: Vuelo del L , Vuelo del dismount name, Vuelo del dismount name Arriba.
 
 Subgroups:
 
@@ -21,7 +21,7 @@ Subgroups:
 
 ● subgroup «transfers over the bar».\
 \- series transfers over the bar on the forward swing. Subseries as versions in hang, from back hang, into back hang, from back hang into back hang, and into supports. Unique names: AG names.\
-\- series transfers over the bar on the backward swing. Subseries as versions in hang, from back hang, into back hang, from back hang into back hang, and into supports. Unique names: Epsilon (unique for Sapo Vuelo del L) (in progress), AG names.\
+\- series transfers over the bar on the backward swing. Subseries as versions in hang, from back hang, into back hang, from back hang into back hang, and into supports. Unique names: Epsilon (unique for Sapo Vuelo del L) , AG names.\
 \- series transfers over the bar from supports. Subseries as versions frontal, from behind-the-back supports, into back hang, and from behind-the-back supports into back hang. Unique names: AG names.\
 \- series Flintpies over the bar. Subseries as versions on the forward swing, on the backward swing and from supports.
 
@@ -74,7 +74,7 @@ Subgroups:
 
 > *applicable add-phases: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea add-phases (in Escuadra), Descender, Tenin, Deitor.*
 
-> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc.., Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
+> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Brema, V, Wide, Japones, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -129,7 +129,7 @@ Subgroups:
 > Mortal a 180 = half twist after the salto part\
 > 2\. Back a/front a in Acros now work via Hornet a/Claro a\
 > 3\. Element of group Semimortal/Quinta + dismount name = the name of the dismount from this circle, only part of the element serves as an add-phase (half a circle). For example: Endocatapulta.\
-> 4\. Saltos with mod 180/360/540, etc. are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.\
+> 4\. Saltos with mod 180/360/540/720/900/1080 are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.\
 > 5\. SCHEME for Vuelpie:\
 > 1\) Pies + degrees (180,360,540, etc.) - hop from the backs of the knees to the backs of the knees on the backward swing (back of the head first) with a turn\
 > 2)Vuelpies - Pies with a changed initial position and a movement over oneself/behind-the-back hook\
@@ -178,7 +178,7 @@ Subgroups:
 
 > *applicable add-phases: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea add-phases (in Escuadra), Descender, Tenin, Deitor.*
 
-> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc.., Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
+> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Arriba, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Adelante.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -287,11 +287,11 @@ Subgroups:
 > 2\) To Salida the name of the default hang salto is added = Salida de with a salto with the twist side as in the given element (salto forward/backward)\
 > 3\) If we do it with a step forward, we write Adelante. For example: Salida de Catapulta Adelante (front salto forward from the feet off the bar)\
 > 7\. If we do a salto (or part of it) into some support, we write the salto name + the name of the support we did it into. Exceptions: series Mortal Kit and Mortal Tarzan, where such things are named via the names of hops and regrips (but if a salto mod appears, the scheme described above works).\
-> 8\. Saltos with mod 180/360/540, etc. are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
+> 8\. Saltos with mod 180/360/540/720/900/1080 are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
 
 > *applicable add-phases: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Polea add-phases (in Escuadra), Descender, Tenin,* Guerillera,* Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc.., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
+> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Pod, Y, Arc, Sapo, Full, X, Toma, Mexicana, Biblia, Silencia, Cicada, Vertical, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, Geo, all regrips, rolls add-phases, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Brema, Sibaris, Maestro, Side, BaB hops, BaB rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Adelante, Inverso.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\

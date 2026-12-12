@@ -47,7 +47,7 @@ I Fast add-phases.
 **Shadow** - an add-phase; denotes a hop on a swing (Fly by default) from a hang into a back hang/Kidoflor/behind-the-back Estaticos/Cobra or a behind-the-back support/behind-the-back low fallen flag.\
 **Lux** - an add-phase; denotes a hop on a swing (Fly by default) from a back hang/Kidoflor/Cobra into a hang or into Escuadra/Gan/Uni hang with a knot/Tensor/Estaticos/support/low fallen flag.\
 **Kamala** - an add-phase/element; denotes a hop on a forward swing (Fly by default) with a 180 turn from a back hang/Kidoflor/Cobra into a hang or into Escuadra/Gan/Uni hang with a knot/Tensor/Estaticos/support/low fallen flag. A unique version of Lux.\
-**Pies + degrees (180, 360, 540, etc.)** - a jump from knee hang to knee hang on a backward swing (back of the head first) with a turn. Used in the groups Acros, Vuelos, Mini-Vuelos, Demonios (only for 4), Yoyo Medio, Rio/Rompe Brazo (only for Rompe Brazo), Uno/Alemana (for Medio Ungan).\
+**Pies/Pies 180/Pies 360/Pies 540/Pies 720/Pies 900/Pies 1080** - a jump from knee hang to knee hang on a backward swing (back of the head first) with a turn. Used in the groups Acros, Vuelos, Mini-Vuelos, Demonios (only for 4), Yoyo Medio, Rio/Rompe Brazo (only for Rompe Brazo), Uno/Alemana (for Medio Ungan).\
 **Vuelpies** - Pies with/without a changed starting position (hang by default) and a movement over yourself/behind-the-back hook. Used in the groups Acros, Vuelos, Mini-Vuelos, Demonios (only for 4), Yoyo Medio, Rio/Rompe Brazo (only for Rompe Brazo), Uno/Alemana (for Medio Ungan).\
 **Flintpies** - Pies with/without a changed starting position (hang by default) and a movement in front of yourself. Used in the groups Acros, Vuelos, Mini-Vuelos, Demonios (only for 4), Yoyo Medio, Rio/Rompe Brazo (only for Rompe Brazo), Uno/Alemana (for Medio Ungan).
 
@@ -95,7 +95,7 @@ I Fast add-phases.
 > When starting from a mixed M position, we add the position. When performed around the other arm, we add Otro. In case of a regrip or a turn in the other direction, we add them. In cases without a turn, we write M-Ole, etc.
 
 **Tapia** - element/add-phase. Element: a cut from Estey into Sentadoestey. Add-phase: a cut from supports (Estey by default) into supports/low fallen flags. Both versions go between the hands.\
-**11** (fast version) - an add-phase; from Sentadoestey, a behind-the-back drop-half circle backward into supports/low fallen flags/Escuadra/Gan/Uni hang with a knot/Kidoflor/Tensor/Tensor Estaticos.\
+**11** - In the fast version an add-phase; from Sentadoestey, a behind-the-back drop-half circle backward into supports/low fallen flags/Escuadra/Gan/Uni hang with a knot/Kidoflor/Tensor/Tensor Estaticos.\
 **Guerillera** - an add-phase; from a no-hands Zuela, a step down into a knee hang/sit.
 
 > If we do Guerillera from one bar to another, we write the names of the BaB hops Pong, Cas, Ying
@@ -226,15 +226,15 @@ I Fast add-phases.
 
 > Name of the starting position + Reverso = the add-phase is done from this position
 
-**Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin** (**Crisally/Scotch/Yoyo Gan/Enigma/Trump/Aquario/Loco/Aspire/Prime/Trupper Inverso)** - add-phases; a transition from Nivelada into Escuadra/Gan/Uni hang with a knot/Kidoflor/Estaticos.\
-**Tenin (Yoyo Tensor Inverso)** - an add-phase; a transition from Nivelada into Tensor/Tensor Estaticos.\
-**Descender** (fast version) - an add-phase; a drop from supports (Anclado by default) into Tensor/Tensor Estaticos, e.g. into Cubase, Zeus, etc.\
-**Zeus** (fast version) - an add-phase; from Sentadoestey, a forward drop into Rambo. A unique version of Descender. There is also an element with the same name.\
-**Ascender** (fast version) - an add-phase; a pull-up on one/two arms.
+**Crin/Scin/Ganin/Enin/Trin/Aqin/Locin/Aspin/Prin/Truppin/Crisally Inverso/Scotch Inverso/Yoyo Gan Inverso/Enigma Inverso/Trump Inverso/Aquario Inverso/Loco Inverso/Aspire Inverso/Prime Inverso/Trupper Inverso** - add-phases; a transition from Nivelada into Escuadra/Gan/Uni hang with a knot/Kidoflor/Estaticos.\
+**Tenin** - (short for Yoyo Tensor Inverso) an add-phase; a transition from Nivelada into Tensor/Tensor Estaticos.\
+**Descender** - In the fast version an add-phase; a drop from supports (Anclado by default) into Tensor/Tensor Estaticos, e.g. into Cubase, Zeus, etc.\
+**Zeus** - (fast version) an add-phase; from Sentadoestey, a forward drop into Rambo. A unique version of Descender. There is also an element with the same name.\
+**Ascender** - In the fast version an add-phase; a pull-up on one/two arms.
 
-**Arin (Arteria Inverso)** - an add-phase; a transition from Nivelada Silencia into Escuadra/Gan/Uni hang with a knot/Kidoflor/Estaticos.\
+**Arin** - (short for Arteria Inverso) an add-phase; a transition from Nivelada Silencia into Escuadra/Gan/Uni hang with a knot/Kidoflor/Estaticos.\
 **Deitor** - an add-phase; "part of Demonio" into Kidoflor. For versions from other positions, we write according to the Aitor grid (Deitor is written instead of Aitor). For example: B-Deitor, Cris-Deitor.\
-**Aitor** - an add-phase; "part of Inframundo" without Nivelada, with a one-arm transition into Escuadra/Gan/Uni hang with a knot/Kidoflor/Tensor/Tensor Estaticos. Roll-downs/regrips are not done in Aitor, only Aitor from roll-down/regrip Yoyos (the movement at the beginning, in Cobra). The Aitor (and Deitor) grid (unique names are written in full with a hyphen before Aitor/Deitor. For example: Gaviota-Aitor = from Gaviota):\
+**Aitor** - an add-phase; "part of Inframundo" without Nivelada, with a one-arm transition into Escuadra/Gan/Uni hang with a knot/Kidoflor/Tensor/Tensor Estaticos. Roll-downs/regrips are not done in Aitor, only Aitor from roll-down/regrip Yoyos (the movement at the beginning, in Cobra). The Aitor (and Deitor) grid (unique names are written in full with a hyphen before Aitor/Deitor. For example: Gaviota-Aitor= from Gaviota):\
 **Scr-Aitor** = from Scrable\
 **B-Aitor** = from Boomerang\
 **Cr-Aitor** = from Yoyo Cristo\
@@ -344,7 +344,7 @@ I Fast add-phases.
 
 ### II Slow add-phases. {#i-medlennye-dop-fazy}
 
-1. **Ascender** (slow version) - an add-phase; a pull-up on one/two arms. Ascender on one arm with setting a flag with the second arm - Ascender Anclado (an element of the [Satan/Kit](bl4p5.md) group)
+1. **Ascender** - In the slow version an add-phase; a pull-up on one/two arms. Ascender on one arm with setting a flag with the second arm - Ascender Anclado (an element of the [Satan/Kit](bl4p5.md) group)
 
 > *Rules/schemes that apply:*\
 > *1. Element groups where the add-phases above are used:*\
@@ -360,8 +360,8 @@ I Fast add-phases.
 > 2\. Mods that work for Ascender (slow version) (not counting position mods):\
 > X/Y, Otro, Maestro, Necroid/Penta/Tau/Zen
 
-2. **Descender** (slow version) - an add-phase; a step down from supports into Tensor/Tensor Estaticos.\
-   **18** (slow version of Zeus) - an add-phase; from Sentadoestey (by default), a forward step down into Rambo/Tensor with a roll-out of the shoulder/shoulders. A unique version of Descender.
+2. **Descender** - In the slow version an add-phase; a step down from supports into Tensor/Tensor Estaticos.\
+   **18** - In the slow version (Zeus) an add-phase; from Sentadoestey (by default), a forward step down into Rambo/Tensor with a roll-out of the shoulder/shoulders. A unique version of Descender.
 
 > *Rules/schemes that apply:*\
 > *1. Element groups where the add-phases above are used:*\
@@ -374,7 +374,7 @@ I Fast add-phases.
 > 2\. Mods that work for Descender (slow version) and 18 (not counting position mods):\
 > X/Y, Otro, Maestro
 
-3. **11** (slow version) - an add-phase; from Sentadoestey, a behind-the-back drop-half circle backward into a lower position.
+3. **11** - In the slow version an add-phase; from Sentadoestey, a behind-the-back drop-half circle backward into a lower position.
 
 > *Rules/schemes that apply:*\
 > *1. Element groups where the add-phases above are used:*\
@@ -406,8 +406,8 @@ I Fast add-phases.
 > X/Y, Otro, Maestro
 
 4. **Bandera Polea a Fuerza** - an add-phase; from Bandera, a slow lowering into Escuadra/Gan/Uni hang with a knot/Tensor/Estaticos.\
-   **Crin/Scin/Ganin/Enin** (**Crisally/Scotch/Yoyo Gan/Enigma Inverso) Freez** - add-phases; a transition from Nivelada into Escuadra/Gan/Uni hang with a knot/Estaticos.\
-   **Tenin (Yoyo Tensor Inverso) Freez** - an add-phase; a transition from Nivelada into Tensor/Tensor Estaticos.
+   **Crin Freez/Scin Freez/Ganin Freez/Enin Freez/Crisally Freez/Scotch Freez/Yoyo Gan Freez/Enigma Inverso Freez** - add-phases; a transition from Nivelada into Escuadra/Gan/Uni hang with a knot/Estaticos.\
+   **Tenin Freez** - (short for Yoyo Tensor Inverso Freez) an add-phase; a transition from Nivelada into Tensor/Tensor Estaticos.
 
 > *Rules/schemes that apply:*\
 > *1. Element groups where the add-phases above are used:*\

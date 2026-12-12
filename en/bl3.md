@@ -261,10 +261,9 @@ Unique names: from the Estaticos group.
 [![](https://sun9-70.vkuserphoto.ru/impg/CCBCz4FZzUZD-gpPUKb4iA5z0_TVrN-3_3eqaw/1LlCjhFyEiY.jpg?quality=90&proxy=1&sign=6dadbd5ca496426fdfb199e6dfe81244)](https://psv4.vkuserphoto.ru/s/v1/d2/TCNZJCBD_rfJbfwg30UW7EPa9IytbuguSwYOCAG_i2vjnIV7r5XZ4HHnprUrzuJA24A6i7N5xgnipVRCq-f21mUYDeN65Zt2VdHQqk0ZnfJiNOeKo1LbfyeOkN6qTApGmUd6EwI/video.mp4)\
 **Kit** - the unique name for Exs-Ancladas
 
-Unique names:\
-**- Gauter** (unique for Ex-Anclado)\
-**- Relo** (unique for Aida Anclado Re-Anclado (Aida applies to Anclado))\
-**- Strike** (unique for Anclado Candado).
+**Gauter** - unique for Ex-Anclado.\
+**Relo** - unique for Aida Anclado Re-Anclado (Aida applies to Anclado).\
+**Strike** - unique for Anclado Candado.
 
 > Mods that work for Anclado (flag) and similar (not counting mixed versions, where a mod can apply to a part of the position from another group):
 
@@ -293,9 +292,8 @@ Unique names:\
 **Faraon** - the unique name for Ex-Omega.
 
 **Maut** - a one-arm support on the upper arm with the hand holding closer to the body (relative to the frontal version) and the head pushed under the bar between the upper arm and the hand.\
-Unique names:\
-**- Opium** (unique for Slash Unic W)\
-**- Omega** (unique for M en Contrado).
+**Opium** - unique for Slash Unic W.\
+**Omega** - unique for M en Contrado.
 
 > Mods that work for fallen Anclado (flags) (not counting mixed versions, where a mod can apply to a part of the position from another group):
 
@@ -384,8 +382,7 @@ Unique names:\
 [![](https://sun1-55.vkuserphoto.ru/impg/tWLFWtk4q7YZzVKUkQibAdvTMY-t3eudceKzmA/bxxtIJM2gmY.jpg?quality=90&proxy=1&sign=4e73f613779bcbff76dff2c0b4cc4226)](https://psv4.vkuserphoto.ru/s/v1/d2/5AOtraS2-Y5N7N_3Fj4hYeC12OGTTA2h_ggc9nFbFv88krmHHczt5iDvcHNCYI4FCvbW9b1XwCYie9bs_huopXxjfZlwaoZ5wKpAswAKNPb5sd_uBRLS6rM_i2MEGBfVqf0DHmo/video.mp4)\
 **Flor XC** - the unique name for Ex-Rofl XC
 
-Unique names:\
-**- Nemesis** (unique for Flor en Contrado)
+**Nemesis** - unique for Flor en Contrado
 
 > Mods that work for the hang and its variants (not counting mixed versions, where a mod can apply to a part of the position from another group):
 
@@ -431,8 +428,7 @@ Unique names:\
 **Codo** - a one-arm hang on the forearm (without the hand holding).
 
 **Dorr** - a one-arm hang on the forearm with the hand holding farther from the body (relative to the frontal version).\
-Unique names:\
-**- Giradedos** (unique for Ex-Criptadorr).
+**Giradedos** - unique for Ex-Criptadorr.
 
 > Low fallen Anclado (flags) (not counting mixed versions, where a mod can apply to a part of the position from another group):
 

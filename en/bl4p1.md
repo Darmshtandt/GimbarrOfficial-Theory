@@ -27,7 +27,7 @@ Standard names in the group: Soles, Stucker. Subgroups:
 
 > *applicable add-phases: Suicida.*
 
-> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 etc..*, Azamat, In-Out for Zuela in Suicida.*
+> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540*/720/900/1080, Azamat, In-Out for Zuela in Suicida.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -63,7 +63,7 @@ Standard names in the group: Soles, Stucker. Subgroups:
 
 > *applicable add-phases: Suicida.*
 
-> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 etc..*, Azamat, In-Out for Zuela in Suicida.*
+> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540*/720/900/1080, Azamat, In-Out for Zuela in Suicida.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -94,9 +94,9 @@ Standard names in the group: Soles, Stucker. Subgroups:
 ### Subgroup Stucker {#podgruppa-stucker}
 
 ● subgroup Stucker - turns from/into a giant circle, with and without hops:\
-\- series Stucker. Unique names: Tribi (unique for Uni Stucker) ([vk.cc/cT2Aj5](https://vkvideo.ru/video-16030035_456245741)), Tesla (unique for Stucker Inverso de Uni a Tribi) (in progress), Sol a Sol (unique for Ogran Stucker Supra) ([vk.cc/cSXAHn](https://vkvideo.ru/video-16030035_456245638)), Teta (unique for Stucker Inverso 360) ([vk.cc/cTvYho](https://vkvideo.ru/video-16030035_456244997)) + AG names. Subseries as Stucker ([vk.cc/cSXnLU](https://vkvideo.ru/video-16030035_456245538)), Stucker de Florsoles/Florlunas (in progress) and Stucker en Florsoles/Florlunas (in progress).\
-\- series Stucker en Soles/Lunas Muertos. Unique names: AG names. Subseries as Stucker en Soles/Lunas Muertos (in progress) and Stucker en Florsoles/Florlunas Muertos (in progress).\
-\- series Stucker de Soles/Lunas Muertos. Unique names: Specter (unique for Anti Stucker 360 de Lunas Muertos) (in progress) + AG names. Subseries as Stucker de Soles/Lunas Muertos (in progress) and Stucker de Florsoles/Florlunas Muertos (in progress).
+\- series Stucker. Unique names: Tribi (unique for Uni Stucker) ([vk.cc/cT2Aj5](https://vkvideo.ru/video-16030035_456245741)), Tesla (unique for Stucker Inverso de Uni a Tribi) , Sol a Sol (unique for Ogran Stucker Supra) ([vk.cc/cSXAHn](https://vkvideo.ru/video-16030035_456245638)), Teta (unique for Stucker Inverso 360) ([vk.cc/cTvYho](https://vkvideo.ru/video-16030035_456244997)) + AG names. Subseries as Stucker ([vk.cc/cSXnLU](https://vkvideo.ru/video-16030035_456245538)), Stucker de Florsoles/Florlunas and Stucker en Florsoles/Florlunas .\
+\- series Stucker en Soles/Lunas Muertos. Unique names: AG names. Subseries as Stucker en Soles/Lunas Muertos and Stucker en Florsoles/Florlunas Muertos .\
+\- series Stucker de Soles/Lunas Muertos. Unique names: Specter (unique for Anti Stucker 360 de Lunas Muertos) + AG names. Subseries as Stucker de Soles/Lunas Muertos and Stucker de Florsoles/Florlunas Muertos .
 
 > *applicable rules/schemes:*\
 > 1\. SCHEME for Stucker:\
@@ -142,7 +142,7 @@ Standard names in the group: Soles, Stucker. Subgroups:
 
 > *applicable add-phases: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Suicida.*
 
-> *applicable mods: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops, BaB rolls of the first phase, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540 etc., V, Wide.*
+> *applicable mods: en X, en XX, C, CC, Asfixia, Ahorcado, New,* M-Ben X, M-Ben C, *M-X, M-C, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, Dedo, Diosa holds, BaB holds, Borde, Goon, Lanza, Divanza, Ex, K, Pronto, Azamat, Recto, Aida, Para, Full, Sapo, Vertical, Re, all knots including Loto and Yoga (status ones only for sit), Ambar, Rev, Otro, Geo, Onix,* Ab (Abbadon)*, Maestro, all rolls and regrips, all BaB hops, BaB rolls of the first phase, Side, Bibik, Clave, en Loto, en Lyso, Anti, Inverso, Kitsune, 180/360/540/720/900/1080, V, Wide.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -172,15 +172,15 @@ Standard names in the group: Soles, Stucker. Subgroups:
 ### Subgroup Florsoles {#podgruppa-florsoles}
 
 ● subgroup Florsoles - giant circles in hang and back hang at the same time:\
-\- series Florsoles (in progress). Unique names: Semibiblias (unique for Chalito Florsoles) (in progress).\
-\- series Florlunas (in progress).
+\- series Florsoles . Unique names: Semibiblias (unique for Chalito Florsoles) .\
+\- series Florlunas .
 
 > *applicable rules/schemes:*\
 > 1\. In subgroup Florsoles the main arm is the one in the ordinary hang. Grips and mods are set relative to it. For example: Chalito Florsoles (Florsoles, where the arm in back hang holds with the Chalito grip).
 
 > *applicable add-phases: Suicida.*
 
-> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540 etc..*, Azamat, In-Out for Zuela in Suicida.*
+> *applicable mods: en X, en XX, Big May, Big Ben, Cerca Big Ben, Rompededos, en Ben X, Ben C, Alivertades, Dedo, Goon, Diosa holds, Yoga, Geo, Maestro, Onix, Otro, all rolls and regrips, Side, all BaB hops and rolls, Bibik, Clave, en Loto, en Lyso, Kitsune,* 180/360/540*/720/900/1080, Azamat, In-Out for Zuela in Suicida.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\

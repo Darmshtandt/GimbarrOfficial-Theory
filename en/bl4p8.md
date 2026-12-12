@@ -55,13 +55,13 @@ Standard name in the group: 500. Subgroups:
 ### Subgroup Anclado 500 {#podgruppa-anclado-500}
 
 ● subgroup Anclado 500:\
-\- series Anclado 500 (in progress). Unique names: Hélice (unique for 500 en Contras) ([vk.cc/cr5JUq](https://vk.ru/video-16030035_162531842)), Diesel (unique for Anclado 500 Rompededos) (in progress).\
-\- series M-500. Unique names: Prometeo (unique for Omega 500) (in progress). Subseries as M-500 (in progress) and Ultra 500 (in progress).\
-\- series Estey 500 (in progress).\
-\- series Strike 500 (in progress).\
-\- series M-Strike 500. Subseries as M-Strike 500 (in progress) and Ultra 500 en Candado (in progress).\
-\- series Estey 500 en Candado (in progress).\
-\- series Aida 500 (in progress). Subseries as M-Aida 500 (in progress), Aida Estey 500 (in progress), Aida Strike 500 (in progress), Aida M-Strike 500 (in progress), Aida Estey 500 en Candado (in progress) and Maut 500 (in progress).
+\- series Anclado 500 . Unique names: Hélice (unique for 500 en Contras) ([vk.cc/cr5JUq](https://vk.ru/video-16030035_162531842)), Diesel (unique for Anclado 500 Rompededos) .\
+\- series M-500. Unique names: Prometeo (unique for Omega 500) . Subseries as M-500 and Ultra 500 .\
+\- series Estey 500 .\
+\- series Strike 500 .\
+\- series M-Strike 500. Subseries as M-Strike 500 and Ultra 500 en Candado .\
+\- series Estey 500 en Candado .\
+\- series Aida 500 . Subseries as M-Aida 500 , Aida Estey 500 , Aida Strike 500 , Aida M-Strike 500 , Aida Estey 500 en Candado and Maut 500 .
 
 > *applicable rules/schemes:*\
 > 1\. SCHEME for Anclado 500:\

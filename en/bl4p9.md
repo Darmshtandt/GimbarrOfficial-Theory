@@ -19,11 +19,11 @@ Standard name in the group: Desechable. Subgroups:
 
 ● subgroup Desechable:\
 \- series Desechable ([vk.cc/cr5K4u](https://vk.ru/video-16030035_456241996))\
-\- series Desechable Anclado. Subseries as Desechable Anclado (in progress), Desechable Otro-Anclado (in progress) and Desechable Anclados (in progress).\
-\- series Rambo Desechable (in progress). Unique names: Aracnido (unique for Gauter Desechable) ([vk.cc/cTAqbE](https://vkvideo.ru/video-16030035_456245951)).\
-\- series M-Desechable. Subseries as M-Desechable (in progress) and Ultra Desechable (in progress).\
-\- series Estey Desechable (in progress).\
-\- series Overchalito en Desechable (in progress). Unique names: Chalito en Desechable (unique for Overchalito en Desechable en Otro-Contra) (in progress), Azteca en Desechable (unique for Overchalito en Desechable en Otro-Omega) (in progress), Supercripta en Desechable (unique for Overchalito en Desechable en Otro-Aqua) (in progress), Berserk en Desechable (unique for Berserk Overchalito en Desechable) (in progress).\
+\- series Desechable Anclado. Subseries as Desechable Anclado , Desechable Otro-Anclado and Desechable Anclados .\
+\- series Rambo Desechable . Unique names: Aracnido (unique for Gauter Desechable) ([vk.cc/cTAqbE](https://vkvideo.ru/video-16030035_456245951)).\
+\- series M-Desechable. Subseries as M-Desechable and Ultra Desechable .\
+\- series Estey Desechable .\
+\- series Overchalito en Desechable . Unique names: Chalito en Desechable (unique for Overchalito en Desechable en Otro-Contra) , Azteca en Desechable (unique for Overchalito en Desechable en Otro-Omega) , Supercripta en Desechable (unique for Overchalito en Desechable en Otro-Aqua) , Berserk en Desechable (unique for Berserk Overchalito en Desechable) .\
 \- series Chocolate ([vk.cc/cT2D8J](https://vkvideo.ru/video-16030035_456245772)).
 
 > *applicable rules/schemes:*\
@@ -73,9 +73,9 @@ Standard name in the group: Desechable. Subgroups:
 
 ● subgroup Hassium:\
 \- series Hassium ([vk.cc/cSXz18](https://vkvideo.ru/video-16030035_456245609)).\
-\- series M-Hassium. Subseries as M-Hassium (in progress) and Ultra Hassium (in progress).\
-\- series Anclado Hassium (in progress).\
-\- series Estey Hassium (in progress).
+\- series M-Hassium. Subseries as M-Hassium and Ultra Hassium .\
+\- series Anclado Hassium .\
+\- series Estey Hassium .
 
 > *applicable rules/schemes:*\
 > *1. if the grip changes during the lift-over:*\
@@ -112,8 +112,8 @@ Standard name in the group: Desechable. Subgroups:
 ### Subgroup Zikkurat {#podgruppa-zikkurat}
 
 ● subgroup Zikkurat:\
-\- series Zikkurat (in progress)\
-\- series Zikkurat M (in progress)
+\- series Zikkurat \
+\- series Zikkurat M 
 
 > *applicable rules/schemes:*\
 > *1. if the grip changes during the lift-over:*\

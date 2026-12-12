@@ -20,9 +20,9 @@ Standard names in the group: EdP (Entrada de Pecho), EdE (Entrada de Espaldas). 
 \- series EdP ([vk.cc/cr16HH](https://vk.ru/video-16030035_162292674)). Unique names: Gallardo (unique for EdP en Cubitals en X) ([vk.cc/cTx3Up](https://vkvideo.ru/video-16030035_456245863)), Fantasma (unique for EdP Barra a Barra Inverso) ([vk.cc/cu71jF](https://vk.ru/video-16030035_456241650)), Kiddich (unique for Artico Entrada de Pecho en Seudos) ([vk.cc/cTGC9y](https://vkvideo.ru/video-16030035_456245955)).\
 \- series T-EdP ([vk.cc/cSXCBX](https://vkvideo.ru/video-16030035_456245675)). Unique names: Everest (unique for Uni Ascender T-EdP) ([vk.cc/d0hDZn](https://vkvideo.ru/video-16030035_456246229)), Abaleno (unique for Uni P-T EdP) ([vk.cc/d1Tr39](https://vkvideo.ru/video-16030035_456246339)).\
 \- series M-EdP (versions from fallen flags). Subseries as M-EdP ([vk.cc/cSXCAg](https://vkvideo.ru/video-16030035_456245673)) (from supports) and Ultra EdP ([vk.cc/cSXDD1](https://vkvideo.ru/video-16030035_456245712)) (from hangs).\
-\- series Anclado EdP ([vk.cc/cSXCx1](https://vkvideo.ru/video-16030035_456245671)). Unique names: Enger Esparta (Borde Anclado Uni Edp) (in progress).\
-\- series Esparta ([vk.cc/cSXqzZ](https://vkvideo.ru/video-16030035_456245557)). Unique names: Tyanka (unique for Esparta Semisentadoestey Supremo K) (in progress), Bisexual (unique for Y-Esparta) (in progress).\
-\- series M-Esparta. Subseries as M-Esparta (in progress) (from supports) and Ultra Esparta (in progress) (from hangs).\
+\- series Anclado EdP ([vk.cc/cSXCx1](https://vkvideo.ru/video-16030035_456245671)). Unique names: Enger Esparta (Borde Anclado Uni Edp) .\
+\- series Esparta ([vk.cc/cSXqzZ](https://vkvideo.ru/video-16030035_456245557)). Unique names: Tyanka (unique for Esparta Semisentadoestey Supremo K) , Bisexual (unique for Y-Esparta) .\
+\- series M-Esparta. Subseries as M-Esparta (from supports) and Ultra Esparta (from hangs).\
 \- series EdP en Nivelada ([vk.cc/cSXGFg](https://vkvideo.ru/video-16030035_456242227))
 
 > *applicable rules/schemes:*\
@@ -84,12 +84,12 @@ Standard names in the group: EdP (Entrada de Pecho), EdE (Entrada de Espaldas). 
 
 ● subgroup EdE:\
 \- series EdE ([vk.cc/cr16Z2)](https://vk.ru/video-16030035_456244002). Unique names: Tontin (unique for K-EdE) ([vk.cc/cSXD1X](https://vkvideo.ru/video-16030035_456245691))\
-\- series Ex-T EdE (in progress).\
-\- series M-EdE (versions from fallen flags). Unique names: Klesh (unique for M Uni EdE) (in progress), Coddich (unique for EdE en Seudos Codos) ([vk.cc/cSXqIA](https://vkvideo.ru/video-16030035_456245559)). Subseries as M-EdE (versions from supports) ([vk.cc/d0hEJv](https://vkvideo.ru/video-16030035_456246213)) and Ultra EdE (versions from hangs) ([vk.cc/cSXDQI](https://vkvideo.ru/video-16030035_456245723)).\
-\- series Anclado EdE (in progress). Unique names: Mamba (unique for Uni Slash Lanza EdE Barra a Barra) ([vk.cc/cT2Cti](https://vkvideo.ru/video-16030035_456245762)), Center Shock (unique for Anclado Uni EdE Barra a Barra) (in progress).\
+\- series Ex-T EdE .\
+\- series M-EdE (versions from fallen flags). Unique names: Klesh (unique for M Uni EdE) , Coddich (unique for EdE en Seudos Codos) ([vk.cc/cSXqIA](https://vkvideo.ru/video-16030035_456245559)). Subseries as M-EdE (versions from supports) ([vk.cc/d0hEJv](https://vkvideo.ru/video-16030035_456246213)) and Ultra EdE (versions from hangs) ([vk.cc/cSXDQI](https://vkvideo.ru/video-16030035_456245723)).\
+\- series Anclado EdE . Unique names: Mamba (unique for Uni Slash Lanza EdE Barra a Barra) ([vk.cc/cT2Cti](https://vkvideo.ru/video-16030035_456245762)), Center Shock (unique for Anclado Uni EdE Barra a Barra) .\
 \- series EdE en ADS ([vk.cc/cr17by](https://vk.ru/video-16030035_162161850)). Unique names: Nikoretto (unique for Entrada en ADS Big May) ([vk.cc/cTAqz3](https://vkvideo.ru/video-16030035_456245952)).\
 \- series Klop ([vk.cc/cr17dD)](https://vk.ru/video-16030035_456244594)\
-\- series Bug (in progress) (EDE from Escuadra)
+\- series Bug (EDE from Escuadra)
 
 > *applicable rules/schemes:*\
 > 1\. Dinozaurus scheme:\

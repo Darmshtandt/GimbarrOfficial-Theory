@@ -24,7 +24,7 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 \- series Mortira ([vk.cc/cSXAK9](https://vkvideo.ru/video-16030035_456245639)). Unique names: Digimortira (unique for Y Vivo Unis Mortira) ([vk.cc/cvdqOb)](https://vk.ru/video-16030035_456241165), AG names. Subseries as one-phase and two-phase.\
 \- series Trebuchet ([vk.cc/cSXAR6](https://vkvideo.ru/video-16030035_456245640)). Unique names: AG names. Subseries as one-phase and two-phase.\
 \- series Kidomortal ([vk.cc/cT2CnQ](https://vkvideo.ru/video-16030035_456245761)). Subseries as one-phase and two-phase.\
-\- series Kidocatapulta (in progress). Subseries as one-phase and two-phase.
+\- series Kidocatapulta . Subseries as one-phase and two-phase.
 
 > *applicable rules/schemes:*\
 > 1\. 180 a Mortal = half twist before the salto part\
@@ -32,11 +32,11 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 > Mortal a 180 = half twist after the salto part\
 > 2\. Back a/front a in Acros now work via Hornet a/Claro a\
 > 3\. Element of group Semimortal/Quinta + dismount name = the name of the dismount from this circle, only part of the element serves as an add-phase (half a circle). For example: Endocatapulta.\
-> 4\. Saltos with mod 180/360/540, etc. are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
+> 4\. Saltos with mod 180/360/540/720/900/1080 are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
 
 > *applicable add-phases: Shadow, Lux, Kamala, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Ole, Tapia, 11, Suicida, Mini-Giros, Hoja, Sincope, Ingram, Rio, Intro, Estey, Zuela, Asya, Vuelo, Flint, Arco, Descender, Tenin, Deitor, Cata, Anti Cata, Pinzas, Anti Pinzas, Polea add-phases (in Kidoflor).*
 
-> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc.., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
+> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Y, Arc, X, Toma, Mexicana, Biblia, Vertical, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, Brema, V, Wide, Zero, Tunnel, Silencia, Cicada, Inverso.*
 
 > *difficulty structure:*\
 > *Subgroup Mortal:*\
@@ -96,8 +96,8 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 ### Subgroup Salida de Mortal {#podgruppa-salida-de-mortal}
 
 ● subgroup Salida de Mortal - salto off the bar from the feet into a dismount:\
-\- series Salida de Mortal ([vk.cc/cSXBr4](https://vkvideo.ru/video-16030035_456245645)). Unique names: AG names, Parkour names (Unknown). Subseries as saltos with a step forward and a step back.\
-\- series Salida de Catapulta ([vk.cc/cr157R](https://vk.ru/video-16030035_456239738)). Unique names: AG names, Parkour names (Unknown). Subseries as saltos with a step forward and a step back.
+\- series Salida de Mortal ([vk.cc/cSXBr4](https://vkvideo.ru/video-16030035_456245645)). Unique names: AG names, Parkour names . Subseries as saltos with a step forward and a step back.\
+\- series Salida de Catapulta ([vk.cc/cr157R](https://vk.ru/video-16030035_456239738)). Unique names: AG names, Parkour names . Subseries as saltos with a step forward and a step back.
 
 > *applicable rules/schemes:*
 
@@ -108,11 +108,11 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 > 1\) By default all Salida de are done with a step back.\
 > 2\) To Salida the name of the default hang salto is added = Salida de with a salto with the twist side as in the given element (salto forward/backward)\
 > 3\) If we do it with a step forward, we write Adelante. For example: Salida de Catapulta Adelante (front salto forward from the feet off the bar)\
-> 3\. Saltos with mod 180/360/540, etc. are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
+> 3\. Saltos with mod 180/360/540/720/900/1080 are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
 
 > *applicable add-phases: Suicida.*
 
-> *applicable mods: 180/360/540 etc.., Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out etc. for Zuela, Yoga, en Loto, en Lyso, Bibik, Clave, Kitsune, Yoga, Zero, Tunnel.*
+> *applicable mods: 180/360/540/720/900/1080, Side, Arabo, Cheat, Frisbee, en Pausa, Piked, Extendida, Azamat, In-Out etc. for Zuela, Yoga, en Loto, en Lyso, Bibik, Clave, Kitsune, Yoga, Zero, Tunnel.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -143,19 +143,19 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 ### Subgroup Caida {#podgruppa-caida}
 
 ● subgroup Caida - dismount from the backs of the knees, with/without a salto, dismount from hangs without a salto:\
-\- series Caida. Unique names: Kamikasi (unique for Candy Hoja) (in progress), AG names. Subseries as dismounts Caida ([vk.cc/cr15aT](https://vk.ru/video-16030035_456244420)), Hoja ([vk.cc/cvdxEn](https://vk.ru/video-16030035_456241960)), Caida a Mortal ([vk.cc/cvrI7D](https://vk.ru/video-16030035_456244634)) and Hoja a Mortal (in progress).\
-\- series Anti Caida. Unique names: AG names. Subseries as dismounts Anti Caida ([vk.cc/cr15d6](https://vk.ru/video-16030035_456243119)), Anti Hoja (in progress), Anti Caida a Catapulta (in progress) and Anti Hoja a Catapulta (in progress).\
-\- series Sapo Caida. Unique names: AG names. Subseries as Sapo Caida ([vk.cc/cvdFZJ](https://vk.ru/video-16030035_171713594)), Saposarco Hoja ([vk.cc/d1TkQ1](https://vkvideo.ru/video-16030035_456246246)), Sapo Caida a Mortal (in progress) and Saposarco Hoja a Mortal (in progress).\
+\- series Caida. Unique names: Kamikasi (unique for Candy Hoja) , AG names. Subseries as dismounts Caida ([vk.cc/cr15aT](https://vk.ru/video-16030035_456244420)), Hoja ([vk.cc/cvdxEn](https://vk.ru/video-16030035_456241960)), Caida a Mortal ([vk.cc/cvrI7D](https://vk.ru/video-16030035_456244634)) and Hoja a Mortal .\
+\- series Anti Caida. Unique names: AG names. Subseries as dismounts Anti Caida ([vk.cc/cr15d6](https://vk.ru/video-16030035_456243119)), Anti Hoja , Anti Caida a Catapulta and Anti Hoja a Catapulta .\
+\- series Sapo Caida. Unique names: AG names. Subseries as Sapo Caida ([vk.cc/cvdFZJ](https://vk.ru/video-16030035_171713594)), Saposarco Hoja ([vk.cc/d1TkQ1](https://vkvideo.ru/video-16030035_456246246)), Sapo Caida a Mortal and Saposarco Hoja a Mortal .\
 \- series Ninja Caida ([vk.cc/cvdGJX)](https://vk.ru/video-16030035_456242956).\
-\- series Escuadra/Gan/Candado Caida (in progress). Subseries as one-phase and two-phase.\
-\- series Nivelada Caida (in progress).
+\- series Escuadra/Gan/Candado Caida . Subseries as one-phase and two-phase.\
+\- series Nivelada Caida .
 
 > *applicable rules/schemes:*\
 > 1\. Back a/front a in Acros now work via Hornet a/Claro a
 
 > *applicable add-phases: Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Flintpies, Vuelpies, Pies, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Asya, Vuelo, Flint, Arco, Polea add-phases (in Escuadra), Descender, Tenin,* Guerillera,* Cata, Anti Cata, Pinzas, Anti Pinzas.*
 
-> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc., Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
+> *applicable mods: en X, en XX, en XXX, Cerca, CC, CCC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Toma, Mexicana, Biblia, Cicada, Vertical, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Claro, Hornet, Onix, Abbadon, Otro, Sibaris, Maestro, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Brema, V, Wide, Japones, Zero, Tunnel, Silencia, Inverso.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
@@ -185,28 +185,28 @@ Standard names in the group: Acro, Mortal, Caida. Subgroups:
 ### Subgroup Acro Estey {#podgruppa-acro-estey}
 
 ● subgroup Acro Estey - dismounts from supports with/without a salto:\
-\- series Palmdrop. Unique names: AG names, Parkour names (Unknown). Subseries as Palmdrop ([vk.cc/cr15gg](https://vk.ru/video-16030035_456240953)) and Palmdrop Arriba (in progress).\
-\- series Anti Palmdrop. Unique names: AG names, Parkour names (Unknown). Subseries as Anti Palmdrop ([vk.cc/cr15jg](https://vk.ru/video-16030035_456242498)), Vuelta ([vk.cc/cvdsZ9](https://vk.ru/video-16030035_456243652)) and Vuelta a Catapulta (in progress).\
-\- series Strap. Unique names: AG names, Parkour names (Unknown). Subseries as Strap ([vk.cc/cSXATc](https://vkvideo.ru/video-16030035_456245641)) and Strap Arriba (in progress).\
-\- series Strap Catapulta. Unique names: AG names, Parkour names (Unknown). Subseries as Strap Catapulta (in progress) and Strap Catapulta Arriba (in progress).\
-\- series Dash Mortal. Unique names: AG names, Parkour names (Unknown). Subseries as Dash Mortal (in progress), Muerto Caida ([vk.cc/cvdtM7](https://vk.ru/video-16030035_456240187)) and Muerto Caida a Mortal (in progress).\
-\- series Dash Catapulta. Unique names: AG names, Parkour names (Unknown). Subseries as Dash Catapulta (in progress) and Dash Catapulta Arriba (in progress).\
-\- series Dexter Caida ([vk.cc/cr15Mm](https://vk.ru/video-16030035_456244028)). Unique names: AG names, Parkour names (Unknown).\
-\- series Dexter Anti Caida (in progress). Unique names: AG names, Parkour names (Unknown).\
-\- series Rollo Dexter Caida (in progress). Unique names: AG names, Parkour names (Unknown).\
-\- series Rollo Dexter Anti Caida ([vk.cc/cr15OT](https://vk.ru/video-16030035_456244774)). Unique names: AG names, Parkour names (Unknown).\
-\- series Caida del Martillo ([vk.cc/cT2Cac](https://vkvideo.ru/video-16030035_456245752)). Unique names: Caida Japones (unique for Sentado Caida del Martillo) ([vk.cc/cT2Cff](https://vkvideo.ru/video-16030035_456245759)), AG names, Parkour names (Unknown).\
-\- series Tapia Caida. Unique names: AG names, Parkour names (Unknown). Subseries as Tapia Caida ([vk.cc/cvdHiE)](https://vk.ru/video-16030035_456241850), Ole Caida ([vk.cc/cvdHn1),](https://vk.ru/video-16030035_456241851) Tapia Caida a Mortal (in progress) and Ole Caida a Mortal (in progress).
+\- series Palmdrop. Unique names: AG names, Parkour names . Subseries as Palmdrop ([vk.cc/cr15gg](https://vk.ru/video-16030035_456240953)) and Palmdrop Arriba .\
+\- series Anti Palmdrop. Unique names: AG names, Parkour names . Subseries as Anti Palmdrop ([vk.cc/cr15jg](https://vk.ru/video-16030035_456242498)), Vuelta ([vk.cc/cvdsZ9](https://vk.ru/video-16030035_456243652)) and Vuelta a Catapulta .\
+\- series Strap. Unique names: AG names, Parkour names . Subseries as Strap ([vk.cc/cSXATc](https://vkvideo.ru/video-16030035_456245641)) and Strap Arriba .\
+\- series Strap Catapulta. Unique names: AG names, Parkour names . Subseries as Strap Catapulta and Strap Catapulta Arriba .\
+\- series Dash Mortal. Unique names: AG names, Parkour names . Subseries as Dash Mortal , Muerto Caida ([vk.cc/cvdtM7](https://vk.ru/video-16030035_456240187)) and Muerto Caida a Mortal .\
+\- series Dash Catapulta. Unique names: AG names, Parkour names . Subseries as Dash Catapulta and Dash Catapulta Arriba .\
+\- series Dexter Caida ([vk.cc/cr15Mm](https://vk.ru/video-16030035_456244028)). Unique names: AG names, Parkour names .\
+\- series Dexter Anti Caida . Unique names: AG names, Parkour names .\
+\- series Rollo Dexter Caida . Unique names: AG names, Parkour names .\
+\- series Rollo Dexter Anti Caida ([vk.cc/cr15OT](https://vk.ru/video-16030035_456244774)). Unique names: AG names, Parkour names .\
+\- series Caida del Martillo ([vk.cc/cT2Cac](https://vkvideo.ru/video-16030035_456245752)). Unique names: Caida Japones (unique for Sentado Caida del Martillo) ([vk.cc/cT2Cff](https://vkvideo.ru/video-16030035_456245759)), AG names, Parkour names .\
+\- series Tapia Caida. Unique names: AG names, Parkour names . Subseries as Tapia Caida ([vk.cc/cvdHiE)](https://vk.ru/video-16030035_456241850), Ole Caida ([vk.cc/cvdHn1),](https://vk.ru/video-16030035_456241851) Tapia Caida a Mortal and Ole Caida a Mortal .
 
 > *applicable rules/schemes:*\
 > 1\. 180 a Palmdrop= half twist before the salto part\
 > Palmdrop 180 = half twist with a salto part\
 > Palmdrop a 180 = half twist after the salto part\
-> 2\. Saltos with mod 180/360/540, etc. are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
+> 2\. Saltos with mod 180/360/540/720/900/1080 are done tucked by default (since the mod does not remove the tuck); otherwise we write Piked or other salto mods.
 
 > *applicable add-phases: Vuelpies, Flintpies, Pies, Gran, Ogran, Maniaco, Vivo, Muerto, Impulso, Specter, Expulso, Mini-giros, Shadow, Lux, Kamala, Ole, Tapia, 11, Tana, Suicida, Hoja, Sincope, Ingram, Rio, Intro, Zuela, Asya, Vuelo, Flint, Arco.*
 
-> *applicable mods: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540 etc.., Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
+> *applicable mods: en X, en XX, Cerca, CC, Big May, Big Ben, Cerca Big Ben, Rompededos, Uni, en Ben X, Ben C, M-Ben X, M-Ben C, M-X, M-C, Dedo, Asfixia, Ahorcado, New, BaB holds, Diosa, Borde, Goon, Lanza, Divanza, K, Pronto, Azamat, Recto, Aida, Ex, Para, Talon, Peligroso, Candy, Sapo, Full, Re, all knots (including en Loto, en Lyso and Yoga), Ambar, Rev, regrips and rolls of the add-phase, X (turn), Y (turn), Onix, Abbadon, Otro, Sibaris, Maestro, Side, BaB hops and rolls add-phases, Bibik, Clave, Kitsune, 180/360/540/720/900/1080, Switch, Piked, Extendida, Frisbee, en Pausa, Doble, Arabo, Hit, Kick, Diohit, Diokick, Cheat, V, Wide, Japones, Zero, Tunnel, Inverso.*
 
 > *difficulty structure:*\
 > [General difficult things + easy positions, add-phases](obschie-slozhnye-veschi.md)\
