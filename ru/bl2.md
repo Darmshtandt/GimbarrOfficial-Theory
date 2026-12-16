@@ -11,24 +11,24 @@ source: "https://vk.ru/@gimbarrofficial-bl2"
 
 Список хватов:
 
-[![](https://sun1-20.vkuserphoto.ru/impg/Wc62cOMHu4us9WMgdbTsfUQan67TfdTqROih4g/6t3FgEbSwg4.jpg?quality=90&proxy=1&sign=65a64149d939d5c9df7ca08b8d161d02)](https://psv4.vkuserphoto.ru/s/v1/d2/130p9R32UjGazUOjaZxy7qDR0XmlMwZUCLwi6CQ9R8LRrbtgFwrmO9cDlBDfMjNDMrND3wY-5cS1xmsdUlhRUG854xZVienX5uAHRKJYrSUSdARtxoo7qm-510DaoS36lyHdGxY/video.mp4)\
+[![](https://sun1-20.vkuserphoto.ru/impg/Wc62cOMHu4us9WMgdbTsfUQan67TfdTqROih4g/6t3FgEbSwg4.jpg?quality=90&proxy=1&sign=65a64149d939d5c9df7ca08b8d161d02)](https://psv4.vkuserphoto.ru/s/v1/d2/37qVd0lK4MYr_5pO3z0kQqE4LOisCoJoHnJmI0w8D1GtreJP20We4mHjF-iI_V8tUpJoyi8mhj6T1eDIMedSrDAxZHKAS4o2H6WgKb7Qll8rIFVDeckk75jHPocZzz98NZhE0iI/video.mp4)\
 **Группа стандартных хватов**. Стандартный способ удержания грифа.\
 Виды: Normal, Seudo, Chalito, Overchalito, Cubital, Contrado, Apocalipsis.\
 Последнего хвата нет на Gif.
 
-[![](https://sun9-56.vkuserphoto.ru/impg/7bLAWLvQAQdd5TK1zqZxZQXaJbCtSGlpZOPzrA/KT0yA4sK2Qs.jpg?quality=90&proxy=1&sign=ecc14965c3706e2b5253543b68564984)](https://psv4.vkuserphoto.ru/s/v1/d2/2orD5tzEfGvVh2yUoWKDV1d4lrFksXy-RJLctZrXiedJoNh5fbJTu4jePZ55ucPOgh9a2iV71ZV0EPYmXZU6ijKn0lMuMFUr8tzALoI5-r7vKR4iVk3dxiYhskuv9Cx6wXEoq2U/video.mp4)\
+[![](https://sun9-56.vkuserphoto.ru/impg/7bLAWLvQAQdd5TK1zqZxZQXaJbCtSGlpZOPzrA/KT0yA4sK2Qs.jpg?quality=90&proxy=1&sign=ecc14965c3706e2b5253543b68564984)](https://psv4.vkuserphoto.ru/s/v1/d2/tp2q6cgkff01C0zR-0xR2snpCo7TbiOQrQn0mCGG6IIQOA9yuExJMurAGZSYARUBlm0T7kEfeVyN6CI_zgIRfABWIiVO38S29JNUXdpCUefxFTNJWZ8CQglUFbpbqDI1dQA6ehw/video.mp4)\
 **Группа Muñeca захватов**. Способ удержания грифа только кистью, ладонью к грифу, без пальцев.\
 Виды: Normal Muñeca, Seudo Muñeca, Chalito Muñeca, Cubital Muñeca, Semicontrado Muñeca
 
-[![](https://sun1-55.vkuserphoto.ru/impg/of0K438kTbuz-9rEOS44o_qo0bt_ofuNPe-neA/6bToS6NlbDw.jpg?quality=90&proxy=1&sign=3576c968b13deb372dc5b6c37c555b9d)](https://psv4.vkuserphoto.ru/s/v1/d2/tT334Tj2r2lZorWIK-UA99w8IJKdNh-MiPFpu7HTrzun1Gbdyf8UuKilpZa8nv22pnx_lSD11inXzHMI4CL7JFYaXi7qLPWsFi6XGNDhIRKI_5hAkomF3hW64xLGLH_O-gkEjBk/video.mp4)\
+[![](https://sun1-55.vkuserphoto.ru/impg/of0K438kTbuz-9rEOS44o_qo0bt_ofuNPe-neA/6bToS6NlbDw.jpg?quality=90&proxy=1&sign=3576c968b13deb372dc5b6c37c555b9d)](https://psv4.vkuserphoto.ru/s/v1/d2/1d4U_WZgJvdqQUSoviKh6SZWuXxVFo5xijwJNe-felYoeO4ZRDQiSC_eGdMEzAZFDB5ODNZr2KXbcR8sfBsSzOBYeFvx0VgbG1PPdiBwaElLAPtvLSVh6HupqH-9k1BOlVedIyc/video.mp4)\
 **Группа Acid захватов**. Способ удержания грифа только кистью, ладонью от грифа, без пальцев.\
 Виды: Acid, Seudo Acid, Chalito Acid, Cubital Acid, Semicontrado Acid
 
-![](https://vk.ru/doc643526050_702239578?hash=FhqvqOx5DEBFksiPcnsEioHB5WBBjVUT2VR9GCcz9rX&wnd=1)\
+![](https://vk.ru/doc643526050_702239578?hash=C2VAt4WEsVh7HLxKKs2jvcPg1WALfTysZU3cvzAPmPT&wnd=1)\
 **Группа хватов Cripta**. Способ удержания грифа полным хватом, где кисть наклонена в сторону, а опора преимущественно идет на большой палец.\
 Виды: Aqua, Cripta, Supercripta, Ruben
 
-[![](https://sun1-28.vkuserphoto.ru/impg/22w9iFUE6-bmiCZIg6ZhiFWChQ86Y6kDftwffA/B1hfUYJ0uqs.jpg?quality=90&proxy=1&sign=8795d38eb69abba4c37a49bc65818515)](https://psv4.vkuserphoto.ru/s/v1/d2/-jzElBdPAQAAHVKI0VmGPMTrjAg6uR-JP0gK8y3q36xcU7whwEPP8cOxjf1Kwwnd9RG1NxMWm89-wd3lPMuTw1nCG5M-RL7WrV0UdnusNe8lCcGdOVUFhH-uQdkI9s3dGx2RB6Y/video.mp4)\
+[![](https://sun1-28.vkuserphoto.ru/impg/22w9iFUE6-bmiCZIg6ZhiFWChQ86Y6kDftwffA/B1hfUYJ0uqs.jpg?quality=90&proxy=1&sign=8795d38eb69abba4c37a49bc65818515)](https://psv4.vkuserphoto.ru/s/v1/d2/toRXkvawHxqL0C10px2abza-5CA0kqtuMwlzqnbg5zsgX4Kys4WzbfdV2qzbvx3TcP1uKb-KP77OmdI1XqzfdCV4eLOA9PnGKv6BU1JWwqsa6NSAN4rRNPsYIc3LB-GzEE7-BOU/video.mp4)\
 *1. Mix - сочетание хватов, Seudo на одной и Normal на другой. Может применяться для других аналогичных хватов кроме Cripta. Для флагов и упавших флагов работает только в Kit: как Contra + Anclado (исключение: низкие упавшие флаги. Для них работает не только в Kit). Там где есть основная рука не используется.*
 
 > *2. Схема по хватам:*\

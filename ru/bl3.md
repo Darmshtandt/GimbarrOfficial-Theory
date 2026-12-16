@@ -129,19 +129,19 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Estey и подобные упоры: {#estey-i-podobnye-upory}
 
-[![](https://sun9-70.vkuserphoto.ru/impg/nBOmMu2jz2u-C0tLvq0iJzIg7J-RMwiop9qrsg/OZz-oJE99o8.jpg?quality=90&proxy=1&sign=761c724b994dc8f3e7c5bee4a22e7eac)](https://psv4.vkuserphoto.ru/s/v1/d2/pYxin3gzRy9jjM2L3WMNDciM2KyOr9WcR2FFCA7W63ttuOcIJs1maq8KS75cNlVkJKIGC7aBqsU6qVSolmrUQ760CHkT4iy_ifAP5AaYd4WeJG6zh5LAL5ee_CbM0XUB6Ytyqos/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/nBOmMu2jz2u-C0tLvq0iJzIg7J-RMwiop9qrsg/OZz-oJE99o8.jpg?quality=90&proxy=1&sign=761c724b994dc8f3e7c5bee4a22e7eac)](https://psv4.vkuserphoto.ru/s/v1/d2/iXWxxQ86SJTi_jW99hpXoZSdDH20KsVSIEa6_-KsvZ08ImPgbRtbC9fLJuyyYiPyetKScKkhAEL3sIp-GpfqjBVSXFshDj1mbnriHC0pVUJnaHeIyZH38jlp_hem04MF6lQoFds/video.mp4)\
 **Estey** - двуручный упор на прямых руках.
 
-[![](https://sun1-86.vkuserphoto.ru/impg/F349NGOB7IoeWzLdK9FLSnHPb2bUdsfsIGK7Jw/hSKi1h-c_RI.jpg?quality=90&proxy=1&sign=1d8ce9a7c1f66ac54e775b6c34aa0dd5)](https://psv4.vkuserphoto.ru/s/v1/d2/VTEOHTnTwMKMeLETJLRqp9E_LM3pswC4g7ioHnxdQpFttUEZg91t0xPxExycvtYkEsoy8Egayi4s4LS0LJ4wYwXjuaVleOjmnuJtk9n5hdKjY54joe__iB7BZz3k0k6dPqdzpRU/video.mp4)\
+[![](https://sun1-86.vkuserphoto.ru/impg/F349NGOB7IoeWzLdK9FLSnHPb2bUdsfsIGK7Jw/hSKi1h-c_RI.jpg?quality=90&proxy=1&sign=1d8ce9a7c1f66ac54e775b6c34aa0dd5)](https://psv4.vkuserphoto.ru/s/v1/d2/corff_77tdaqJEbfgRdkDMJYg6FSIAhPUh9uKCPt-64NbQVgD-LdyPQ6Oko0WFYyJ5Uyn-ngKGRYOp3bvp-peXVZ-Kujt_yF3KW65GvB7Rmx4AZArV_EbIUuZIUIoaJJqsOJfrU/video.mp4)\
 **Sentado** - безручный сед.
 
-[![](https://sun9-62.vkuserphoto.ru/impg/WLUZEFPEveLSZMwFwa-VBxN6pBf4w0MfymfJCQ/gecIiHz5_t4.jpg?quality=90&proxy=1&sign=039a1730049e154eda9a64ac5cd18b62)](https://psv4.vkuserphoto.ru/s/v1/d2/XJsoq1R7ANMCggj8LJKwNo7kDLlFEkk95MXUbNwoN8uB1TxhgN4C36yzhxB2L5AWeQOWD95qz9pVq8cdf8zZeOTE3aunomcwdisTOh8s6CqBv68TnDCeClTjT90sWt-vzdi1TAk/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/WLUZEFPEveLSZMwFwa-VBxN6pBf4w0MfymfJCQ/gecIiHz5_t4.jpg?quality=90&proxy=1&sign=039a1730049e154eda9a64ac5cd18b62)](https://psv4.vkuserphoto.ru/s/v1/d2/tnnKdzJGfpSD8CpHb5rc-uHi008-_BzMGZXYKNGtPJw0u6XKFKLgqZHarjKM55tJWlusKLsHlVwA_WFeIGXEgsMrp2XvcbphQhQmSczhua8aQ1Fc1l7PCnmyjZUikSrQ5Iu8S6o/video.mp4)\
 **O** - безручный упор на животе (в стандартном варианте исполнения линия плеч ниже уровня грифа, но положение все равно считается упором).
 
-[![](https://sun9-38.vkuserphoto.ru/impg/ON-8o2X_MVBQGrtyk6NH_rjK9dhhFY4oWp7OYA/Bxru0VUTIVE.jpg?quality=90&proxy=1&sign=ff1470f18a8dd5579b02ab24a196302c)](https://psv4.vkuserphoto.ru/s/v1/d2/UZAhUe82533jqZ6triuD49vSnSmAwm6kiDjNTn-USaJ_5leepi024uxeX06ddG6nFKfoX1yXoc9Njpl5wGLvnpAoEMJUWNHcWFtzjwnAH8Yv_6N8k7mGrJKHpvoB4mPDrA4HI4k/video.mp4)\
+[![](https://sun9-38.vkuserphoto.ru/impg/ON-8o2X_MVBQGrtyk6NH_rjK9dhhFY4oWp7OYA/Bxru0VUTIVE.jpg?quality=90&proxy=1&sign=ff1470f18a8dd5579b02ab24a196302c)](https://psv4.vkuserphoto.ru/s/v1/d2/F-yeHf28koA4OPnYjFstDd1iAEIPLwFlDqV6DbgZ1IQfqzeL9t0JAulVQpMW7lMZWYIK5P7GxbXK9a7JL7inD6Nki1QRKgmcD21IPMD2ZTNUjqQmlUGsmXsQvvblZTVYaU2NuCM/video.mp4)\
 **Recto** - упор на спине (в стандартном варианте исполнения линия плеч ниже уровня грифа, но положение все равно считается упором).
 
-[![](https://sun9-53.vkuserphoto.ru/impg/muOzuNKaDwKa10HyObKsVql3EizkOMnnWMb5VA/ZSo89qn_UPw.jpg?quality=90&proxy=1&sign=badaed6c241bdcd5dd015417fdc91373)](https://psv4.vkuserphoto.ru/s/v1/d2/gU-soHSMs_r4qEvNcGwIcjRCUOX1hxithhtgxQRsy9la6cNKtRIFGVUzTBAxNFFPyYMhiQYZmPJPsSNzzqT5OxLtnLoKM3-bUTxMXoQ5TEKEf62jsRcu5D-1wDeEtkt0mNpfr6c/video.mp4)\
+[![](https://sun9-53.vkuserphoto.ru/impg/muOzuNKaDwKa10HyObKsVql3EizkOMnnWMb5VA/ZSo89qn_UPw.jpg?quality=90&proxy=1&sign=badaed6c241bdcd5dd015417fdc91373)](https://psv4.vkuserphoto.ru/s/v1/d2/MFJvzRlUR43OfqjqWch3N9dW3MJhUI-sRhhWZVWblIPjtiYftZ1OyZJVuQ2w4qV_XM1uMAmtkNIQVcULhVAkM7JroHK2aGVW7XobST369i7zcMiw_H7R8gI8ZSEspbH3CsxfcSQ/video.mp4)\
 **Vinsent** - уникальное имя для Uni O-Estey Pronto.
 
 > Estey и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -173,13 +173,13 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Упавшие Estey и подобные упоры: {#upavshie-estey-i-podobnye-upory}
 
-[![](https://sun1-85.vkuserphoto.ru/impg/MpN5fgsnRS6quISfl98Qsqbnmaq6gMJPO3DqKQ/9vyOeUG9aR0.jpg?quality=90&proxy=1&sign=0bb33dbe2d8e0f8b1909e0e6f7e7d8f3)](https://psv4.vkuserphoto.ru/s/v1/d2/0nr_LyNlqozsIfG3mWWZGKGlcEERSOXleMT0Cjs3JpOBsSA-VukjngLd5NTxGy6FpwnlLVe4hmhH1pfAg665sq70IbS9GWHc-w1Ly4DMgsrCNMtzF8mXwN6W6XXBDiWO_JvdV68/video.mp4)\
+[![](https://sun1-85.vkuserphoto.ru/impg/MpN5fgsnRS6quISfl98Qsqbnmaq6gMJPO3DqKQ/9vyOeUG9aR0.jpg?quality=90&proxy=1&sign=0bb33dbe2d8e0f8b1909e0e6f7e7d8f3)](https://psv4.vkuserphoto.ru/s/v1/d2/_hmL76a86crk9ZHi_aKyoi6jbtId9KjIoke0U4DAB-DMmOfRsiIqN_RAXzd5qrbaqcXIa5SzhwZy_8OyBwoyHc0O_JK4SIUXggMeK1A80_abP3TTySeTVRLkQNw0TzDtE4H5P3c/video.mp4)\
 **Paleta** - одноручный упор на предплечье с захватом кистью.
 
-[![](https://sun9-70.vkuserphoto.ru/impg/zPT3DaVWmu-GuPf0i9WLjsLmFVPxw8ZW1khZFw/aV38MnSkPbc.jpg?quality=90&proxy=1&sign=4c8c23045988da26b9eccaee5823ebfa)](https://psv4.vkuserphoto.ru/s/v1/d2/6CNArlomo8MHJnTu7IfvVeT1ByNVcK0eQHGWZEHi1L6vHlVNQxA5t8heDV5Or9f0mCy9Yzu85uyhRHLqmMTkI1A_G6ZGqfDJ5ObtwIEe6S87PEhfzwGMxKbteUxGeyuVvxDB5O4/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/zPT3DaVWmu-GuPf0i9WLjsLmFVPxw8ZW1khZFw/aV38MnSkPbc.jpg?quality=90&proxy=1&sign=4c8c23045988da26b9eccaee5823ebfa)](https://psv4.vkuserphoto.ru/s/v1/d2/UBkvWX1Zog77XUuclWuVhbI544rx-yDqR3iF4ToPMRU7QoAv2GSEB2dmMqVU6dK8j83625QDGjRsoEmy3Z5zQWMdyvCLlS3u0nIeZ3wbaUYgF-A-IdtKWfAJQMRGRCH4zjAxEzI/video.mp4)\
 **Cuprum** - одноручный упор на предплечье (без захвата кистью).
 
-[![](https://sun9-52.vkuserphoto.ru/impg/lbl9N633Y-MAWyPw9QRGt_wchGDL9Mi8ppgiOw/4aOsQIRI7a0.jpg?quality=90&proxy=1&sign=bbe6969a4486b6bf557f7028438a48dc)](https://psv4.vkuserphoto.ru/s/v1/d2/i4-g7MovPv7OcLv-U1kZ02hcsYHHNn3NWcYdF_i6uevVfzO83svJ971S7VK0rbopd5VAgoGohnt2XiCMAqL15DA3VCPqn8mEG1OBhubsmylanJmxmSdJws_jZZhIjMYcH7ME3nY/video.mp4)\
+[![](https://sun9-52.vkuserphoto.ru/impg/lbl9N633Y-MAWyPw9QRGt_wchGDL9Mi8ppgiOw/4aOsQIRI7a0.jpg?quality=90&proxy=1&sign=bbe6969a4486b6bf557f7028438a48dc)](https://psv4.vkuserphoto.ru/s/v1/d2/DjqKPbP-17YWdWuHdfUfbA9Y3Y98-UQAVdcUw-QpF5_j7pvQDeDLfYMcy9vd2mbNAjjYVBe2vPZ1QWhAsVf2pNqODUqKFrLLmjJuWd4-nD_SSvgwvAK7LHqxC-XcLjQ9DWYaLQw/video.mp4)\
 **Zinc** - одноручный упор на плече (без захвата кистью).
 
 > Упавшие Estey и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -255,10 +255,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Anclado (флаг) и подобные: {#anclado-flag-i-podobnye}
 
-[![](https://sun1-47.vkuserphoto.ru/impg/-Ix8-0cCzXlswHTz1gx6560SD1v_hqAvVnvO_w/sJX3fX2s9dI.jpg?quality=90&proxy=1&sign=6ebd3015057334aa418d49dbac545981)](https://psv4.vkuserphoto.ru/s/v1/d2/VX7Rw3nTDe-Ed9oFl0E5MSaiTOSx1Scd9bL99DDxs959armIU9l_1NfSEGSXNt_OSB1N27dO2K7VSo1ETz_jaK0stEd-e5bHLrknzKkdracoCAJF5w72yzGraQZuvLe1mzDwr4o/video.mp4)\
+[![](https://sun1-47.vkuserphoto.ru/impg/-Ix8-0cCzXlswHTz1gx6560SD1v_hqAvVnvO_w/sJX3fX2s9dI.jpg?quality=90&proxy=1&sign=6ebd3015057334aa418d49dbac545981)](https://psv4.vkuserphoto.ru/s/v1/d2/0l7AF_kH0yxylmBZJ_KwBl-4UTJwgj9W8dsH6ICbNtVKDtgyT-5OIDk1rliA5bhbCpV7kLr9EXkVIF0tbHCOY7ub9dfSYZ3kB2kp_gXv1z0RB_EsoHh8nsfNY65trq32liMWoAM/video.mp4)\
 **Anclado** - одноручный упор на согнутой руке на ладоне (флаг).
 
-[![](https://sun9-70.vkuserphoto.ru/impg/CCBCz4FZzUZD-gpPUKb4iA5z0_TVrN-3_3eqaw/1LlCjhFyEiY.jpg?quality=90&proxy=1&sign=6dadbd5ca496426fdfb199e6dfe81244)](https://psv4.vkuserphoto.ru/s/v1/d2/eo36SNiLfMlXFTgjZTU1-inG20IJhYoC6-eyVMSD6v3SnBBg19Z9u3rfp4ur1p2OlVzmt6e3TwKSnCwXuMMpfJsos6N2n3oWYuf_DvQAaRw-bOndg82jeOTNz9begLeQXKV2VTY/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/CCBCz4FZzUZD-gpPUKb4iA5z0_TVrN-3_3eqaw/1LlCjhFyEiY.jpg?quality=90&proxy=1&sign=6dadbd5ca496426fdfb199e6dfe81244)](https://psv4.vkuserphoto.ru/s/v1/d2/Sy8TdYNS2CgfzmSvAzE_hMQ-hu8hITVNIVii8xhMlVKP7HjgcfW329JGLY4a8JHM7dCRcGm_W3PRluIN8og4uFFGwRU53fpfVhhspoc6g7G6JeheR9gbP6XZzLmFM5i2xoP5gAA/video.mp4)\
 **Kit** - уникальное имя для Exs-Ancladas)
 
 **Gauter** - уникальное для Ex-Anclado.\
@@ -282,13 +282,13 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Упавшие Anclado (флаги): {#upavshie-anclado-flagi}
 
-[![](https://sun1-94.vkuserphoto.ru/impg/nmWzbYJBYURXCkLMMLRfXHCIdVeptPgwYJx8VA/B7Zn-Zglzto.jpg?quality=90&proxy=1&sign=256ae417e1cf73dc2a51b99dc2c3f0be)](https://psv4.vkuserphoto.ru/s/v1/d2/PVOs-TKzeCno-Sf__y4T-k2zWsuyRf3vVlrAuwwqJwr1OPOz8aypAvdAIhWfasX950EhIRUq7cOU0hDOz9tUiO-2zQ3w-Jfr2FI-WNAv5HzG0H8UHBrb88z7Mrb-_z8dg4OHqAM/video.mp4)\
+[![](https://sun1-94.vkuserphoto.ru/impg/nmWzbYJBYURXCkLMMLRfXHCIdVeptPgwYJx8VA/B7Zn-Zglzto.jpg?quality=90&proxy=1&sign=256ae417e1cf73dc2a51b99dc2c3f0be)](https://psv4.vkuserphoto.ru/s/v1/d2/_8heOdK7MCby4wfhL8U3zIX41CaErWb41oMsmyB-KfrYrhIpD_EUeTUCHny_fe_kuElSd5ZQP6TCqYv5xYHEReorZslp0yLpGZl_ilkb1eeJXrBAzAl0YT9DgA56eXeq08qtsj8/video.mp4)\
 **M** - одноручный упор на плече с захватом кистью ближе к телу (относительно фронтального варианта).
 
-[![](https://sun9-54.vkuserphoto.ru/impg/YatYvq9iEkM45_UQq16hoI7gc2eFegzUGTOygw/n6bEMPeICLQ.jpg?quality=90&proxy=1&sign=be40f8d447d6a32b3d2702c740abda97)](https://psv4.vkuserphoto.ru/s/v1/d2/7EFmOrO28hRuAiaQqvYOw9MqF0ETFVQkdgtQbvpSuzmdFjZglkroMT7kU2ctWXU8kXR-inVoHDMYa_lkhTHC5SIbOv2dyzBzCrxtQz2hAMDb37mhi2Jn_H3UXFpAzsYh6vXCNfA/video.mp4)\
+[![](https://sun9-54.vkuserphoto.ru/impg/YatYvq9iEkM45_UQq16hoI7gc2eFegzUGTOygw/n6bEMPeICLQ.jpg?quality=90&proxy=1&sign=be40f8d447d6a32b3d2702c740abda97)](https://psv4.vkuserphoto.ru/s/v1/d2/J_QH8J0HbVxXJMIuTHJbThnp1oDBY1vPSF_LfZthu012mp9GLllg8vJjwrBOcbS-YqnfuM1KxW-iP8GXNGlr1pyN_EXoAFT82EjJhNMlsI_wLDq31viIQaFErWTUy8ycxbZSG7s/video.mp4)\
 **W** - одноручный упор на плече с захватом кистью дальше от тела (относительно фронтального варианта).
 
-[![](https://sun9-40.vkuserphoto.ru/impg/HPR3Qf2kq_wllrxKesyJWnnpOkM1dV4MzOWryA/6lAACIA747U.jpg?quality=90&proxy=1&sign=fa6c0e8913f15d1811d27cfa5e3eb9ff)](https://psv4.vkuserphoto.ru/s/v1/d2/XYhA8EruVN1n7p6vPCpsXWDAn1A4qRNiFoCbr8QznkIOdT7nY4ht13gasVeN1bCirYtWnwmg4tpeGh29azoZhitcLuGa26ISb1rYdex5IglhP-K5EHFer05StM7HmH8NFjQB3e0/video.mp4)\
+[![](https://sun9-40.vkuserphoto.ru/impg/HPR3Qf2kq_wllrxKesyJWnnpOkM1dV4MzOWryA/6lAACIA747U.jpg?quality=90&proxy=1&sign=fa6c0e8913f15d1811d27cfa5e3eb9ff)](https://psv4.vkuserphoto.ru/s/v1/d2/nTq6t49ufeevg2AqmLCTkNADipcSiag58NgLmJObcExTFjcvWtUII4ttot7Xv7eXwKbjw9KodiD4SZ8jcOS-EVgfYEFqdn7R62VOSIWE2WbMLr4Dl2iA4EKoHkKISKZ1_j-R6Fg/video.mp4)\
 **Faraon** - уникальное имя для Ex-Omega.
 
 **Maut** - одноручный упор на плече с захватом кистью ближе к телу (относительно фронтального варианта) и головой просунутой под грифом между плечом и кистью.\
@@ -312,10 +312,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Zuela и подобные упоры: {#zuela-i-podobnye-upory}
 
-[![](https://sun9-62.vkuserphoto.ru/impg/_-T8rmSs72zyLTAb49VIv36lYSrmybZwhaZjqA/fCiZSsCagO4.jpg?quality=90&proxy=1&sign=22f865838cf8b1bfe1ab9ee8e39b67ea)](https://psv4.vkuserphoto.ru/s/v1/d2/4mVJAt4ow5cpFGHB5HFE2dbbxx0CHHx8WAHtxyDsvfzVU4Lv538Y65eDYylHgLYYBKJMDw6VjmbgWisYVKB8jcJUewOA0fESD50DKQyldMTEFniLFNk_8-TJMSXl0bIk0I5BSik/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/_-T8rmSs72zyLTAb49VIv36lYSrmybZwhaZjqA/fCiZSsCagO4.jpg?quality=90&proxy=1&sign=22f865838cf8b1bfe1ab9ee8e39b67ea)](https://psv4.vkuserphoto.ru/s/v1/d2/RUlSR8_bwFhSpXtZOGnKc2xvAHuUi5us7S4AzYP8rmfEqTN9_ptnIH8kkAqtM1wuPsg1ZxHMM-fmr5GTBTl5_1sS4XU7XhyAfLUqHfVbzzFyXwMcUAtk0AnINhZT-utpn3KvlV4/video.mp4)\
 **Suicida** - безручный упор на ногах (стопах).
 
-[![](https://sun9-77.vkuserphoto.ru/impg/kMtagAZ_lavH55rwEUSqs2f8Gq1oqjz-YehRbQ/-9sdWuq5KU0.jpg?quality=90&proxy=1&sign=554ec3e6117527eba9d6b45f4f28fd0f)](https://psv4.vkuserphoto.ru/s/v1/d2/7kUR6Gm5q2ktAYLwUYRrgJGpcJD6d2jvHPzTf7oifmaHNOWd3oEU1YS_UsgCg3DFLzNkPVIrAxNUmxmFf8fD4hqCggpvVvP3am__bZM2Cl36IS4nW-_rV0VmXm3hnVuuDE_aWmU/video.mp4)\
+[![](https://sun9-77.vkuserphoto.ru/impg/kMtagAZ_lavH55rwEUSqs2f8Gq1oqjz-YehRbQ/-9sdWuq5KU0.jpg?quality=90&proxy=1&sign=554ec3e6117527eba9d6b45f4f28fd0f)](https://psv4.vkuserphoto.ru/s/v1/d2/m83aXD0BSF1rCFriZLXSNiDjFyTcd8VTbFYyWhGrzQ_tciPAtRGHEbw83zLkgPRT8PbXzUETlO6b6Ek-hF8vfQc9RwSA9PTt-2QsOmzWWd5cfvdr7J8W2xlNIcFnEBGx1BxpLtQ/video.mp4)\
 **Zuela** - уникальное имя для Suicidaestey.
 
 > Zuela и подобные упоры работающие моды (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -334,52 +334,52 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Вис и его варианты: {#vis-i-ego-varianty}
 
-[![](https://sun9-62.vkuserphoto.ru/impg/k8aCdH20DLu4BIsTDkmTLU31Am7feCH8EWnlXg/G_IN-ZJrBGk.jpg?quality=90&proxy=1&sign=96035d15ef5db8cfc044e6d95aab78e6)](https://psv4.vkuserphoto.ru/s/v1/d2/y8n9K26xTxwULnsmo7VParTf5n7kDSxPKEWv1L8oCC2ZzUWTRW14v9WbclVDb3AfJOZyDTPqlq59fzTSV5AGiqWKakqW7Z6oN_GIncDZVAix8JY1b-5nqWTHMdgUcULZm-Tu0A8/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/k8aCdH20DLu4BIsTDkmTLU31Am7feCH8EWnlXg/G_IN-ZJrBGk.jpg?quality=90&proxy=1&sign=96035d15ef5db8cfc044e6d95aab78e6)](https://psv4.vkuserphoto.ru/s/v1/d2/stoCRg29J4c6sLI06nFgct5oH22mao1neLiR-kRYGlho9Tsu6J095LMNF7aENZs2gAfh-1PsIvB93Cf2xl7KpSXcH2xi5SHnq883-PrfmQpYrIM82uj94xZgsXo-KS-ylr9BdxE/video.mp4)\
 **Rofl** - вис на прямых руках.
 
-[![](https://sun9-63.vkuserphoto.ru/impg/JiSFmYY2aOWC7jjs4lO8n6faA0W6eXllx7dFQw/YNonQOnfEXE.jpg?quality=90&proxy=1&sign=5139d55d5ec856c3614f0663bc411e54)](https://psv4.vkuserphoto.ru/s/v1/d2/7DRiKpBJPtyGb5gVkjcY1XEfMAQJ7EvFARWrZyRJ_MtgMqdlLFqspeoYSQRIYFAh576lW1Kg0w8R2nfv1V-mZImkGD4ITzwvcXNCIWzCWemmT3uP-4Zsk7RlEkl1dNkICBs6ogE/video.mp4)\
+[![](https://sun9-63.vkuserphoto.ru/impg/JiSFmYY2aOWC7jjs4lO8n6faA0W6eXllx7dFQw/YNonQOnfEXE.jpg?quality=90&proxy=1&sign=5139d55d5ec856c3614f0663bc411e54)](https://psv4.vkuserphoto.ru/s/v1/d2/lmSm_OgsLWzOVYfj-E0kh58eRfJJlKlrQApq_Bi3ooPQjDNh8KW-FMIB-6KKhQ-TgiE1Gmv1RMfZbDZnsc_hT2heHzGfGpYWoDmmNSNX4mdrBNWnFn-53u0DZzCqJjkhjiJau5Y/video.mp4)\
 **Tensor** - вис на согнутых руках.
 
-[![](https://sun9-49.vkuserphoto.ru/impg/pbTGqgIBk0uGRVZ301dxG_wcIS0skCIENS94cg/NFVyMFGaR4A.jpg?quality=90&proxy=1&sign=8c6ea3cf8c1ab78166e8f3ea6e8c0116)](https://psv4.vkuserphoto.ru/s/v1/d2/UURbpAzyAEr-8IOAzHczC8yLCdkoAx0K_Dtzq-ESj7lYPrD5HILuCNUl47ERNzFIw7hUZi9Ig2bgxt-WTR_942FEAQe2tgD0VFZ9mMf_Ruro2NeTse58Zg27Qt-ViHBWZ3RUOMI/video.mp4)\
+[![](https://sun9-49.vkuserphoto.ru/impg/pbTGqgIBk0uGRVZ301dxG_wcIS0skCIENS94cg/NFVyMFGaR4A.jpg?quality=90&proxy=1&sign=8c6ea3cf8c1ab78166e8f3ea6e8c0116)](https://psv4.vkuserphoto.ru/s/v1/d2/fMtzZWRvcK_NtDdTXKwQR-zBW1hkp2q3DWiQ3snH1dyPGaWlIXVudbfR2JvT8hGhyebS7mC_O1nQyuo-i-1QZUDXxRX1yTrV8O9x3-UzWiAYlIfiQkkW4q27YyOAQRvWgOWXuVM/video.mp4)\
 **Flor** - уникальное имя для Ex-Rofl.
 
-![](https://vk.ru/doc643526050_703883403?hash=pbNlKgxetGuTWl0DDsSM0tjobXzvGM6TeBK7C9tCHNX&wnd=1)\
+![](https://vk.ru/doc643526050_703883403?hash=UisLVfASkx12bxapr8xeYK47W9ra1eGFH6dZgtAnI2L&wnd=1)\
 **Kidoflor** - вертикальный вис согнувшись на прямых руках.
 
-[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/A_3i4w8smOpDPq-y_YN7--Y_Rb6HCgFTa3k3vInW0GKuowwPTVniFS2lhVUJ7Y71zItOxDQ3qhJd5_Jh6jPMv4RAzXqJgKlxXdfl37hUPvOwfqcn7TpTD3zT4gXIWnk-MDiI2tA/video.mp4)\
+[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/KQ5fRMO-C4Q7Xvx7ZnUVIdYwfy-zwl5fSE3ff0Eqcsd9KFKujlW4fDyznae8HPUj9wcU7Uo4A1MTtgK_4JbcD4Qg5aRydSRrH-51rkAx4wVtwGdnZvTqMaDn8meewbi9mxqqwFw/video.mp4)\
 **Cobra** - одноручный вис сзади согнувшись на прямой руке, с тазом поднятым примерно до горизонтали.
 
-[![](https://sun9-70.vkuserphoto.ru/impg/OaFr6NwkVLl891Dbh3PtftIi1zBhZtzlaFHTHg/ozzaDtytBmI.jpg?quality=90&proxy=1&sign=38eb655c7ed5323cb6345ff8840b933b)](https://psv4.vkuserphoto.ru/s/v1/d2/kDRrWS-NCi4qYZWE7jIbZPIf31bCEdNeqzWht_nTDdUFsRXMuUN5vUM_87BTlmulEbFNl1ZL9NFG3Gy1Iqg_u_U5UHI74rErhT-DtCKYP_XAtxiZyZxEGOYrrqK5daEcQF0_N5o/video.mp4)\
+[![](https://sun9-70.vkuserphoto.ru/impg/OaFr6NwkVLl891Dbh3PtftIi1zBhZtzlaFHTHg/ozzaDtytBmI.jpg?quality=90&proxy=1&sign=38eb655c7ed5323cb6345ff8840b933b)](https://psv4.vkuserphoto.ru/s/v1/d2/NPhQNqiFbHa5eip9iOkQTsstUMkkBRIRXoOn2KnaeRs6pKdwNdsfWVFwRMBU-WHP5kx5rsgAZcTJJXSU48L_B8q7GFvSg596fXAUjaJ5HE9ZFOvYlEJE94bj0jLj-9srp8QmyYs/video.mp4)\
 **Mortero** - уникальное имя для Flor Anti Candado.
 
-[![](https://sun9-49.vkuserphoto.ru/impg/tdYc5Bb0JsteKasAO-ZOX5vlWNNH9-TiBMnZAg/-vy7jbYNF5k.jpg?quality=90&proxy=1&sign=a07aae9c82d486b9f954ed5c75542573)](https://psv4.vkuserphoto.ru/s/v1/d2/_mu65AjUpx_SfJtZYmHjLkXPfxVB9ALpwcfXnq61oJde5TKx4w_BrN0nDwvxEzacDQsPS9-OcLyJsINnjqH3a05CdtBFG-A0IeJ-Wtew3TbcGboKrplD7-cQzME-f789UvUvmss/video.mp4)\
+[![](https://sun9-49.vkuserphoto.ru/impg/tdYc5Bb0JsteKasAO-ZOX5vlWNNH9-TiBMnZAg/-vy7jbYNF5k.jpg?quality=90&proxy=1&sign=a07aae9c82d486b9f954ed5c75542573)](https://psv4.vkuserphoto.ru/s/v1/d2/0g7RRhgiHoS-LL1W-CAHaubzdtK726duqbqmKfYuJ1h5lfIqCGAAjowH8628jy--mbzx4zQbqy-aoa_gcjK9N8Y0He-FIsZyTwStEUGDzr5e-ecEC9sKes-yatAGXdCssqbX-kI/video.mp4)\
 **Demitrador** - уникальное имя для Flor Candado.
 
-[![](https://sun1-29.vkuserphoto.ru/impg/CdEpNNhJWb54MIcQUMfsaPVt-AZ4h9z4pIHILQ/p_klbU0hEXo.jpg?quality=90&proxy=1&sign=b3cade986f95cd75df018e629b97a2b3)](https://psv4.vkuserphoto.ru/s/v1/d2/_dgS_9ZnM1GKHY6WCrXnKkI4VH-nOyxKKXlRKuoYLvNHZm__f8lz3GhggmbZm86ZrcdDTEmG-xDi06wGebb-B56DHcM7u2l2qCZ2D9PWT6uQsd7sOEQX96kqidaHGXSveYCQogk/video.mp4)\
+[![](https://sun1-29.vkuserphoto.ru/impg/CdEpNNhJWb54MIcQUMfsaPVt-AZ4h9z4pIHILQ/p_klbU0hEXo.jpg?quality=90&proxy=1&sign=b3cade986f95cd75df018e629b97a2b3)](https://psv4.vkuserphoto.ru/s/v1/d2/QGCj8-7EJUcI15tpJX8D15p9PkNu9FCb8JNu-FUJvGhtG5KV53ktO-GxMWd5P9okQ0vQzhs6xN5LSM3tWGQ7xNhgIyMIkY6kIgUAi2ShHmluReKAigV0Lvwc2-4K3BlFGkNB1As/video.mp4)\
 **Apocalipsis** - уникальное имя для Flor en Cubital.
 
-[![](https://sun9-62.vkuserphoto.ru/impg/R2YdpCPuXh1nHDY9G_rWO6zNRp3PvABtIyql1g/8irJ7KZ1fYM.jpg?quality=90&proxy=1&sign=43db730939d64c53469a5d120632f155)](https://psv4.vkuserphoto.ru/s/v1/d2/7eXMOYm77r3B1jSv2UPklRI9OT8hwjhoLI6_9v7x1Lo_uI2wOIB3o9M6uy_V_bgxhEyGmqyuSt_UQDxR6be9vQLJM4vuG3ldrHDNr_YwLIDViHJMEcxSnwGRt83Ll2FDONneFYM/video.mp4)\
+[![](https://sun9-62.vkuserphoto.ru/impg/R2YdpCPuXh1nHDY9G_rWO6zNRp3PvABtIyql1g/8irJ7KZ1fYM.jpg?quality=90&proxy=1&sign=43db730939d64c53469a5d120632f155)](https://psv4.vkuserphoto.ru/s/v1/d2/Nyn3xpNKGqQVV3ulBXMhYVBRTaj_hvH638ErFs8HFKQinmQtkg4Hqk3QS87ATkdfzV03Ua58vCu4wghqgvRvbM9sgBlWc3bp0JIXTTuYCE52dIvppm9Fdvg6ABq9odGk_4GI4oc/video.mp4)\
 **Cruz -** уникальное имя для Flor en X.
 
-[![](https://sun1-85.vkuserphoto.ru/impg/SFvUrhCq0ZHxYw8p8LszkWflhYOaifCuNIP4ng/YhoEzV54BA8.jpg?quality=90&proxy=1&sign=d8b1b29ba270cdf76862c8a6f3e89e79)](https://psv4.vkuserphoto.ru/s/v1/d2/iktrMI1m-dPgBcGLdpnsq8CTP9--b89MNY4QsaL8B9OlKJCMvyhNW5DMS_dayYBbT4ALHsASqLdQo1iCJe_e_qWYtLO7KIc9G739JdUC-voy5nqLKsmwNhVEp8un1D15cHGPtZQ/video.mp4)\
+[![](https://sun1-85.vkuserphoto.ru/impg/SFvUrhCq0ZHxYw8p8LszkWflhYOaifCuNIP4ng/YhoEzV54BA8.jpg?quality=90&proxy=1&sign=d8b1b29ba270cdf76862c8a6f3e89e79)](https://psv4.vkuserphoto.ru/s/v1/d2/wqiQbGX9MOBG1cI6L1hHt2MyNe5RiUddgG6zdnAVXZbVbx0wXSTprMk2zhxC721L04gqAeJfN6QzwcV5ulhYrSf47zUz1JprFR2eXwCFd5Bv96T7G_f5qefI3bBb0DSG8J7Kaxk/video.mp4)\
 **Exodo** - вис на согнутых руках, где плечо одной из них просунуто перед другим.
 
-[![](https://sun1-25.vkuserphoto.ru/impg/Tn8m41HKbBlGL3TREBXF0EFKYVJugTV9gkqCng/XMnxt4FX_oo.jpg?quality=90&proxy=1&sign=6b672d594d89efeb7d9d1b914b4bd396)](https://psv4.vkuserphoto.ru/s/v1/d2/lOvhHvfAcARz8FzAWqr20k2F8HRqD0YzQloASXJuNV-YahpM6OVNgx6MUtqgGzLE3nFnWcwztIxsJzyIl1OyzDQ7g_i7GT38XiyfQiM1eETKn9vWmqvUtKivVFDPjYckUHZtL1g/video.mp4)\
+[![](https://sun1-25.vkuserphoto.ru/impg/Tn8m41HKbBlGL3TREBXF0EFKYVJugTV9gkqCng/XMnxt4FX_oo.jpg?quality=90&proxy=1&sign=6b672d594d89efeb7d9d1b914b4bd396)](https://psv4.vkuserphoto.ru/s/v1/d2/lgZ3KMRqtDlHgNHFWS_fJuikajXMToAVeu-6yIXJ6LpVaxQIjnDEiw5lycLNj9Vh56ii0JKo08vpy1EYgfnq47sDW-XHD5q2Nswu0--Ov4O8sl346qQ2x7fVEwosuKFfMURdnW8/video.mp4)\
 **Rambo** - уникальное для SemiEx-Tensor.
 
-[![](https://sun9-85.vkuserphoto.ru/impg/vDeAWXB3ZBtMeQkxPqk0Yowpk-s0TL5eX__6Hg/y-m9gNi3Frw.jpg?quality=90&proxy=1&sign=854d0432924cbe0a74820fb6f2170edd)](https://psv4.vkuserphoto.ru/s/v1/d2/vkHvQf6I-bhGwdSKqEd5NtCE0BE8fcE1BXMdURua6juArLIDMqVYXZVZI8zFvqZK5LvNl5zjWvW6pSWNudg75k4jaz3bT-GQ05uuXaTHeMGsB4RtEpMDL7OU-fJbCzZXAIjYGbQ/video.mp4)\
+[![](https://sun9-85.vkuserphoto.ru/impg/vDeAWXB3ZBtMeQkxPqk0Yowpk-s0TL5eX__6Hg/y-m9gNi3Frw.jpg?quality=90&proxy=1&sign=854d0432924cbe0a74820fb6f2170edd)](https://psv4.vkuserphoto.ru/s/v1/d2/oaN7LsvCStdtTz_8jWc7LL3GEt1YBLsYHMoF-M4BCFKcnqVjJpf9mZcyN3En4942l8zwAM_KnKWj3WKf66dhNsccAuUsi0ThAZph4vlL-W3VujG0TJ2TnVeZe3OUEq9WBHj4vi8/video.mp4)\
 **Torch** - уникальное имя для Rambo en X (если считать руку в Tensor основной).
 
-[![](https://sun9-84.vkuserphoto.ru/impg/So-MdvLonPmjY7eya2BAqH3CiPtcQCJ7ngj8Dw/wUEa3SP6gkU.jpg?quality=90&proxy=1&sign=adf31dd3bd9e2907aabf91ddb9fe031e)](https://psv4.vkuserphoto.ru/s/v1/d2/6x0DPINslxKWGdMmjekMvrqU46b6fxUhpspFEG_VvfnYnbx_C5hEAMvYsu-8UQl_I5tyg7vH2_fKJN-egaJDCp8R6LVUcdaMhqERNNQXcDAUTqniS8a2u6AxYesplUFRO6BD-C8/video.mp4)\
+[![](https://sun9-84.vkuserphoto.ru/impg/So-MdvLonPmjY7eya2BAqH3CiPtcQCJ7ngj8Dw/wUEa3SP6gkU.jpg?quality=90&proxy=1&sign=adf31dd3bd9e2907aabf91ddb9fe031e)](https://psv4.vkuserphoto.ru/s/v1/d2/IPXBSCxa2VOH0QTaXR6Gt3w8izSdDaEhhYZAaEIR_DDZGn9PnQwh4E0iNOLge08TJPmBTC9vpQZm1CfETyLHIukxeWABQ-axTf0_ir6YVkfgInW46ytUh_ol_Lv7YicNGvVnhfQ/video.mp4)\
 **Troncha** - уникальное имя для Rambo en XX (если считать руку в Tensor основной).
 
-[![](https://sun9-82.vkuserphoto.ru/impg/MwjsVuUQwlgABcJwjyUI1fe_AKpHj_Zx8QuQ0w/eMddvFfs6Qk.jpg?quality=90&proxy=1&sign=f50f0f3e3eb47662f7da346b9879976b)](https://psv4.vkuserphoto.ru/s/v1/d2/jjs8eaf-KszPaRJE8039SFEPH1pk8XEWntLubz41wMUGGBrGASz4lX7kc-LuY4dtpg6TMYJ8SL9hSNdVszDo7DBqtNk30_Pe98jf31--yOc_7zsV-1zcpAM7LhAysOdJ0xrQWKQ/video.mp4)\
+[![](https://sun9-82.vkuserphoto.ru/impg/MwjsVuUQwlgABcJwjyUI1fe_AKpHj_Zx8QuQ0w/eMddvFfs6Qk.jpg?quality=90&proxy=1&sign=f50f0f3e3eb47662f7da346b9879976b)](https://psv4.vkuserphoto.ru/s/v1/d2/e_37kZ1biGGU1R93Y0W4Ex5Tvsd1u_vXDhrS_d80PeW2xpDcj-bMg4_ZVDX9mYj8wp_FNgY3i6fwhVShYhbdKz8t9iq4-bw4_YI_LrCHWXNbOrjth9sAM8kt99gED__ETCWWmgU/video.mp4)\
 **Osmosis** - уникальное имя для Pod-Exodo.
 
-[![](https://sun9-53.vkuserphoto.ru/impg/NcuOXUZFxVStGmOKqlzWYV0J5z61v-uq1302eQ/Xwig9gh3FEM.jpg?quality=90&proxy=1&sign=8ba639df107bab31d030ed4de6487134)](https://psv4.vkuserphoto.ru/s/v1/d2/vuLIZStauoc-PPmoF9NxX7m4wk35DRRVHCUnwwFUt7WgIt3kxApvUAtf78X_Pv2JNPytLaVSbwjw-mRkKZcRprd8lt-jbC_nc9sSDhcbGkjlyXr4pYOZbwMLH6Q4q-P4B0u8X7E/video.mp4)\
+[![](https://sun9-53.vkuserphoto.ru/impg/NcuOXUZFxVStGmOKqlzWYV0J5z61v-uq1302eQ/Xwig9gh3FEM.jpg?quality=90&proxy=1&sign=8ba639df107bab31d030ed4de6487134)](https://psv4.vkuserphoto.ru/s/v1/d2/WkrvxxAm69wRBZU45_8MJPQXxgUWH-yg6pe1jER9mcyasoXwCpt3EQ9OOsn_Td5ou70ifUG761c8hGbRLY5xFB2nHm47-Sfr7rUN4EWzh5hP7N_QdTmybMvtdDZ-cNxIa59KrGU/video.mp4)\
 **Rofl XC** - вис на ладонях, где каждая из рук проходит за корпусом и берется.
 
-[![](https://sun1-55.vkuserphoto.ru/impg/tWLFWtk4q7YZzVKUkQibAdvTMY-t3eudceKzmA/bxxtIJM2gmY.jpg?quality=90&proxy=1&sign=4e73f613779bcbff76dff2c0b4cc4226)](https://psv4.vkuserphoto.ru/s/v1/d2/sgKuApuFxJNGuJOyIS0_63FMXs7PMWe8UFQs8dEMhg_hV-eLdx7qt--wEBRyGCmW5FpypxKto_cGedg6EZCujZfQ0rWJl5DgjmorJuqwYDc_7JheuWO0amPaG3_DGJEA9cB5oic/video.mp4)\
+[![](https://sun1-55.vkuserphoto.ru/impg/tWLFWtk4q7YZzVKUkQibAdvTMY-t3eudceKzmA/bxxtIJM2gmY.jpg?quality=90&proxy=1&sign=4e73f613779bcbff76dff2c0b4cc4226)](https://psv4.vkuserphoto.ru/s/v1/d2/8MPRmcrRtUQ76wzlx6XTGOCHprSr6EVQ6DHizuWrSmrQxMCi88OHh-pPBDxcD3PlleDNblWjuQRlDgP_31XXPrf14JvSTgFAngB7ll5CjOzIwYm-HtIqlZ1yTVjQudsPTpSKRqM/video.mp4)\
 **Flor XC** - уникальное имя для Ex-Rofl XC
 
 **Nemesis** - уникальное для Flor en Contrado
@@ -421,10 +421,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Низкие упавшие Anclado (флаги): {#nizkie-upavshie-anclado-flagi}
 
-![](https://vk.ru/doc643526050_703884061?hash=z0we3rhrK4OfLo0hgiaXwYn4qkfjheYkFDFpPZEk8aL&wnd=1)\
+![](https://vk.ru/doc643526050_703884061?hash=iRWWx7gx0xHs3IHQxReS5ImehSTgmfiDcbh3mL4lLqL&wnd=1)\
 **Ultra** - одноручный вис на предплечье с захватом кистью ближе к телу (относительно фронтального варианта).
 
-[![](https://sun9-2.vkuserphoto.ru/impg/C7CY3PYliuegMkaAITeA3jZHDW5RyO0H8dhJAg/FcUGWlbD8dM.jpg?quality=90&proxy=1&sign=85a5c47d6ae7955241b8f77774cc220b)](https://psv4.vkuserphoto.ru/s/v1/d2/t1Zbj1k6n4MhkGRnTgL4hjFoQgSjqLO7n5RAZanxVvosSApqj-VI9N0_cF4EUAhvJh3NKw4tTKfmXHx7KFmAgjV8mrXlEKpiTAWchjxn_C92FzF-qtF6AV5WYuDjQ1jtld-W4y8/video.mp4)\
+[![](https://sun9-2.vkuserphoto.ru/impg/C7CY3PYliuegMkaAITeA3jZHDW5RyO0H8dhJAg/FcUGWlbD8dM.jpg?quality=90&proxy=1&sign=85a5c47d6ae7955241b8f77774cc220b)](https://psv4.vkuserphoto.ru/s/v1/d2/VaSmhmQa3lhN5_uM-U7jIn2X00WR1zN5VH4suSSTc7IBMTj6gntxi0JwavakByuWtsJKtQr94YF1NAMpVB937yqch6cvlulUhx1xVUqMDzt7AlRKQD8Kja1mXbTMObcGj2V98nU/video.mp4)\
 **Codo** - одноручный вис на предплечье (без захвата кистью).
 
 **Dorr** - одноручный вис на предплечье с захватом кистью дальше от телу (относительно фронтального варианта).\
@@ -449,10 +449,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Escuadra и подобные: {#eskuadrovye-i-podobnye}
 
-[![](https://sun9-4.vkuserphoto.ru/impg/IMfEL6q_RrIsFjP-T0mMg6AfUomMO7ljARrq-Q/YfPzEbBqvXE.jpg?quality=90&proxy=1&sign=205415837fa4818b7a71c7f787bceef0)](https://psv4.vkuserphoto.ru/s/v1/d2/JmbQHjATQ7KQ8dc05C5FI1AlGINYuOuac1wuD0MiuBiwQqz5K9oxF0mVfsEJ7-mo1BCqklc6jGw7oMBNT6F2KckgjBzEoUKqNEBZmFxcYp_agGeKv5v2n1GgUhHJMaT5a8Msaxo/video.mp4)\
+[![](https://sun9-4.vkuserphoto.ru/impg/IMfEL6q_RrIsFjP-T0mMg6AfUomMO7ljARrq-Q/YfPzEbBqvXE.jpg?quality=90&proxy=1&sign=205415837fa4818b7a71c7f787bceef0)](https://psv4.vkuserphoto.ru/s/v1/d2/NP_UfuCoCEI4d91awTMDij1DPEm3KwAVugND-nlKi-0mAjLDKOhOyQhjcXT2W3bBW03rJdRhauBpxLe5SciNnhBZUUkNHK4TbvVCBHVJHKfUNS_8c3Zi9H44kLLDEWG1KJHIghk/video.mp4)\
 **Escuadra** - одноручный вис согнувшись с поднятыми и заведенными на бок ногами (вместе с ними и тазом).
 
-[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/CrHG38zWvWAhRVyahk9Ko2utxKmqALKgdnAZkWzTIk_4A-9RIHxN9z-ql39ZXuYXDTBI3FCOxFAnGq7bLcsaworYYeKM74YyRWXHDm6IE1jEYYj12xnF3anM4hrGfiK2aFU-Fe8/video.mp4)\
+[![](https://sun9-71.vkuserphoto.ru/c01/u643526050/-3/o_.jpg)](https://psv4.vkuserphoto.ru/s/v1/d2/ruMnso-oRd1v8tMt_AmwplXzjfhcObAOJGfsoNS3ECeiHTSe9oBLlm4_G9e0gi11z7CwBBN_vUuX0elN4fKP7uNC25i3iUJLrWDAFp0CThP3ObtgAcOGlU1E0VnFBAdFpZFH_mE/video.mp4)\
 **Gan** - одноручный вис на ладони с вертикально поднятыми ногами.
 
 > Escuadra и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -550,10 +550,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Medio и подобные: {#medio-i-podobnye}
 
-[![](https://sun9-69.vkuserphoto.ru/impg/A_GDUUsA6IGe1nZX9JEtb9-c4vj__co9MRCr_A/frZtOr-kQOg.jpg?quality=90&proxy=1&sign=79fddf8941cc8c1958cccd547a756f6a)](https://psv4.vkuserphoto.ru/s/v1/d2/ib1Rkrj0YKvk6gUmyrLLxSQUKKxkANwzlyAZslqxMlYEvZ3FcNZa2H_qd4YU6pw-Hej3DZmymWGBh2zpzaj60hKYa2p1Ovv1M0UuqaTHy7gYLw4bmgqTQyOlj6jQnNPAGvjO8BA/video.mp4)\
+[![](https://sun9-69.vkuserphoto.ru/impg/A_GDUUsA6IGe1nZX9JEtb9-c4vj__co9MRCr_A/frZtOr-kQOg.jpg?quality=90&proxy=1&sign=79fddf8941cc8c1958cccd547a756f6a)](https://psv4.vkuserphoto.ru/s/v1/d2/p_OF_NcEI-C2Fy-ZqlZBhy9pUE9vQJFRAPIj4LQmb5Dd2ScFgekd7E40OZvkWNkYONIIZHa5zCvjjAOI_VhXyWNzoAjZa3-BV9x-RCek2ejdWiGDx_iShtGH4GKgbDZtmpjj6DE/video.mp4)\
 **Medio** - двуручный вис на подколеньях.
 
-![](https://vk.ru/doc643526050_703884337?hash=CaNakE01nULzINzjuclzr4BXvVuWtZPMLf5OYna64JH&wnd=1)\
+![](https://vk.ru/doc643526050_703884337?hash=Vf43zoqztCLuBe05yWHkRJZjDlOFBcteP1gMmHVrnYw&wnd=1)\
 **Pies** - безручный вис на подколеньях.
 
 > Medio и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -572,7 +572,7 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Nivelada и подобные: {#niveladnye-i-podobnye}
 
-[![](https://sun9-38.vkuserphoto.ru/impg/dDrRRgENONH1nP-RWU2mQD_C216P9ZhUmfguJg/qY96PM9y-LA.jpg?quality=90&proxy=1&sign=8093da0a27f8facbc60faf3939be2630)](https://psv4.vkuserphoto.ru/s/v1/d2/xDmyI6xwGc2v4HSgbz9zRsoKVCfTmeopS9VxEs6JWnv69-ZGiC1U-N1oOWvXpRyejC7mdyV3lqrucVzLiG5ml542AYf1mA8sgnW8LKZKYNsgFjG40YX9qMOwHDzgwEVFd-C9sck/video.mp4)\
+[![](https://sun9-38.vkuserphoto.ru/impg/dDrRRgENONH1nP-RWU2mQD_C216P9ZhUmfguJg/qY96PM9y-LA.jpg?quality=90&proxy=1&sign=8093da0a27f8facbc60faf3939be2630)](https://psv4.vkuserphoto.ru/s/v1/d2/am4Vh2lmh7UOjur0wE6MKb7s9TiuTtuQzNu5noAFdvQQdziV7R_kVJRlkG4VAyxmjZ-bY49MKRpiJ7hBVKKa_dBVBNcDIXVyCMm7WE9PH_IoQGxKlSUWAm9_Exgkf2gsRvZ2S18/video.mp4)\
 **Nivelada** - одноручный вис сзади прогнувшись с поднятыми и заведенными на бок ногами (вместе с ними и тазом).
 
 > Nivelada и подобные (без учета миксованных версий, где мод может применяться к части положения из другой группы):
@@ -595,10 +595,10 @@ source: "https://vk.ru/@gimbarrofficial-bl3"
 
 ### Прочие висы: {#prochie-visy}
 
-![](https://vk.ru/doc643526050_703884421?hash=dtRjbbeRzduoRRFxROv9RMKpwL1qWtykTqfhzPVZUlk&wnd=1)\
+![](https://vk.ru/doc643526050_703884421?hash=OIFrZqyzFcZGi9Cw30J9JZNV7I7zNDnXbNsqz6nPIxT&wnd=1)\
 **Cristo** - безручный вис сзади на шее.
 
-[![](https://sun1-21.vkuserphoto.ru/impg/ex6iDDMQQRaSx852q5j0GUR0T6DbZOfQL2rQVw/nK9-ue7eD5s.jpg?quality=90&proxy=1&sign=b916a310fe6dc529758850bda2f660c0)](https://psv4.vkuserphoto.ru/s/v1/d2/z-cpoZtyzxaHufBOmx3vjMKBUeVwfc-AG7UAvu5K1hIiOzH7SaBZN02swnKzqPgtpLLjZTV5iEzP_emNX_5qaBfEoGxnEnnVthlS0B4nsFH79Ix88Igpku_6dz5pJMlfBNfZk5I/video.mp4)\
+[![](https://sun1-21.vkuserphoto.ru/impg/ex6iDDMQQRaSx852q5j0GUR0T6DbZOfQL2rQVw/nK9-ue7eD5s.jpg?quality=90&proxy=1&sign=b916a310fe6dc529758850bda2f660c0)](https://psv4.vkuserphoto.ru/s/v1/d2/wbSuQxI13TFq3YJnGBEPaBLdPLOzQqhtnyXJveiWm6cIUiqj5l8HjB0YZgA61bG2Lqkjc347ueYpH8zJV1AkpaBqtuBX1BdZ1oXgTCFuM3NZcRAT95Cyeq0JaIsE9Qr6iGeqSKo/video.mp4)\
 **Cristo en Alas** - безручный вис на лопатках.
 
 **Anticristo** - безручный вис спереди на шее.
